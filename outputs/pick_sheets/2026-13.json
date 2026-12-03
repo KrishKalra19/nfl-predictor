@@ -1,0 +1,2239 @@
+{
+ "id": "2026-13",
+ "season": 2026,
+ "week": 13,
+ "generated_at": "2026-12-03T20:16:50Z",
+ "injury_report_posted": true,
+ "games": [
+  {
+   "game_id": "2026_13_KC_LA",
+   "kickoff": "2026-12-04T01:15:00Z",
+   "kickoff_label": "Thu Dec 3, 8:15 PM ET",
+   "away": "KC",
+   "home": "LA",
+   "venue": "SoFi Stadium",
+   "roof": "dome",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873096",
+   "teams": {
+    "away": {
+     "abbr": "KC",
+     "name": "Chiefs",
+     "record": "8-3",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "BUF",
+       "home": false,
+       "pf": 10,
+       "pa": 13,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "ARI",
+       "home": true,
+       "pf": 34,
+       "pa": 7,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "ATL",
+       "home": false,
+       "pf": 35,
+       "pa": 13,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "NYJ",
+       "home": true,
+       "pf": 35,
+       "pa": 12,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "DEN",
+       "home": false,
+       "pf": 24,
+       "pa": 28,
+       "result": "L"
+      }
+     ],
+     "off_rank": 6,
+     "def_rank": 3,
+     "ppg": 25.5,
+     "papg": 16.0,
+     "rest_days": 7,
+     "travel_miles": 1366,
+     "qb": {
+      "name": "Patrick Mahomes",
+      "epa_per_play": 0.163,
+      "recent_plays": 282,
+      "changed": false,
+      "last_starter": "Patrick Mahomes"
+     },
+     "missing": [],
+     "questionable": [
+      {
+       "name": "Joshua Ezeudu",
+       "pos": "G",
+       "starter": true,
+       "injury": "Foot"
+      },
+      {
+       "name": "Peter Woods",
+       "pos": "DT",
+       "starter": false,
+       "injury": "Neck"
+      }
+     ]
+    },
+    "home": {
+     "abbr": "LA",
+     "name": "Rams",
+     "record": "7-4",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "GB",
+       "home": true,
+       "pf": 26,
+       "pa": 13,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "ARI",
+       "home": false,
+       "pf": 34,
+       "pa": 6,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "WAS",
+       "home": false,
+       "pf": 20,
+       "pa": 13,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "LAC",
+       "home": true,
+       "pf": 24,
+       "pa": 9,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "LV",
+       "home": false,
+       "pf": 35,
+       "pa": 21,
+       "result": "W"
+      }
+     ],
+     "off_rank": 8,
+     "def_rank": 1,
+     "ppg": 24.9,
+     "papg": 18.2,
+     "rest_days": 8,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Matthew Stafford",
+      "epa_per_play": 0.107,
+      "recent_plays": 297,
+      "changed": false,
+      "last_starter": "Matthew Stafford"
+     },
+     "missing": [
+      {
+       "name": "Coleman Shelton",
+       "pos": "OL",
+       "snap_share": 0.56,
+       "why": "Out (Hamstring)"
+      },
+      {
+       "name": "Davis Allen",
+       "pos": "TE",
+       "snap_share": 0.55,
+       "why": "Injured reserve"
+      }
+     ],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.5661,
+    "vegas_home": 0.4868,
+    "spread_home": -1.5
+   }
+  },
+  {
+   "game_id": "2026_13_CIN_CLE",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "kickoff_label": "Sun Dec 6, 1:00 PM ET",
+   "away": "CIN",
+   "home": "CLE",
+   "venue": "Huntington Bank Field",
+   "roof": "outdoors",
+   "division_game": true,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873097",
+   "teams": {
+    "away": {
+     "abbr": "CIN",
+     "name": "Bengals",
+     "record": "8-3",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "NO",
+       "home": true,
+       "pf": 19,
+       "pa": 9,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "WAS",
+       "home": false,
+       "pf": 20,
+       "pa": 22,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "PIT",
+       "home": true,
+       "pf": 38,
+       "pa": 18,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "ATL",
+       "home": false,
+       "pf": 34,
+       "pa": 17,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "TEN",
+       "home": true,
+       "pf": 43,
+       "pa": 36,
+       "result": "W"
+      }
+     ],
+     "off_rank": 2,
+     "def_rank": 16,
+     "ppg": 28.8,
+     "papg": 20.4,
+     "rest_days": 7,
+     "travel_miles": 223,
+     "qb": {
+      "name": "Joe Burrow",
+      "epa_per_play": 0.286,
+      "recent_plays": 316,
+      "changed": false,
+      "last_starter": "Joe Burrow"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "CLE",
+     "name": "Browns",
+     "record": "6-5",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "LV",
+       "home": true,
+       "pf": 13,
+       "pa": 16,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "HOU",
+       "home": true,
+       "pf": 27,
+       "pa": 24,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "NO",
+       "home": false,
+       "pf": 22,
+       "pa": 23,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "PIT",
+       "home": false,
+       "pf": 6,
+       "pa": 27,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "TEN",
+       "home": false,
+       "pf": 27,
+       "pa": 24,
+       "result": "W"
+      }
+     ],
+     "off_rank": 22,
+     "def_rank": 13,
+     "ppg": 18.3,
+     "papg": 21.5,
+     "rest_days": 7,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Shedeur Sanders",
+      "epa_per_play": -0.289,
+      "recent_plays": 167,
+      "changed": true,
+      "last_starter": "Deshaun Watson"
+     },
+     "missing": [
+      {
+       "name": "Deshaun Watson",
+       "pos": "QB",
+       "snap_share": 0.73,
+       "why": "Injured reserve"
+      }
+     ],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.2237,
+    "vegas_home": 0.2504,
+    "spread_home": -7.0
+   }
+  },
+  {
+   "game_id": "2026_13_DET_ATL",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "kickoff_label": "Sun Dec 6, 1:00 PM ET",
+   "away": "DET",
+   "home": "ATL",
+   "venue": "Mercedes-Benz Stadium",
+   "roof": "",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873098",
+   "teams": {
+    "away": {
+     "abbr": "DET",
+     "name": "Lions",
+     "record": "8-3",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "CHI",
+       "home": true,
+       "pf": 35,
+       "pa": 39,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "TB",
+       "home": true,
+       "pf": 31,
+       "pa": 21,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "NE",
+       "home": true,
+       "pf": 35,
+       "pa": 10,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "MIA",
+       "home": false,
+       "pf": 19,
+       "pa": 9,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "MIN",
+       "home": true,
+       "pf": 19,
+       "pa": 15,
+       "result": "W"
+      }
+     ],
+     "off_rank": 4,
+     "def_rank": 27,
+     "ppg": 29.4,
+     "papg": 23.5,
+     "rest_days": 10,
+     "travel_miles": 598,
+     "qb": {
+      "name": "Jared Goff",
+      "epa_per_play": 0.161,
+      "recent_plays": 283,
+      "changed": false,
+      "last_starter": "Jared Goff"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "ATL",
+     "name": "Falcons",
+     "record": "3-8",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "MIN",
+       "home": false,
+       "pf": 14,
+       "pa": 28,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "KC",
+       "home": true,
+       "pf": 13,
+       "pa": 35,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "CIN",
+       "home": true,
+       "pf": 17,
+       "pa": 34,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "TB",
+       "home": false,
+       "pf": 0,
+       "pa": 16,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "SF",
+       "home": true,
+       "pf": 29,
+       "pa": 20,
+       "result": "W"
+      }
+     ],
+     "off_rank": 26,
+     "def_rank": 21,
+     "ppg": 19.5,
+     "papg": 26.0,
+     "rest_days": 7,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Michael Penix Jr.",
+      "epa_per_play": -0.094,
+      "recent_plays": 265,
+      "changed": false,
+      "last_starter": "Michael Penix Jr."
+     },
+     "missing": [
+      {
+       "name": "Jessie Bates III",
+       "pos": "S",
+       "snap_share": 0.5,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Ryan Neuzil",
+       "pos": "OL",
+       "snap_share": 0.5,
+       "why": "No longer on roster"
+      }
+     ],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.2451,
+    "vegas_home": 0.318,
+    "spread_home": -5.5
+   }
+  },
+  {
+   "game_id": "2026_13_GB_NO",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "kickoff_label": "Sun Dec 6, 1:00 PM ET",
+   "away": "GB",
+   "home": "NO",
+   "venue": "Caesars Superdome",
+   "roof": "dome",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873099",
+   "teams": {
+    "away": {
+     "abbr": "GB",
+     "name": "Packers",
+     "record": "6-5",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "LA",
+       "home": false,
+       "pf": 13,
+       "pa": 26,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "MIN",
+       "home": true,
+       "pf": 10,
+       "pa": 30,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "NE",
+       "home": false,
+       "pf": 45,
+       "pa": 27,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "CAR",
+       "home": true,
+       "pf": 27,
+       "pa": 19,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "DET",
+       "home": false,
+       "pf": 17,
+       "pa": 20,
+       "result": "L"
+      }
+     ],
+     "off_rank": 15,
+     "def_rank": 11,
+     "ppg": 21.7,
+     "papg": 22.5,
+     "rest_days": 11,
+     "travel_miles": 1011,
+     "qb": {
+      "name": "Jordan Love",
+      "epa_per_play": 0.159,
+      "recent_plays": 297,
+      "changed": false,
+      "last_starter": "Jordan Love"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "NO",
+     "name": "Saints",
+     "record": "3-8",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "CIN",
+       "home": false,
+       "pf": 9,
+       "pa": 19,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "CHI",
+       "home": false,
+       "pf": 13,
+       "pa": 21,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "CAR",
+       "home": true,
+       "pf": 17,
+       "pa": 20,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "CLE",
+       "home": true,
+       "pf": 23,
+       "pa": 22,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "PIT",
+       "home": true,
+       "pf": 10,
+       "pa": 16,
+       "result": "L"
+      }
+     ],
+     "off_rank": 23,
+     "def_rank": 23,
+     "ppg": 20.4,
+     "papg": 25.1,
+     "rest_days": 7,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Spencer Rattler",
+      "epa_per_play": -0.072,
+      "recent_plays": 203,
+      "changed": true,
+      "last_starter": "Tyler Shough"
+     },
+     "missing": [],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.3464,
+    "vegas_home": 0.2929,
+    "spread_home": -5.5
+   }
+  },
+  {
+   "game_id": "2026_13_JAX_CHI",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "kickoff_label": "Sun Dec 6, 1:00 PM ET",
+   "away": "JAX",
+   "home": "CHI",
+   "venue": "Soldier Field",
+   "roof": "outdoors",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873100",
+   "teams": {
+    "away": {
+     "abbr": "JAX",
+     "name": "Jaguars",
+     "record": "8-3",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "TEN",
+       "home": true,
+       "pf": 37,
+       "pa": 20,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "NYG",
+       "home": false,
+       "pf": 18,
+       "pa": 23,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "TEN",
+       "home": false,
+       "pf": 40,
+       "pa": 23,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "BAL",
+       "home": false,
+       "pf": 33,
+       "pa": 10,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "IND",
+       "home": true,
+       "pf": 42,
+       "pa": 7,
+       "result": "W"
+      }
+     ],
+     "off_rank": 7,
+     "def_rank": 4,
+     "ppg": 29.5,
+     "papg": 17.0,
+     "rest_days": 7,
+     "travel_miles": 864,
+     "qb": {
+      "name": "Trevor Lawrence",
+      "epa_per_play": 0.212,
+      "recent_plays": 276,
+      "changed": false,
+      "last_starter": "Trevor Lawrence"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "CHI",
+     "name": "Bears",
+     "record": "9-2",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "DET",
+       "home": false,
+       "pf": 39,
+       "pa": 35,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "NO",
+       "home": true,
+       "pf": 21,
+       "pa": 13,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "TB",
+       "home": true,
+       "pf": 27,
+       "pa": 24,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "SEA",
+       "home": false,
+       "pf": 34,
+       "pa": 17,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "NE",
+       "home": true,
+       "pf": 30,
+       "pa": 24,
+       "result": "W"
+      }
+     ],
+     "off_rank": 11,
+     "def_rank": 10,
+     "ppg": 27.4,
+     "papg": 21.1,
+     "rest_days": 10,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Caleb Williams",
+      "epa_per_play": 0.126,
+      "recent_plays": 292,
+      "changed": false,
+      "last_starter": "Caleb Williams"
+     },
+     "missing": [],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.5019,
+    "vegas_home": 0.5912,
+    "spread_home": 3.0
+   }
+  },
+  {
+   "game_id": "2026_13_LAC_TB",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "kickoff_label": "Sun Dec 6, 1:00 PM ET",
+   "away": "LAC",
+   "home": "TB",
+   "venue": "Raymond James Stadium",
+   "roof": "outdoors",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873101",
+   "teams": {
+    "away": {
+     "abbr": "LAC",
+     "name": "Chargers",
+     "record": "1-10",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "NE",
+       "home": true,
+       "pf": 10,
+       "pa": 35,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "NYJ",
+       "home": true,
+       "pf": 24,
+       "pa": 27,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "BAL",
+       "home": false,
+       "pf": 23,
+       "pa": 20,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "HOU",
+       "home": true,
+       "pf": 22,
+       "pa": 44,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "LA",
+       "home": false,
+       "pf": 9,
+       "pa": 24,
+       "result": "L"
+      }
+     ],
+     "off_rank": 32,
+     "def_rank": 24,
+     "ppg": 16.2,
+     "papg": 27.4,
+     "rest_days": 7,
+     "travel_miles": 2152,
+     "qb": {
+      "name": "DJ Uiagalelei",
+      "epa_per_play": -0.367,
+      "recent_plays": 44,
+      "changed": false,
+      "last_starter": "DJ Uiagalelei"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "TB",
+     "name": "Buccaneers",
+     "record": "3-8",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "CAR",
+       "home": true,
+       "pf": 20,
+       "pa": 38,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "DET",
+       "home": false,
+       "pf": 21,
+       "pa": 31,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "CHI",
+       "home": false,
+       "pf": 24,
+       "pa": 27,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "ATL",
+       "home": true,
+       "pf": 16,
+       "pa": 0,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "CAR",
+       "home": false,
+       "pf": 43,
+       "pa": 13,
+       "result": "W"
+      }
+     ],
+     "off_rank": 25,
+     "def_rank": 7,
+     "ppg": 22.1,
+     "papg": 22.5,
+     "rest_days": 6,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Baker Mayfield",
+      "epa_per_play": -0.14,
+      "recent_plays": 255,
+      "changed": false,
+      "last_starter": "Baker Mayfield"
+     },
+     "missing": [],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.7517,
+    "vegas_home": 0.719,
+    "spread_home": 6.0
+   }
+  },
+  {
+   "game_id": "2026_13_SF_NYG",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "kickoff_label": "Sun Dec 6, 1:00 PM ET",
+   "away": "SF",
+   "home": "NYG",
+   "venue": "MetLife Stadium",
+   "roof": "outdoors",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873095",
+   "teams": {
+    "away": {
+     "abbr": "SF",
+     "name": "49ers",
+     "record": "10-1",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "SEA",
+       "home": true,
+       "pf": 20,
+       "pa": 17,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "MIN",
+       "home": true,
+       "pf": 35,
+       "pa": 10,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "DAL",
+       "home": false,
+       "pf": 46,
+       "pa": 40,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "LV",
+       "home": true,
+       "pf": 38,
+       "pa": 17,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "ATL",
+       "home": false,
+       "pf": 20,
+       "pa": 29,
+       "result": "L"
+      }
+     ],
+     "off_rank": 1,
+     "def_rank": 9,
+     "ppg": 30.5,
+     "papg": 20.3,
+     "rest_days": 7,
+     "travel_miles": 2547,
+     "qb": {
+      "name": "Brock Purdy",
+      "epa_per_play": 0.286,
+      "recent_plays": 260,
+      "changed": true,
+      "last_starter": "Mac Jones"
+     },
+     "missing": [
+      {
+       "name": "Colton McKivitz",
+       "pos": "OL",
+       "snap_share": 0.57,
+       "why": "Injured reserve"
+      }
+     ],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "NYG",
+     "name": "Giants",
+     "record": "7-3-1",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "IND",
+       "home": false,
+       "pf": 34,
+       "pa": 30,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "JAX",
+       "home": true,
+       "pf": 23,
+       "pa": 18,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "WAS",
+       "home": true,
+       "pf": 21,
+       "pa": 24,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "PHI",
+       "home": false,
+       "pf": 19,
+       "pa": 11,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "HOU",
+       "home": false,
+       "pf": 27,
+       "pa": 21,
+       "result": "W"
+      }
+     ],
+     "off_rank": 13,
+     "def_rank": 15,
+     "ppg": 23.6,
+     "papg": 22.2,
+     "rest_days": 7,
+     "travel_miles": 0,
+     "qb": {
+      "name": "J.J. McCarthy",
+      "epa_per_play": 0.044,
+      "recent_plays": 222,
+      "changed": false,
+      "last_starter": "J.J. McCarthy"
+     },
+     "missing": [
+      {
+       "name": "Greg Newsome II",
+       "pos": "CB",
+       "snap_share": 0.51,
+       "why": "Injured reserve"
+      }
+     ],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.3244,
+    "vegas_home": 0.27,
+    "spread_home": -6.5
+   }
+  },
+  {
+   "game_id": "2026_13_WAS_TEN",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "kickoff_label": "Sun Dec 6, 1:00 PM ET",
+   "away": "WAS",
+   "home": "TEN",
+   "venue": "Nissan Stadium",
+   "roof": "outdoors",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873102",
+   "teams": {
+    "away": {
+     "abbr": "WAS",
+     "name": "Commanders",
+     "record": "5-5-1",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "ARI",
+       "home": false,
+       "pf": 27,
+       "pa": 17,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "CIN",
+       "home": true,
+       "pf": 22,
+       "pa": 20,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "NYG",
+       "home": false,
+       "pf": 24,
+       "pa": 21,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "LA",
+       "home": true,
+       "pf": 13,
+       "pa": 20,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "PHI",
+       "home": true,
+       "pf": 27,
+       "pa": 10,
+       "result": "W"
+      }
+     ],
+     "off_rank": 17,
+     "def_rank": 17,
+     "ppg": 22.3,
+     "papg": 23.6,
+     "rest_days": 7,
+     "travel_miles": 575,
+     "qb": {
+      "name": "Jayden Daniels",
+      "epa_per_play": -0.025,
+      "recent_plays": 268,
+      "changed": false,
+      "last_starter": "Jayden Daniels"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "TEN",
+     "name": "Titans",
+     "record": "1-10",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "JAX",
+       "home": false,
+       "pf": 20,
+       "pa": 37,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "DAL",
+       "home": false,
+       "pf": 30,
+       "pa": 51,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "JAX",
+       "home": true,
+       "pf": 23,
+       "pa": 40,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "CIN",
+       "home": false,
+       "pf": 36,
+       "pa": 43,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "CLE",
+       "home": true,
+       "pf": 24,
+       "pa": 27,
+       "result": "L"
+      }
+     ],
+     "off_rank": 24,
+     "def_rank": 31,
+     "ppg": 19.7,
+     "papg": 29.7,
+     "rest_days": 7,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Cam Ward",
+      "epa_per_play": -0.039,
+      "recent_plays": 291,
+      "changed": false,
+      "last_starter": "Cam Ward"
+     },
+     "missing": [],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.3155,
+    "vegas_home": 0.3458,
+    "spread_home": -3.5
+   }
+  },
+  {
+   "game_id": "2026_13_MIA_DEN",
+   "kickoff": "2026-12-06T21:05:00Z",
+   "kickoff_label": "Sun Dec 6, 4:05 PM ET",
+   "away": "MIA",
+   "home": "DEN",
+   "venue": "Empower Field at Mile High",
+   "roof": "outdoors",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873103",
+   "teams": {
+    "away": {
+     "abbr": "MIA",
+     "name": "Dolphins",
+     "record": "1-10",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "NYJ",
+       "home": true,
+       "pf": 12,
+       "pa": 23,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "BUF",
+       "home": false,
+       "pf": 9,
+       "pa": 26,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "IND",
+       "home": false,
+       "pf": 22,
+       "pa": 24,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "DET",
+       "home": true,
+       "pf": 9,
+       "pa": 19,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "NE",
+       "home": true,
+       "pf": 19,
+       "pa": 24,
+       "result": "L"
+      }
+     ],
+     "off_rank": 29,
+     "def_rank": 25,
+     "ppg": 15.4,
+     "papg": 24.8,
+     "rest_days": 7,
+     "travel_miles": 1716,
+     "qb": {
+      "name": "Kyle McCord",
+      "epa_per_play": -0.308,
+      "recent_plays": 118,
+      "changed": false,
+      "last_starter": "Kyle McCord"
+     },
+     "missing": [
+      {
+       "name": "Malik Washington",
+       "pos": "WR",
+       "snap_share": 0.65,
+       "why": "Injured reserve"
+      }
+     ],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "DEN",
+     "name": "Broncos",
+     "record": "8-3",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "PIT",
+       "home": false,
+       "pf": 5,
+       "pa": 27,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "LV",
+       "home": true,
+       "pf": 38,
+       "pa": 24,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "CAR",
+       "home": false,
+       "pf": 26,
+       "pa": 21,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "KC",
+       "home": true,
+       "pf": 28,
+       "pa": 24,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "ARI",
+       "home": false,
+       "pf": 30,
+       "pa": 16,
+       "result": "W"
+      }
+     ],
+     "off_rank": 20,
+     "def_rank": 12,
+     "ppg": 21.9,
+     "papg": 21.5,
+     "rest_days": 9,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Bo Nix",
+      "epa_per_play": -0.045,
+      "recent_plays": 297,
+      "changed": false,
+      "last_starter": "Bo Nix"
+     },
+     "missing": [],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.8527,
+    "vegas_home": 0.8946,
+    "spread_home": 16.5
+   }
+  },
+  {
+   "game_id": "2026_13_PHI_ARI",
+   "kickoff": "2026-12-06T21:05:00Z",
+   "kickoff_label": "Sun Dec 6, 4:05 PM ET",
+   "away": "PHI",
+   "home": "ARI",
+   "venue": "State Farm Stadium",
+   "roof": "",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873104",
+   "teams": {
+    "away": {
+     "abbr": "PHI",
+     "name": "Eagles",
+     "record": "4-7",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "DAL",
+       "home": false,
+       "pf": 39,
+       "pa": 38,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "PIT",
+       "home": true,
+       "pf": 19,
+       "pa": 16,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "NYG",
+       "home": true,
+       "pf": 11,
+       "pa": 19,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "WAS",
+       "home": false,
+       "pf": 10,
+       "pa": 27,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "DAL",
+       "home": true,
+       "pf": 21,
+       "pa": 38,
+       "result": "L"
+      }
+     ],
+     "off_rank": 27,
+     "def_rank": 26,
+     "ppg": 18.7,
+     "papg": 25.0,
+     "rest_days": 10,
+     "travel_miles": 2086,
+     "qb": {
+      "name": "Joe Milton III",
+      "epa_per_play": 0.011,
+      "recent_plays": 169,
+      "changed": false,
+      "last_starter": "Joe Milton III"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "ARI",
+     "name": "Cardinals",
+     "record": "3-9",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "WAS",
+       "home": true,
+       "pf": 17,
+       "pa": 27,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "KC",
+       "home": false,
+       "pf": 7,
+       "pa": 34,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "LA",
+       "home": true,
+       "pf": 6,
+       "pa": 34,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "SEA",
+       "home": false,
+       "pf": 3,
+       "pa": 17,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "DAL",
+       "home": false,
+       "pf": 33,
+       "pa": 30,
+       "result": "W"
+      }
+     ],
+     "off_rank": 28,
+     "def_rank": 30,
+     "ppg": 17.3,
+     "papg": 29.2,
+     "rest_days": 7,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Carson Beck",
+      "epa_per_play": -0.588,
+      "recent_plays": 23,
+      "changed": true,
+      "last_starter": "Josh Johnson"
+     },
+     "missing": [
+      {
+       "name": "Andrew Wingard",
+       "pos": "S",
+       "snap_share": 0.5,
+       "why": "Injured reserve"
+      }
+     ],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.3544,
+    "vegas_home": 0.3409,
+    "spread_home": -4.5
+   }
+  },
+  {
+   "game_id": "2026_13_BUF_NE",
+   "kickoff": "2026-12-06T21:25:00Z",
+   "kickoff_label": "Sun Dec 6, 4:25 PM ET",
+   "away": "BUF",
+   "home": "NE",
+   "venue": "Gillette Stadium",
+   "roof": "outdoors",
+   "division_game": true,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873105",
+   "teams": {
+    "away": {
+     "abbr": "BUF",
+     "name": "Bills",
+     "record": "10-1",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "KC",
+       "home": true,
+       "pf": 13,
+       "pa": 10,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "MIA",
+       "home": true,
+       "pf": 26,
+       "pa": 9,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "NYJ",
+       "home": false,
+       "pf": 31,
+       "pa": 12,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "MIN",
+       "home": false,
+       "pf": 23,
+       "pa": 6,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "BAL",
+       "home": true,
+       "pf": 36,
+       "pa": 10,
+       "result": "W"
+      }
+     ],
+     "off_rank": 5,
+     "def_rank": 8,
+     "ppg": 29.6,
+     "papg": 19.8,
+     "rest_days": 10,
+     "travel_miles": 386,
+     "qb": {
+      "name": "Josh Allen",
+      "epa_per_play": 0.081,
+      "recent_plays": 279,
+      "changed": false,
+      "last_starter": "Josh Allen"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "NE",
+     "name": "Patriots",
+     "record": "6-5",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "LAC",
+       "home": false,
+       "pf": 35,
+       "pa": 10,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "DET",
+       "home": false,
+       "pf": 10,
+       "pa": 35,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "GB",
+       "home": true,
+       "pf": 27,
+       "pa": 45,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "MIA",
+       "home": false,
+       "pf": 24,
+       "pa": 19,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "CHI",
+       "home": false,
+       "pf": 24,
+       "pa": 30,
+       "result": "L"
+      }
+     ],
+     "off_rank": 12,
+     "def_rank": 18,
+     "ppg": 23.3,
+     "papg": 22.9,
+     "rest_days": 7,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Tommy DeVito",
+      "epa_per_play": -0.219,
+      "recent_plays": 136,
+      "changed": false,
+      "last_starter": "Tommy DeVito"
+     },
+     "missing": [],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.2694,
+    "vegas_home": 0.2041,
+    "spread_home": -8.5
+   }
+  },
+  {
+   "game_id": "2026_13_CAR_MIN",
+   "kickoff": "2026-12-06T21:25:00Z",
+   "kickoff_label": "Sun Dec 6, 4:25 PM ET",
+   "away": "CAR",
+   "home": "MIN",
+   "venue": "U.S. Bank Stadium",
+   "roof": "dome",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873106",
+   "teams": {
+    "away": {
+     "abbr": "CAR",
+     "name": "Panthers",
+     "record": "6-5",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "TB",
+       "home": false,
+       "pf": 38,
+       "pa": 20,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "BAL",
+       "home": true,
+       "pf": 35,
+       "pa": 33,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "NO",
+       "home": false,
+       "pf": 20,
+       "pa": 17,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "DEN",
+       "home": true,
+       "pf": 21,
+       "pa": 26,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "GB",
+       "home": false,
+       "pf": 19,
+       "pa": 27,
+       "result": "L"
+      }
+     ],
+     "off_rank": 10,
+     "def_rank": 19,
+     "ppg": 26.5,
+     "papg": 26.3,
+     "rest_days": 6,
+     "travel_miles": 938,
+     "qb": {
+      "name": "Bryce Young",
+      "epa_per_play": 0.024,
+      "recent_plays": 304,
+      "changed": false,
+      "last_starter": "Bryce Young"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "MIN",
+     "name": "Vikings",
+     "record": "8-3",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "ATL",
+       "home": true,
+       "pf": 28,
+       "pa": 14,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "SF",
+       "home": false,
+       "pf": 10,
+       "pa": 35,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "GB",
+       "home": false,
+       "pf": 30,
+       "pa": 10,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "BUF",
+       "home": true,
+       "pf": 6,
+       "pa": 23,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "DET",
+       "home": false,
+       "pf": 15,
+       "pa": 19,
+       "result": "L"
+      }
+     ],
+     "off_rank": 30,
+     "def_rank": 2,
+     "ppg": 19.5,
+     "papg": 15.9,
+     "rest_days": 7,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Kirk Cousins",
+      "epa_per_play": 0.105,
+      "recent_plays": 290,
+      "changed": false,
+      "last_starter": "Kirk Cousins"
+     },
+     "missing": [],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.6241,
+    "vegas_home": 0.7307,
+    "spread_home": 7.0
+   }
+  },
+  {
+   "game_id": "2026_13_HOU_PIT",
+   "kickoff": "2026-12-07T01:20:00Z",
+   "kickoff_label": "Sun Dec 6, 8:20 PM ET",
+   "away": "HOU",
+   "home": "PIT",
+   "venue": "Acrisure Stadium",
+   "roof": "outdoors",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873107",
+   "teams": {
+    "away": {
+     "abbr": "HOU",
+     "name": "Texans",
+     "record": "5-6",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "BAL",
+       "home": true,
+       "pf": 26,
+       "pa": 23,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "IND",
+       "home": true,
+       "pf": 26,
+       "pa": 3,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "CLE",
+       "home": false,
+       "pf": 24,
+       "pa": 27,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "LAC",
+       "home": false,
+       "pf": 44,
+       "pa": 22,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "NYG",
+       "home": true,
+       "pf": 21,
+       "pa": 27,
+       "result": "L"
+      }
+     ],
+     "off_rank": 9,
+     "def_rank": 14,
+     "ppg": 25.9,
+     "papg": 22.3,
+     "rest_days": 7,
+     "travel_miles": 1142,
+     "qb": {
+      "name": "C.J. Stroud",
+      "epa_per_play": 0.196,
+      "recent_plays": 294,
+      "changed": false,
+      "last_starter": "C.J. Stroud"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "PIT",
+     "name": "Steelers",
+     "record": "7-4",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "DEN",
+       "home": true,
+       "pf": 27,
+       "pa": 5,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "PHI",
+       "home": false,
+       "pf": 16,
+       "pa": 19,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "CIN",
+       "home": false,
+       "pf": 18,
+       "pa": 38,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "CLE",
+       "home": true,
+       "pf": 27,
+       "pa": 6,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "NO",
+       "home": false,
+       "pf": 16,
+       "pa": 10,
+       "result": "W"
+      }
+     ],
+     "off_rank": 19,
+     "def_rank": 6,
+     "ppg": 21.9,
+     "papg": 18.7,
+     "rest_days": 9,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Mason Rudolph",
+      "epa_per_play": 0.046,
+      "recent_plays": 77,
+      "changed": false,
+      "last_starter": "Mason Rudolph"
+     },
+     "missing": [
+      {
+       "name": "Aaron Rodgers",
+       "pos": "QB",
+       "snap_share": 0.69,
+       "why": "No longer on roster"
+      }
+     ],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.434,
+    "vegas_home": 0.4513,
+    "spread_home": -2.5
+   }
+  },
+  {
+   "game_id": "2026_13_DAL_SEA",
+   "kickoff": "2026-12-08T01:15:00Z",
+   "kickoff_label": "Mon Dec 7, 8:15 PM ET",
+   "away": "DAL",
+   "home": "SEA",
+   "venue": "Lumen Field",
+   "roof": "outdoors",
+   "division_game": false,
+   "neutral": false,
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873108",
+   "teams": {
+    "away": {
+     "abbr": "DAL",
+     "name": "Cowboys",
+     "record": "5-7",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "PHI",
+       "home": true,
+       "pf": 38,
+       "pa": 39,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 11,
+       "opp": "TEN",
+       "home": true,
+       "pf": 51,
+       "pa": 30,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "SF",
+       "home": true,
+       "pf": 40,
+       "pa": 46,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "IND",
+       "home": false,
+       "pf": 27,
+       "pa": 23,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "ARI",
+       "home": true,
+       "pf": 30,
+       "pa": 33,
+       "result": "L"
+      }
+     ],
+     "off_rank": 3,
+     "def_rank": 32,
+     "ppg": 31.2,
+     "papg": 29.2,
+     "rest_days": 11,
+     "travel_miles": 1669,
+     "qb": {
+      "name": "Dak Prescott",
+      "epa_per_play": 0.173,
+      "recent_plays": 321,
+      "changed": false,
+      "last_starter": "Dak Prescott"
+     },
+     "missing": [],
+     "questionable": []
+    },
+    "home": {
+     "abbr": "SEA",
+     "name": "Seahawks",
+     "record": "6-5",
+     "last5": [
+      {
+       "season": 2026,
+       "week": 12,
+       "opp": "SF",
+       "home": false,
+       "pf": 17,
+       "pa": 20,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 10,
+       "opp": "LV",
+       "home": false,
+       "pf": 21,
+       "pa": 13,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 9,
+       "opp": "ARI",
+       "home": true,
+       "pf": 17,
+       "pa": 3,
+       "result": "W"
+      },
+      {
+       "season": 2026,
+       "week": 8,
+       "opp": "CHI",
+       "home": true,
+       "pf": 17,
+       "pa": 34,
+       "result": "L"
+      },
+      {
+       "season": 2026,
+       "week": 7,
+       "opp": "KC",
+       "home": true,
+       "pf": 20,
+       "pa": 3,
+       "result": "W"
+      }
+     ],
+     "off_rank": 21,
+     "def_rank": 5,
+     "ppg": 21.8,
+     "papg": 17.7,
+     "rest_days": 8,
+     "travel_miles": 0,
+     "qb": {
+      "name": "Sam Darnold",
+      "epa_per_play": -0.061,
+      "recent_plays": 263,
+      "changed": false,
+      "last_starter": "Sam Darnold"
+     },
+     "missing": [
+      {
+       "name": "Drew Lock",
+       "pos": "QB",
+       "snap_share": 0.5,
+       "why": "Injured reserve"
+      }
+     ],
+     "questionable": []
+    }
+   },
+   "reveal": {
+    "model_home": 0.6009,
+    "vegas_home": 0.714,
+    "spread_home": 6.5
+   }
+  }
+ ]
+}
