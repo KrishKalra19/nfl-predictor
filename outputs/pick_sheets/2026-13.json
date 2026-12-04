@@ -2,7 +2,7 @@
  "id": "2026-13",
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-04T07:37:11Z",
+ "generated_at": "2026-12-04T07:47:00Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -339,8 +339,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.2237,
-    "vegas_home": 0.2504,
+    "model_home": 0.2235,
+    "vegas_home": 0.251,
     "spread_home": -7.0
    }
   },
@@ -505,8 +505,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.2451,
-    "vegas_home": 0.318,
+    "model_home": 0.2453,
+    "vegas_home": 0.3149,
     "spread_home": -5.5
    }
   },
@@ -658,8 +658,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3464,
-    "vegas_home": 0.2929,
+    "model_home": 0.3586,
+    "vegas_home": 0.2985,
     "spread_home": -5.5
    }
   },
@@ -811,7 +811,7 @@
     }
    },
    "reveal": {
-    "model_home": 0.5019,
+    "model_home": 0.5018,
     "vegas_home": 0.5912,
     "spread_home": 3.0
    }
@@ -964,8 +964,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.7517,
-    "vegas_home": 0.719,
+    "model_home": 0.7518,
+    "vegas_home": 0.718,
     "spread_home": 6.0
    }
   },
@@ -1131,8 +1131,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3244,
-    "vegas_home": 0.27,
+    "model_home": 0.3127,
+    "vegas_home": 0.2693,
     "spread_home": -6.5
    }
   },
@@ -1284,8 +1284,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3155,
-    "vegas_home": 0.3458,
+    "model_home": 0.3142,
+    "vegas_home": 0.3548,
     "spread_home": -3.5
    }
   },
@@ -1445,7 +1445,7 @@
    },
    "reveal": {
     "model_home": 0.8527,
-    "vegas_home": 0.8946,
+    "vegas_home": 0.8933,
     "spread_home": 16.5
    }
   },
@@ -1604,8 +1604,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3544,
-    "vegas_home": 0.3409,
+    "model_home": 0.3529,
+    "vegas_home": 0.352,
     "spread_home": -4.5
    }
   },
@@ -1757,8 +1757,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.2694,
-    "vegas_home": 0.2041,
+    "model_home": 0.2698,
+    "vegas_home": 0.1911,
     "spread_home": -8.5
    }
   },
@@ -1893,7 +1893,7 @@
       }
      ],
      "off_rank": 30,
-     "def_rank": 2,
+     "def_rank": 1,
      "ppg": 19.5,
      "papg": 15.9,
      "rest_days": 7,
@@ -1910,7 +1910,7 @@
     }
    },
    "reveal": {
-    "model_home": 0.6241,
+    "model_home": 0.6246,
     "vegas_home": 0.7307,
     "spread_home": 7.0
    }
@@ -1978,7 +1978,7 @@
        "result": "L"
       }
      ],
-     "off_rank": 9,
+     "off_rank": 8,
      "def_rank": 14,
      "ppg": 25.9,
      "papg": 22.3,
@@ -2070,8 +2070,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.434,
-    "vegas_home": 0.4513,
+    "model_home": 0.4348,
+    "vegas_home": 0.4463,
     "spread_home": -2.5
    }
   },
@@ -2230,8 +2230,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.6009,
-    "vegas_home": 0.714,
+    "model_home": 0.5878,
+    "vegas_home": 0.7148,
     "spread_home": 6.5
    }
   }
