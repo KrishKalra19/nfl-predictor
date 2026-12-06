@@ -2,7 +2,7 @@
  "id": "2026-13",
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-06T00:42:33Z",
+ "generated_at": "2026-12-06T15:14:48Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -260,7 +260,14 @@
       "changed": false,
       "last_starter": "Joe Burrow"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Demetrius Knight",
+       "pos": "LB",
+       "snap_share": 0.79,
+       "why": "Out (Knee)"
+      }
+     ],
      "questionable": [
       {
        "name": "Tee Higgins",
@@ -273,12 +280,6 @@
        "pos": "QB",
        "starter": true,
        "injury": "Ankle"
-      },
-      {
-       "name": "Demetrius Knight Jr.",
-       "pos": "LB",
-       "starter": true,
-       "injury": "Knee"
       }
      ]
     },
@@ -356,12 +357,6 @@
      ],
      "questionable": [
       {
-       "name": "Harold Fannin Jr.",
-       "pos": "TE",
-       "starter": true,
-       "injury": "Concussion"
-      },
-      {
        "name": "Denzel Boston",
        "pos": "WR",
        "starter": true,
@@ -371,8 +366,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.2164,
-    "vegas_home": 0.2627,
+    "model_home": 0.2225,
+    "vegas_home": 0.2385,
     "spread_home": -7.0
    }
   },
@@ -482,12 +477,6 @@
       {
        "name": "DJ Wonnum",
        "pos": "DE",
-       "starter": false,
-       "injury": "Back"
-      },
-      {
-       "name": "Isiah Pacheco",
-       "pos": "RB",
        "starter": false,
        "injury": "Back"
       }
@@ -613,7 +602,7 @@
    },
    "reveal": {
     "model_home": 0.2309,
-    "vegas_home": 0.2663,
+    "vegas_home": 0.2827,
     "spread_home": -6.5
    }
   },
@@ -847,8 +836,8 @@
    },
    "reveal": {
     "model_home": 0.3376,
-    "vegas_home": 0.2966,
-    "spread_home": -5.5
+    "vegas_home": 0.2762,
+    "spread_home": -6.0
    }
   },
   {
@@ -1064,7 +1053,7 @@
    },
    "reveal": {
     "model_home": 0.5337,
-    "vegas_home": 0.6002,
+    "vegas_home": 0.6062,
     "spread_home": 3.0
    }
   },
@@ -1268,7 +1257,7 @@
    },
    "reveal": {
     "model_home": 0.7096,
-    "vegas_home": 0.719,
+    "vegas_home": 0.7114,
     "spread_home": 6.0
    }
   },
@@ -1497,8 +1486,8 @@
    },
    "reveal": {
     "model_home": 0.3129,
-    "vegas_home": 0.2489,
-    "spread_home": -7.0
+    "vegas_home": 0.2464,
+    "spread_home": -7.5
    }
   },
   {
@@ -1720,7 +1709,7 @@
    },
    "reveal": {
     "model_home": 0.3106,
-    "vegas_home": 0.3614,
+    "vegas_home": 0.3481,
     "spread_home": -3.5
    }
   },
@@ -1918,8 +1907,8 @@
    },
    "reveal": {
     "model_home": 0.858,
-    "vegas_home": 0.9019,
-    "spread_home": 16.5
+    "vegas_home": 0.9172,
+    "spread_home": 17.5
    }
   },
   {
@@ -2123,7 +2112,7 @@
    },
    "reveal": {
     "model_home": 0.3765,
-    "vegas_home": 0.3721,
+    "vegas_home": 0.3517,
     "spread_home": -3.5
    }
   },
@@ -2326,7 +2315,7 @@
    },
    "reveal": {
     "model_home": 0.2399,
-    "vegas_home": 0.1934,
+    "vegas_home": 0.2113,
     "spread_home": -8.5
    }
   },
@@ -2523,7 +2512,7 @@
    },
    "reveal": {
     "model_home": 0.6088,
-    "vegas_home": 0.7373,
+    "vegas_home": 0.7381,
     "spread_home": 7.0
    }
   },
@@ -2710,20 +2699,14 @@
        "pos": "WR",
        "starter": false,
        "injury": "Foot"
-      },
-      {
-       "name": "Gennings Dunker",
-       "pos": "G",
-       "starter": false,
-       "injury": "Knee"
       }
      ]
     }
    },
    "reveal": {
     "model_home": 0.4455,
-    "vegas_home": 0.4529,
-    "spread_home": -1.5
+    "vegas_home": 0.4447,
+    "spread_home": -2.5
    }
   },
   {
@@ -2802,8 +2785,28 @@
       "changed": false,
       "last_starter": "Dak Prescott"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "T.J. Bass",
+       "pos": "G",
+       "snap_share": 0.65,
+       "why": "Out (Knee)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Tyler Booker",
+       "pos": "G",
+       "starter": false,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Malachi Lawrence",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Ankle"
+      }
+     ]
     },
     "home": {
      "abbr": "SEA",
@@ -2871,6 +2874,18 @@
      },
      "missing": [
       {
+       "name": "Anthony Bradford",
+       "pos": "G",
+       "snap_share": 0.68,
+       "why": "Out (Knee)"
+      },
+      {
+       "name": "Abraham Lucas",
+       "pos": "T",
+       "snap_share": 0.56,
+       "why": "Out (Ankle)"
+      },
+      {
        "name": "Drew Lock",
        "pos": "QB",
        "snap_share": 0.5,
@@ -2881,8 +2896,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5902,
-    "vegas_home": 0.7373,
+    "model_home": 0.5795,
+    "vegas_home": 0.7402,
     "spread_home": 7.0
    }
   }
