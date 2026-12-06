@@ -2,7 +2,7 @@
  "id": "2026-13",
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-06T16:54:22Z",
+ "generated_at": "2026-12-06T19:56:30Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -1907,7 +1907,7 @@
    },
    "reveal": {
     "model_home": 0.858,
-    "vegas_home": 0.9158,
+    "vegas_home": 0.9157,
     "spread_home": 16.5
    }
   },
@@ -2315,7 +2315,7 @@
    },
    "reveal": {
     "model_home": 0.2399,
-    "vegas_home": 0.2117,
+    "vegas_home": 0.2137,
     "spread_home": -8.5
    }
   },
@@ -2512,8 +2512,8 @@
    },
    "reveal": {
     "model_home": 0.6088,
-    "vegas_home": 0.7353,
-    "spread_home": 7.0
+    "vegas_home": 0.719,
+    "spread_home": 6.5
    }
   },
   {
@@ -2705,7 +2705,7 @@
    },
    "reveal": {
     "model_home": 0.4455,
-    "vegas_home": 0.4593,
+    "vegas_home": 0.4553,
     "spread_home": -2.5
    }
   },
@@ -2897,7 +2897,7 @@
    },
    "reveal": {
     "model_home": 0.5795,
-    "vegas_home": 0.7402,
+    "vegas_home": 0.7368,
     "spread_home": 7.0
    }
   }
