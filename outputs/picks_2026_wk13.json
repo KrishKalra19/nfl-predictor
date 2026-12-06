@@ -9,8 +9,8 @@
       "away_team": "MIA",
       "home_team": "DEN",
       "p_home": 0.858,
-      "vegas_prob": 0.9172,
-      "spread_line": 17.5,
+      "vegas_prob": 0.9158,
+      "spread_line": 16.5,
       "h_qb_rating": 0.0058,
       "a_qb_rating": -0.2099,
       "h_qb_changed": 0,
@@ -31,7 +31,7 @@
       "confidence": 0.858,
       "vegas_pick": "DEN",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0592
+      "edge_vs_vegas": -0.0579
     },
     {
       "game_id": "2026_13_CIN_CLE",
@@ -39,7 +39,7 @@
       "away_team": "CIN",
       "home_team": "CLE",
       "p_home": 0.2225,
-      "vegas_prob": 0.2385,
+      "vegas_prob": 0.2529,
       "spread_line": -7.0,
       "h_qb_rating": -0.1575,
       "a_qb_rating": 0.1708,
@@ -61,7 +61,7 @@
       "confidence": 0.7775,
       "vegas_pick": "CIN",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0161
+      "edge_vs_vegas": -0.0305
     },
     {
       "game_id": "2026_13_DET_ATL",
@@ -69,7 +69,7 @@
       "away_team": "DET",
       "home_team": "ATL",
       "p_home": 0.2309,
-      "vegas_prob": 0.2827,
+      "vegas_prob": 0.2655,
       "spread_line": -6.5,
       "h_qb_rating": -0.0352,
       "a_qb_rating": 0.1448,
@@ -91,7 +91,7 @@
       "confidence": 0.7691,
       "vegas_pick": "DET",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0518
+      "edge_vs_vegas": -0.0346
     },
     {
       "game_id": "2026_13_BUF_NE",
@@ -99,7 +99,7 @@
       "away_team": "BUF",
       "home_team": "NE",
       "p_home": 0.2399,
-      "vegas_prob": 0.2113,
+      "vegas_prob": 0.2117,
       "spread_line": -8.5,
       "h_qb_rating": -0.1615,
       "a_qb_rating": 0.1189,
@@ -121,7 +121,7 @@
       "confidence": 0.7601,
       "vegas_pick": "BUF",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0286
+      "edge_vs_vegas": 0.0282
     },
     {
       "game_id": "2026_13_LAC_TB",
@@ -129,7 +129,7 @@
       "away_team": "LAC",
       "home_team": "TB",
       "p_home": 0.7096,
-      "vegas_prob": 0.7114,
+      "vegas_prob": 0.713,
       "spread_line": 6.0,
       "h_qb_rating": -0.0244,
       "a_qb_rating": -0.0572,
@@ -151,7 +151,7 @@
       "confidence": 0.7096,
       "vegas_pick": "TB",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0018
+      "edge_vs_vegas": -0.0034
     },
     {
       "game_id": "2026_13_WAS_TEN",
@@ -159,7 +159,7 @@
       "away_team": "WAS",
       "home_team": "TEN",
       "p_home": 0.3106,
-      "vegas_prob": 0.3481,
+      "vegas_prob": 0.3529,
       "spread_line": -3.5,
       "h_qb_rating": -0.0685,
       "a_qb_rating": 0.0118,
@@ -181,7 +181,7 @@
       "confidence": 0.6894,
       "vegas_pick": "WAS",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0376
+      "edge_vs_vegas": -0.0423
     },
     {
       "game_id": "2026_13_SF_NYG",
@@ -189,8 +189,8 @@
       "away_team": "SF",
       "home_team": "NYG",
       "p_home": 0.3129,
-      "vegas_prob": 0.2464,
-      "spread_line": -7.5,
+      "vegas_prob": 0.2489,
+      "spread_line": -7.0,
       "h_qb_rating": -0.0349,
       "a_qb_rating": 0.1793,
       "h_qb_changed": 1,
@@ -211,7 +211,7 @@
       "confidence": 0.6871,
       "vegas_pick": "SF",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0664
+      "edge_vs_vegas": 0.064
     },
     {
       "game_id": "2026_13_GB_NO",
@@ -219,7 +219,7 @@
       "away_team": "GB",
       "home_team": "NO",
       "p_home": 0.3376,
-      "vegas_prob": 0.2762,
+      "vegas_prob": 0.2803,
       "spread_line": -6.0,
       "h_qb_rating": -0.1359,
       "a_qb_rating": 0.1112,
@@ -241,7 +241,7 @@
       "confidence": 0.6624,
       "vegas_pick": "GB",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0614
+      "edge_vs_vegas": 0.0573
     },
     {
       "game_id": "2026_13_PHI_ARI",
@@ -249,7 +249,7 @@
       "away_team": "PHI",
       "home_team": "ARI",
       "p_home": 0.3765,
-      "vegas_prob": 0.3517,
+      "vegas_prob": 0.352,
       "spread_line": -3.5,
       "h_qb_rating": -0.1166,
       "a_qb_rating": -0.0699,
@@ -271,7 +271,7 @@
       "confidence": 0.6235,
       "vegas_pick": "PHI",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0249
+      "edge_vs_vegas": 0.0245
     },
     {
       "game_id": "2026_13_CAR_MIN",
@@ -279,7 +279,7 @@
       "away_team": "CAR",
       "home_team": "MIN",
       "p_home": 0.6088,
-      "vegas_prob": 0.7381,
+      "vegas_prob": 0.7353,
       "spread_line": 7.0,
       "h_qb_rating": 0.0449,
       "a_qb_rating": 0.001,
@@ -301,7 +301,7 @@
       "confidence": 0.6088,
       "vegas_pick": "MIN",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.1293
+      "edge_vs_vegas": -0.1265
     },
     {
       "game_id": "2026_13_DAL_SEA",
@@ -369,7 +369,7 @@
       "away_team": "HOU",
       "home_team": "PIT",
       "p_home": 0.4455,
-      "vegas_prob": 0.4447,
+      "vegas_prob": 0.4593,
       "spread_line": -2.5,
       "h_qb_rating": -0.0383,
       "a_qb_rating": 0.0683,
@@ -391,7 +391,7 @@
       "confidence": 0.5545,
       "vegas_pick": "HOU",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0007
+      "edge_vs_vegas": -0.0138
     },
     {
       "game_id": "2026_13_JAX_CHI",
@@ -399,7 +399,7 @@
       "away_team": "JAX",
       "home_team": "CHI",
       "p_home": 0.5337,
-      "vegas_prob": 0.6062,
+      "vegas_prob": 0.6107,
       "spread_line": 3.0,
       "h_qb_rating": 0.0653,
       "a_qb_rating": 0.1206,
@@ -421,7 +421,7 @@
       "confidence": 0.5337,
       "vegas_pick": "CHI",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0725
+      "edge_vs_vegas": -0.0769
     }
   ]
 }
