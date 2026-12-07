@@ -2,7 +2,7 @@
  "id": "2026-13",
  "season": 2026,
  "week": 13,
- "generated_at": "2026-12-07T00:26:54Z",
+ "generated_at": "2026-12-07T17:24:54Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -1918,7 +1918,7 @@
    "away": "PHI",
    "home": "ARI",
    "venue": "State Farm Stadium",
-   "roof": "",
+   "roof": "open",
    "division_game": false,
    "neutral": false,
    "link": "https://www.espn.com/nfl/game/_/gameId/401873104",
