@@ -2,7 +2,7 @@
  "id": "2026-14",
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-08T21:34:41Z",
+ "generated_at": "2026-12-08T22:04:55Z",
  "injury_report_posted": false,
  "games": [
   {
@@ -20,8 +20,17 @@
     "away": {
      "abbr": "MIN",
      "name": "Vikings",
-     "record": "8-3",
+     "record": "9-3",
      "last5": [
+      {
+       "season": 2026,
+       "week": 13,
+       "opp": "CAR",
+       "home": true,
+       "pf": 30,
+       "pa": 17,
+       "result": "W"
+      },
       {
        "season": 2026,
        "week": 12,
@@ -57,27 +66,18 @@
        "pf": 6,
        "pa": 23,
        "result": "L"
-      },
-      {
-       "season": 2026,
-       "week": 8,
-       "opp": "DET",
-       "home": false,
-       "pf": 15,
-       "pa": 19,
-       "result": "L"
       }
      ],
-     "off_rank": 30,
-     "def_rank": 1,
-     "ppg": 19.5,
-     "papg": 15.9,
+     "off_rank": 27,
+     "def_rank": 3,
+     "ppg": 20.3,
+     "papg": 16.0,
      "rest_days": 4,
      "travel_miles": 1116,
      "qb": {
       "name": "Kirk Cousins",
-      "epa_per_play": 0.105,
-      "recent_plays": 290,
+      "epa_per_play": 0.122,
+      "recent_plays": 304,
       "changed": false,
       "last_starter": "Kirk Cousins"
      },
@@ -202,8 +202,17 @@
     "home": {
      "abbr": "NE",
      "name": "Patriots",
-     "record": "6-5",
+     "record": "7-5",
      "last5": [
+      {
+       "season": 2026,
+       "week": 13,
+       "opp": "BUF",
+       "home": true,
+       "pf": 26,
+       "pa": 24,
+       "result": "W"
+      },
       {
        "season": 2026,
        "week": 12,
@@ -239,27 +248,18 @@
        "pf": 24,
        "pa": 19,
        "result": "W"
-      },
-      {
-       "season": 2026,
-       "week": 7,
-       "opp": "CHI",
-       "home": false,
-       "pf": 24,
-       "pa": 30,
-       "result": "L"
       }
      ],
      "off_rank": 11,
-     "def_rank": 16,
-     "ppg": 23.3,
-     "papg": 22.9,
+     "def_rank": 17,
+     "ppg": 23.5,
+     "papg": 23.0,
      "rest_days": 4,
      "travel_miles": 0,
      "qb": {
       "name": "Tommy DeVito",
-      "epa_per_play": -0.219,
-      "recent_plays": 136,
+      "epa_per_play": -0.143,
+      "recent_plays": 149,
       "changed": false,
       "last_starter": "Tommy DeVito"
      },
@@ -394,7 +394,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4459,
+    "vegas_home": 0.3348,
+    "spread_home": -4.5
+   }
   },
   {
    "game_id": "2026_14_ATL_CLE",
@@ -459,8 +463,8 @@
        "result": "L"
       }
      ],
-     "off_rank": 27,
-     "def_rank": 19,
+     "off_rank": 29,
+     "def_rank": 18,
      "ppg": 18.9,
      "papg": 25.5,
      "rest_days": 7,
@@ -797,7 +801,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.5584,
+    "vegas_home": 0.6666,
+    "spread_home": 4.5
+   }
   },
   {
    "game_id": "2026_14_CHI_MIA",
@@ -863,7 +871,7 @@
       }
      ],
      "off_rank": 12,
-     "def_rank": 9,
+     "def_rank": 7,
      "ppg": 27.3,
      "papg": 20.1,
      "rest_days": 7,
@@ -1062,16 +1070,16 @@
        "result": "L"
       }
      ],
-     "off_rank": 29,
-     "def_rank": 26,
+     "off_rank": 30,
+     "def_rank": 29,
      "ppg": 14.9,
      "papg": 26.2,
      "rest_days": 7,
      "travel_miles": 0,
      "qb": {
       "name": "Kyle McCord",
-      "epa_per_play": -0.308,
-      "recent_plays": 118,
+      "epa_per_play": -0.26,
+      "recent_plays": 148,
       "changed": false,
       "last_starter": "Kyle McCord"
      },
@@ -1200,7 +1208,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.1903,
+    "vegas_home": 0.0751,
+    "spread_home": -16.5
+   }
   },
   {
    "game_id": "2026_14_DEN_NYJ",
@@ -1265,16 +1277,16 @@
        "result": "W"
       }
      ],
-     "off_rank": 20,
-     "def_rank": 13,
+     "off_rank": 14,
+     "def_rank": 12,
      "ppg": 23.5,
      "papg": 20.6,
      "rest_days": 7,
      "travel_miles": 1624,
      "qb": {
       "name": "Bo Nix",
-      "epa_per_play": -0.045,
-      "recent_plays": 297,
+      "epa_per_play": 0.001,
+      "recent_plays": 284,
       "changed": false,
       "last_starter": "Bo Nix"
      },
@@ -1453,8 +1465,8 @@
        "result": "L"
       }
      ],
-     "off_rank": 15,
-     "def_rank": 28,
+     "off_rank": 16,
+     "def_rank": 27,
      "ppg": 20.3,
      "papg": 24.2,
      "rest_days": 14,
@@ -1597,7 +1609,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.3698,
+    "vegas_home": 0.4234,
+    "spread_home": -3.0
+   }
   },
   {
    "game_id": "2026_14_HOU_WAS",
@@ -1614,8 +1630,17 @@
     "away": {
      "abbr": "HOU",
      "name": "Texans",
-     "record": "5-6",
+     "record": "5-7",
      "last5": [
+      {
+       "season": 2026,
+       "week": 13,
+       "opp": "PIT",
+       "home": false,
+       "pf": 10,
+       "pa": 13,
+       "result": "L"
+      },
       {
        "season": 2026,
        "week": 12,
@@ -1651,27 +1676,18 @@
        "pf": 44,
        "pa": 22,
        "result": "W"
-      },
-      {
-       "season": 2026,
-       "week": 7,
-       "opp": "NYG",
-       "home": true,
-       "pf": 21,
-       "pa": 27,
-       "result": "L"
       }
      ],
      "off_rank": 8,
      "def_rank": 14,
-     "ppg": 25.9,
-     "papg": 22.3,
+     "ppg": 24.6,
+     "papg": 21.5,
      "rest_days": 7,
      "travel_miles": 1232,
      "qb": {
       "name": "C.J. Stroud",
-      "epa_per_play": 0.196,
-      "recent_plays": 294,
+      "epa_per_play": 0.161,
+      "recent_plays": 303,
       "changed": false,
       "last_starter": "C.J. Stroud"
      },
@@ -1844,8 +1860,8 @@
        "result": "L"
       }
      ],
-     "off_rank": 17,
-     "def_rank": 17,
+     "off_rank": 19,
+     "def_rank": 16,
      "ppg": 22.1,
      "papg": 23.9,
      "rest_days": 7,
@@ -1988,7 +2004,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4457,
+    "vegas_home": 0.4269,
+    "spread_home": -2.5
+   }
   },
   {
    "game_id": "2026_14_IND_PHI",
@@ -2054,7 +2074,7 @@
       }
      ],
      "off_rank": 31,
-     "def_rank": 23,
+     "def_rank": 22,
      "ppg": 20.1,
      "papg": 27.6,
      "rest_days": 14,
@@ -2248,15 +2268,15 @@
       }
      ],
      "off_rank": 26,
-     "def_rank": 27,
+     "def_rank": 26,
      "ppg": 20.3,
      "papg": 26.2,
      "rest_days": 7,
      "travel_miles": 0,
      "qb": {
       "name": "Joe Milton III",
-      "epa_per_play": 0.011,
-      "recent_plays": 169,
+      "epa_per_play": -0.055,
+      "recent_plays": 168,
       "changed": false,
       "last_starter": "Joe Milton III"
      },
@@ -2391,7 +2411,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.5755,
+    "vegas_home": 0.5857,
+    "spread_home": 3.0
+   }
   },
   {
    "game_id": "2026_14_KC_CIN",
@@ -2457,7 +2481,7 @@
       }
      ],
      "off_rank": 6,
-     "def_rank": 3,
+     "def_rank": 2,
      "ppg": 24.8,
      "papg": 15.5,
      "rest_days": 10,
@@ -2656,7 +2680,7 @@
        "result": "W"
       }
      ],
-     "off_rank": 4,
+     "off_rank": 3,
      "def_rank": 15,
      "ppg": 27.2,
      "papg": 20.9,
@@ -2800,7 +2824,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4476,
+    "vegas_home": 0.4365,
+    "spread_home": -2.5
+   }
   },
   {
    "game_id": "2026_14_NO_CAR",
@@ -3011,8 +3039,17 @@
     "home": {
      "abbr": "CAR",
      "name": "Panthers",
-     "record": "6-5",
+     "record": "6-6",
      "last5": [
+      {
+       "season": 2026,
+       "week": 13,
+       "opp": "MIN",
+       "home": false,
+       "pf": 17,
+       "pa": 30,
+       "result": "L"
+      },
       {
        "season": 2026,
        "week": 12,
@@ -3048,27 +3085,18 @@
        "pf": 21,
        "pa": 26,
        "result": "L"
-      },
-      {
-       "season": 2026,
-       "week": 8,
-       "opp": "GB",
-       "home": false,
-       "pf": 19,
-       "pa": 27,
-       "result": "L"
       }
      ],
      "off_rank": 10,
-     "def_rank": 18,
-     "ppg": 26.5,
-     "papg": 26.3,
+     "def_rank": 23,
+     "ppg": 25.8,
+     "papg": 26.6,
      "rest_days": 7,
      "travel_miles": 0,
      "qb": {
       "name": "Bryce Young",
-      "epa_per_play": 0.024,
-      "recent_plays": 304,
+      "epa_per_play": -0.025,
+      "recent_plays": 303,
       "changed": false,
       "last_starter": "Bryce Young"
      },
@@ -3203,7 +3231,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.7126,
+    "vegas_home": 0.6861,
+    "spread_home": 5.5
+   }
   },
   {
    "game_id": "2026_14_TB_BAL",
@@ -3269,7 +3301,7 @@
       }
      ],
      "off_rank": 25,
-     "def_rank": 7,
+     "def_rank": 6,
      "ppg": 21.9,
      "papg": 21.6,
      "rest_days": 7,
@@ -3462,8 +3494,8 @@
        "result": "L"
       }
      ],
-     "off_rank": 16,
-     "def_rank": 21,
+     "off_rank": 18,
+     "def_rank": 20,
      "ppg": 22.1,
      "papg": 26.7,
      "rest_days": 14,
@@ -3606,7 +3638,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4964,
+    "vegas_home": 0.5534,
+    "spread_home": 2.5
+   }
   },
   {
    "game_id": "2026_14_TEN_DET",
@@ -3859,8 +3895,8 @@
        "result": "W"
       }
      ],
-     "off_rank": 3,
-     "def_rank": 22,
+     "off_rank": 2,
+     "def_rank": 21,
      "ppg": 28.6,
      "papg": 22.6,
      "rest_days": 7,
@@ -4009,7 +4045,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.8017,
+    "vegas_home": 0.7711,
+    "spread_home": 7.5
+   }
   },
   {
    "game_id": "2026_14_LAC_LV",
@@ -4280,8 +4320,8 @@
        "result": "W"
       }
      ],
-     "off_rank": 18,
-     "def_rank": 29,
+     "off_rank": 21,
+     "def_rank": 28,
      "ppg": 24.2,
      "papg": 28.3,
      "rest_days": 14,
@@ -4424,7 +4464,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.5383,
+    "vegas_home": 0.579,
+    "spread_home": 3.0
+   }
   },
   {
    "game_id": "2026_14_LA_SF",
@@ -4490,7 +4534,7 @@
       }
      ],
      "off_rank": 9,
-     "def_rank": 2,
+     "def_rank": 1,
      "ppg": 23.7,
      "papg": 18.1,
      "rest_days": 10,
@@ -4827,7 +4871,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.6034,
+    "vegas_home": 0.6919,
+    "spread_home": 5.5
+   }
   },
   {
    "game_id": "2026_14_NYG_SEA",
@@ -4893,7 +4941,7 @@
       }
      ],
      "off_rank": 13,
-     "def_rank": 20,
+     "def_rank": 19,
      "ppg": 23.6,
      "papg": 23.1,
      "rest_days": 7,
@@ -5044,8 +5092,17 @@
     "home": {
      "abbr": "SEA",
      "name": "Seahawks",
-     "record": "6-5",
+     "record": "7-5",
      "last5": [
+      {
+       "season": 2026,
+       "week": 13,
+       "opp": "DAL",
+       "home": true,
+       "pf": 36,
+       "pa": 10,
+       "result": "W"
+      },
       {
        "season": 2026,
        "week": 12,
@@ -5081,27 +5138,18 @@
        "pf": 17,
        "pa": 34,
        "result": "L"
-      },
-      {
-       "season": 2026,
-       "week": 7,
-       "opp": "KC",
-       "home": true,
-       "pf": 20,
-       "pa": 3,
-       "result": "W"
       }
      ],
-     "off_rank": 21,
-     "def_rank": 5,
-     "ppg": 21.8,
-     "papg": 17.7,
+     "off_rank": 17,
+     "def_rank": 4,
+     "ppg": 23.0,
+     "papg": 17.1,
      "rest_days": 6,
      "travel_miles": 0,
      "qb": {
       "name": "Sam Darnold",
-      "epa_per_play": -0.061,
-      "recent_plays": 263,
+      "epa_per_play": -0.031,
+      "recent_plays": 275,
       "changed": false,
       "last_starter": "Sam Darnold"
      },
@@ -5230,7 +5278,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.7183,
+    "vegas_home": 0.7366,
+    "spread_home": 7.0
+   }
   },
   {
    "game_id": "2026_14_BUF_GB",
@@ -5247,8 +5299,17 @@
     "away": {
      "abbr": "BUF",
      "name": "Bills",
-     "record": "10-1",
+     "record": "10-2",
      "last5": [
+      {
+       "season": 2026,
+       "week": 13,
+       "opp": "NE",
+       "home": false,
+       "pf": 24,
+       "pa": 26,
+       "result": "L"
+      },
       {
        "season": 2026,
        "week": 12,
@@ -5284,27 +5345,18 @@
        "pf": 23,
        "pa": 6,
        "result": "W"
-      },
-      {
-       "season": 2026,
-       "week": 8,
-       "opp": "BAL",
-       "home": true,
-       "pf": 36,
-       "pa": 10,
-       "result": "W"
       }
      ],
      "off_rank": 5,
-     "def_rank": 8,
-     "ppg": 29.6,
-     "papg": 19.8,
+     "def_rank": 9,
+     "ppg": 29.2,
+     "papg": 20.3,
      "rest_days": 7,
      "travel_miles": 479,
      "qb": {
       "name": "Josh Allen",
-      "epa_per_play": 0.081,
-      "recent_plays": 279,
+      "epa_per_play": 0.065,
+      "recent_plays": 274,
       "changed": false,
       "last_starter": "Josh Allen"
      },
@@ -5477,8 +5529,8 @@
        "result": "W"
       }
      ],
-     "off_rank": 14,
-     "def_rank": 12,
+     "off_rank": 15,
+     "def_rank": 13,
      "ppg": 22.7,
      "papg": 22.2,
      "rest_days": 7,
@@ -5609,7 +5661,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.3741,
+    "vegas_home": 0.4329,
+    "spread_home": -2.5
+   }
   },
   {
    "game_id": "2026_14_PIT_JAX",
@@ -5626,8 +5682,17 @@
     "away": {
      "abbr": "PIT",
      "name": "Steelers",
-     "record": "7-4",
+     "record": "8-4",
      "last5": [
+      {
+       "season": 2026,
+       "week": 13,
+       "opp": "HOU",
+       "home": true,
+       "pf": 13,
+       "pa": 10,
+       "result": "W"
+      },
       {
        "season": 2026,
        "week": 12,
@@ -5663,27 +5728,18 @@
        "pf": 27,
        "pa": 6,
        "result": "W"
-      },
-      {
-       "season": 2026,
-       "week": 7,
-       "opp": "NO",
-       "home": false,
-       "pf": 16,
-       "pa": 10,
-       "result": "W"
       }
      ],
-     "off_rank": 19,
-     "def_rank": 6,
-     "ppg": 21.9,
-     "papg": 18.7,
+     "off_rank": 20,
+     "def_rank": 8,
+     "ppg": 21.2,
+     "papg": 18.0,
      "rest_days": 8,
      "travel_miles": 705,
      "qb": {
       "name": "Mason Rudolph",
-      "epa_per_play": 0.046,
-      "recent_plays": 77,
+      "epa_per_play": 0.128,
+      "recent_plays": 106,
       "changed": false,
       "last_starter": "Mason Rudolph"
      },
@@ -5869,7 +5925,7 @@
       }
      ],
      "off_rank": 7,
-     "def_rank": 4,
+     "def_rank": 5,
      "ppg": 27.8,
      "papg": 17.8,
      "rest_days": 8,
@@ -6012,7 +6068,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.6562,
+    "vegas_home": 0.7078,
+    "spread_home": 6.5
+   }
   }
  ]
 }
