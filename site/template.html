@@ -107,6 +107,8 @@
         <p class="small muted">Every prediction made in real time this season, frozen at kickoff and graded after. These games were never available for tuning. <a href="data/live_log.csv">Download the full log (CSV)</a>.</p>
       </div>
       <div class="live-row" id="live-row"></div>
+      <div class="tbl" id="live-weeks-box" hidden><table><thead><tr><th>Week</th><th>Games</th><th>Model</th><th>Vegas</th><th>Krish</th></tr></thead><tbody id="live-weeks"></tbody></table></div>
+      <p class="small muted">Each cell is won–lost and log-loss (lower is better). Krish is graded only on the games he picked that week.</p>
     </div>
 
     <div class="pipeline" aria-label="Pipeline">
@@ -394,6 +396,26 @@ else {
     liveRow.append(d);
   }
   liveRow.append(el("span", "small muted", `${L.games} games since ${L.since}. Too early to read much into; a meaningful sample takes a few hundred.`));
+  // week by week, newest first
+  const wb = document.getElementById("live-weeks");
+  const cell = (r, d, ll, best) => { const td = el("td", "mono" + (best ? " best" : "")); td.textContent = `${r}–${d - r} · ${ll.toFixed(3)}`; return td; };
+  for (const w of (L.weeks || []).slice().reverse()) {
+    const mine = DATA.graded.filter((g) => g.season === w.season && g.week === w.week);
+    const you = mine.length ? (() => {
+      const dec = mine.filter((g) => g.y !== 0.5 && Math.abs(g.you - 0.5) > 0.004);
+      return { right: dec.filter((g) => (g.you > 0.5) === (g.y === 1)).length, decided: dec.length,
+               log_loss: mine.reduce((a, g) => a + ll(g.you, g.y), 0) / mine.length, n: mine.length };
+    })() : null;
+    const best = Math.min(w.model.log_loss, w.vegas.log_loss);
+    const tr = el("tr");
+    tr.append(el("td", null, `Week ${w.week}`), el("td", "mono", String(w.games)),
+      cell(w.model.right, w.model.decided, w.model.log_loss, w.model.log_loss === best),
+      cell(w.vegas.right, w.vegas.decided, w.vegas.log_loss, w.vegas.log_loss === best));
+    if (you) { const td = cell(you.right, you.decided, you.log_loss, false); if (you.n < w.games) td.append(el("span", "muted", ` (${you.n})`)); tr.append(td); }
+    else tr.append(el("td", "muted", "—"));
+    wb.append(tr);
+  }
+  if ((L.weeks || []).length) document.getElementById("live-weeks-box").hidden = false;
 }
 const verdicts = document.getElementById("verdicts");
 const home = m("Always pick home");

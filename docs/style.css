@@ -176,3 +176,5 @@ footer { font-size: .78rem; color: var(--muted); border-top: 1px solid var(--lin
 .case.sealed .ruling, .case.sealed .lines, .case.sealed .opposing { display: none; }
 .seal-note { font-style: italic; }
 #associates { display: flex; flex-direction: column; gap: 8px; }
+
+.tbl td.best { color: var(--brass); }

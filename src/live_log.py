@@ -85,8 +85,17 @@ def summary(log=None):
         dec = y != 0.5
         return {"right": int(((p > 0.5) == (y == 1))[dec].sum()), "decided": int(dec.sum()),
                 "log_loss": float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)))}
+    weeks = []
+    for (s, w), g in d.groupby(["season", "week"]):
+        yw = g["home_won"].astype(float).to_numpy()
+        row = {"season": int(s), "week": int(w), "games": int(len(g))}
+        for k, col in (("model", "p_home"), ("vegas", "vegas_home")):
+            p = np.clip(g[col].astype(float).to_numpy(), 1e-6, 1 - 1e-6)
+            row[k] = {"right": int(((p > 0.5) == (yw == 1))[yw != 0.5].sum()), "decided": int((yw != 0.5).sum()),
+                      "log_loss": float(-np.mean(yw * np.log(p) + (1 - yw) * np.log(1 - p)))}
+        weeks.append(row)
     return {"games": int(len(d)), "since": f"{LAUNCH[0]} week {LAUNCH[1]}",
-            "model": score(d["p_home"]), "vegas": score(d["vegas_home"])}
+            "model": score(d["p_home"]), "vegas": score(d["vegas_home"]), "weeks": weeks}
 
 
 if __name__ == "__main__":
