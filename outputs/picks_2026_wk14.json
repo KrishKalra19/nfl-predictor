@@ -9,7 +9,7 @@
       "away_team": "CHI",
       "home_team": "MIA",
       "p_home": 0.1565,
-      "vegas_prob": 0.1068,
+      "vegas_prob": 0.1093,
       "spread_line": -15.5,
       "h_qb_rating": -0.1916,
       "a_qb_rating": 0.0678,
@@ -31,7 +31,7 @@
       "confidence": 0.8435,
       "vegas_pick": "CHI",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0498
+      "edge_vs_vegas": 0.0473
     },
     {
       "game_id": "2026_14_TEN_DET",
@@ -39,7 +39,7 @@
       "away_team": "TEN",
       "home_team": "DET",
       "p_home": 0.8146,
-      "vegas_prob": 0.8115,
+      "vegas_prob": 0.8213,
       "spread_line": 9.5,
       "h_qb_rating": 0.1437,
       "a_qb_rating": -0.0497,
@@ -61,7 +61,7 @@
       "confidence": 0.8146,
       "vegas_pick": "DET",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0031
+      "edge_vs_vegas": -0.0067
     },
     {
       "game_id": "2026_14_NYG_SEA",
@@ -69,7 +69,7 @@
       "away_team": "NYG",
       "home_team": "SEA",
       "p_home": 0.7188,
-      "vegas_prob": 0.7541,
+      "vegas_prob": 0.7661,
       "spread_line": 7.5,
       "h_qb_rating": 0.0243,
       "a_qb_rating": -0.0213,
@@ -91,7 +91,7 @@
       "confidence": 0.7188,
       "vegas_pick": "SEA",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0354
+      "edge_vs_vegas": -0.0473
     },
     {
       "game_id": "2026_14_NO_CAR",
@@ -99,7 +99,7 @@
       "away_team": "NO",
       "home_team": "CAR",
       "p_home": 0.7051,
-      "vegas_prob": 0.6817,
+      "vegas_prob": 0.6901,
       "spread_line": 5.5,
       "h_qb_rating": 0.0022,
       "a_qb_rating": -0.1397,
@@ -121,7 +121,7 @@
       "confidence": 0.7051,
       "vegas_pick": "CAR",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0234
+      "edge_vs_vegas": 0.015
     },
     {
       "game_id": "2026_14_PIT_JAX",
@@ -129,7 +129,7 @@
       "away_team": "PIT",
       "home_team": "JAX",
       "p_home": 0.6658,
-      "vegas_prob": 0.7207,
+      "vegas_prob": 0.7238,
       "spread_line": 6.5,
       "h_qb_rating": 0.0893,
       "a_qb_rating": -0.0042,
@@ -151,7 +151,7 @@
       "confidence": 0.6658,
       "vegas_pick": "JAX",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0549
+      "edge_vs_vegas": -0.058
     },
     {
       "game_id": "2026_14_BUF_GB",
@@ -159,7 +159,7 @@
       "away_team": "BUF",
       "home_team": "GB",
       "p_home": 0.3664,
-      "vegas_prob": 0.4347,
+      "vegas_prob": 0.4293,
       "spread_line": -2.5,
       "h_qb_rating": 0.1167,
       "a_qb_rating": 0.1112,
@@ -181,7 +181,7 @@
       "confidence": 0.6336,
       "vegas_pick": "BUF",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0683
+      "edge_vs_vegas": -0.0629
     },
     {
       "game_id": "2026_14_LA_SF",
@@ -219,7 +219,7 @@
       "away_team": "DEN",
       "home_team": "NYJ",
       "p_home": 0.3862,
-      "vegas_prob": 0.4104,
+      "vegas_prob": 0.4153,
       "spread_line": -3.0,
       "h_qb_rating": -0.0172,
       "a_qb_rating": 0.0296,
@@ -241,7 +241,7 @@
       "confidence": 0.6138,
       "vegas_pick": "DEN",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0243
+      "edge_vs_vegas": -0.0292
     },
     {
       "game_id": "2026_14_IND_PHI",
@@ -249,8 +249,8 @@
       "away_team": "IND",
       "home_team": "PHI",
       "p_home": 0.6054,
-      "vegas_prob": 0.5628,
-      "spread_line": 2.5,
+      "vegas_prob": 0.5975,
+      "spread_line": 3.0,
       "h_qb_rating": -0.0722,
       "a_qb_rating": -0.0609,
       "h_qb_changed": 0,
@@ -271,7 +271,7 @@
       "confidence": 0.6054,
       "vegas_pick": "PHI",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0427
+      "edge_vs_vegas": 0.0079
     },
     {
       "game_id": "2026_14_MIN_NE",
@@ -279,7 +279,7 @@
       "away_team": "MIN",
       "home_team": "NE",
       "p_home": 0.4064,
-      "vegas_prob": 0.3279,
+      "vegas_prob": 0.312,
       "spread_line": -4.5,
       "h_qb_rating": -0.1384,
       "a_qb_rating": 0.0604,
@@ -301,7 +301,7 @@
       "confidence": 0.5936,
       "vegas_pick": "MIN",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0786
+      "edge_vs_vegas": 0.0944
     },
     {
       "game_id": "2026_14_ATL_CLE",
@@ -309,7 +309,7 @@
       "away_team": "ATL",
       "home_team": "CLE",
       "p_home": 0.5928,
-      "vegas_prob": 0.6141,
+      "vegas_prob": 0.6042,
       "spread_line": 3.0,
       "h_qb_rating": -0.137,
       "a_qb_rating": -0.0971,
@@ -331,7 +331,7 @@
       "confidence": 0.5928,
       "vegas_pick": "CLE",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0212
+      "edge_vs_vegas": -0.0114
     },
     {
       "game_id": "2026_14_HOU_WAS",
@@ -339,7 +339,7 @@
       "away_team": "HOU",
       "home_team": "WAS",
       "p_home": 0.4303,
-      "vegas_prob": 0.4137,
+      "vegas_prob": 0.412,
       "spread_line": -3.0,
       "h_qb_rating": 0.0032,
       "a_qb_rating": 0.0675,
@@ -361,7 +361,7 @@
       "confidence": 0.5697,
       "vegas_pick": "HOU",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": 0.0166
+      "edge_vs_vegas": 0.0182
     },
     {
       "game_id": "2026_14_LAC_LV",
@@ -369,8 +369,8 @@
       "away_team": "LAC",
       "home_team": "LV",
       "p_home": 0.5378,
-      "vegas_prob": 0.5824,
-      "spread_line": 2.5,
+      "vegas_prob": 0.6077,
+      "spread_line": 3.0,
       "h_qb_rating": -0.0168,
       "a_qb_rating": -0.0531,
       "h_qb_changed": 0,
@@ -391,7 +391,7 @@
       "confidence": 0.5378,
       "vegas_pick": "LV",
       "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0446
+      "edge_vs_vegas": -0.0699
     },
     {
       "game_id": "2026_14_KC_CIN",
@@ -429,7 +429,7 @@
       "away_team": "TB",
       "home_team": "BAL",
       "p_home": 0.4981,
-      "vegas_prob": 0.5579,
+      "vegas_prob": 0.556,
       "spread_line": 2.5,
       "h_qb_rating": -0.028,
       "a_qb_rating": -0.0046,
@@ -451,7 +451,7 @@
       "confidence": 0.5019,
       "vegas_pick": "BAL",
       "agrees_with_vegas": false,
-      "edge_vs_vegas": -0.0598
+      "edge_vs_vegas": -0.0579
     }
   ]
 }
