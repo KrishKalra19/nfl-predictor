@@ -2,7 +2,7 @@
  "id": "2026-14",
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-11T05:07:38Z",
+ "generated_at": "2026-12-11T23:20:48Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -248,7 +248,14 @@
       "changed": false,
       "last_starter": "Andy Dalton"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Michael Penix",
+       "pos": "QB",
+       "snap_share": 0.76,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     },
     "home": {
@@ -327,8 +334,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5928,
-    "vegas_home": 0.6042,
+    "model_home": 0.613,
+    "vegas_home": 0.6087,
     "spread_home": 3.0
    }
   },
@@ -395,7 +402,7 @@
        "result": "W"
       }
      ],
-     "off_rank": 12,
+     "off_rank": 11,
      "def_rank": 7,
      "ppg": 27.3,
      "papg": 20.1,
@@ -487,8 +494,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.1565,
-    "vegas_home": 0.1093,
+    "model_home": 0.1563,
+    "vegas_home": 0.1055,
     "spread_home": -15.5
    }
   },
@@ -640,8 +647,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3862,
-    "vegas_home": 0.4153,
+    "model_home": 0.3882,
+    "vegas_home": 0.412,
     "spread_home": -3.0
    }
   },
@@ -776,7 +783,7 @@
       }
      ],
      "off_rank": 19,
-     "def_rank": 16,
+     "def_rank": 17,
      "ppg": 22.1,
      "papg": 23.9,
      "rest_days": 7,
@@ -793,8 +800,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4303,
-    "vegas_home": 0.412,
+    "model_home": 0.4411,
+    "vegas_home": 0.4088,
     "spread_home": -3.0
    }
   },
@@ -953,8 +960,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.6054,
-    "vegas_home": 0.5975,
+    "model_home": 0.6059,
+    "vegas_home": 0.583,
     "spread_home": 3.0
    }
   },
@@ -1022,7 +1029,7 @@
       }
      ],
      "off_rank": 6,
-     "def_rank": 2,
+     "def_rank": 3,
      "ppg": 24.8,
      "papg": 15.5,
      "rest_days": 10,
@@ -1089,7 +1096,7 @@
       }
      ],
      "off_rank": 3,
-     "def_rank": 15,
+     "def_rank": 16,
      "ppg": 27.2,
      "papg": 20.9,
      "rest_days": 7,
@@ -1106,8 +1113,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4729,
-    "vegas_home": 0.4329,
+    "model_home": 0.4728,
+    "vegas_home": 0.4391,
     "spread_home": -2.5
    }
   },
@@ -1259,8 +1266,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.7051,
-    "vegas_home": 0.6901,
+    "model_home": 0.7048,
+    "vegas_home": 0.683,
     "spread_home": 5.5
    }
   },
@@ -1412,8 +1419,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4981,
-    "vegas_home": 0.556,
+    "model_home": 0.4967,
+    "vegas_home": 0.5553,
     "spread_home": 2.5
    }
   },
@@ -1580,8 +1587,8 @@
    },
    "reveal": {
     "model_home": 0.8146,
-    "vegas_home": 0.8213,
-    "spread_home": 9.5
+    "vegas_home": 0.8233,
+    "spread_home": 10.0
    }
   },
   {
@@ -1732,8 +1739,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5378,
-    "vegas_home": 0.6077,
+    "model_home": 0.5391,
+    "vegas_home": 0.6062,
     "spread_home": 3.0
    }
   },
@@ -1801,7 +1808,7 @@
       }
      ],
      "off_rank": 9,
-     "def_rank": 1,
+     "def_rank": 2,
      "ppg": 23.7,
      "papg": 18.1,
      "rest_days": 10,
@@ -1892,8 +1899,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.6254,
-    "vegas_home": 0.6949,
+    "model_home": 0.6292,
+    "vegas_home": 0.6978,
     "spread_home": 5.5
    }
   },
@@ -2042,6 +2049,12 @@
      },
      "missing": [
       {
+       "name": "Anthony Bradford",
+       "pos": "G",
+       "snap_share": 0.68,
+       "why": "Injured reserve"
+      },
+      {
        "name": "Drew Lock",
        "pos": "QB",
        "snap_share": 0.5,
@@ -2052,9 +2065,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.7188,
-    "vegas_home": 0.7661,
-    "spread_home": 7.5
+    "model_home": 0.705,
+    "vegas_home": 0.7928,
+    "spread_home": 9.5
    }
   },
   {
@@ -2205,8 +2218,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3664,
-    "vegas_home": 0.4293,
+    "model_home": 0.366,
+    "vegas_home": 0.4329,
     "spread_home": -2.5
    }
   },
@@ -2366,7 +2379,7 @@
    },
    "reveal": {
     "model_home": 0.6658,
-    "vegas_home": 0.7238,
+    "vegas_home": 0.7173,
     "spread_home": 6.5
    }
   }
