@@ -2,7 +2,7 @@
  "id": "2026-14",
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-12T17:15:10Z",
+ "generated_at": "2026-12-13T15:15:33Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -379,7 +379,7 @@
    },
    "reveal": {
     "model_home": 0.6095,
-    "vegas_home": 0.6087,
+    "vegas_home": 0.6057,
     "spread_home": 3.0
    }
   },
@@ -577,8 +577,8 @@
    },
    "reveal": {
     "model_home": 0.1461,
-    "vegas_home": 0.1,
-    "spread_home": -15.5
+    "vegas_home": 0.0814,
+    "spread_home": -16.5
    }
   },
   {
@@ -762,7 +762,7 @@
    },
    "reveal": {
     "model_home": 0.3882,
-    "vegas_home": 0.412,
+    "vegas_home": 0.3908,
     "spread_home": -3.0
    }
   },
@@ -955,7 +955,7 @@
    },
    "reveal": {
     "model_home": 0.4499,
-    "vegas_home": 0.4088,
+    "vegas_home": 0.3983,
     "spread_home": -3.0
    }
   },
@@ -1160,7 +1160,7 @@
    },
    "reveal": {
     "model_home": 0.5839,
-    "vegas_home": 0.5783,
+    "vegas_home": 0.5749,
     "spread_home": 3.0
    }
   },
@@ -1313,7 +1313,7 @@
    },
    "reveal": {
     "model_home": 0.4744,
-    "vegas_home": 0.4365,
+    "vegas_home": 0.4383,
     "spread_home": -2.5
    }
   },
@@ -1505,7 +1505,7 @@
    },
    "reveal": {
     "model_home": 0.7236,
-    "vegas_home": 0.6837,
+    "vegas_home": 0.6931,
     "spread_home": 5.5
    }
   },
@@ -1703,7 +1703,7 @@
    },
    "reveal": {
     "model_home": 0.4832,
-    "vegas_home": 0.5553,
+    "vegas_home": 0.5487,
     "spread_home": 2.5
    }
   },
@@ -1938,8 +1938,8 @@
    },
    "reveal": {
     "model_home": 0.8209,
-    "vegas_home": 0.8236,
-    "spread_home": 10.0
+    "vegas_home": 0.8093,
+    "spread_home": 9.5
    }
   },
   {
@@ -2117,7 +2117,7 @@
    },
    "reveal": {
     "model_home": 0.5527,
-    "vegas_home": 0.6092,
+    "vegas_home": 0.6017,
     "spread_home": 3.0
    }
   },
@@ -2316,7 +2316,7 @@
    },
    "reveal": {
     "model_home": 0.6389,
-    "vegas_home": 0.6995,
+    "vegas_home": 0.6752,
     "spread_home": 5.5
    }
   },
@@ -2398,12 +2398,6 @@
      },
      "missing": [],
      "questionable": [
-      {
-       "name": "Tyrone Tracy Jr.",
-       "pos": "RB",
-       "starter": false,
-       "injury": "Hamstring"
-      },
       {
        "name": "Korie Black",
        "pos": "CB",
@@ -2508,7 +2502,7 @@
    },
    "reveal": {
     "model_home": 0.695,
-    "vegas_home": 0.7964,
+    "vegas_home": 0.7919,
     "spread_home": 9.5
    }
   },
@@ -2699,7 +2693,7 @@
    },
    "reveal": {
     "model_home": 0.3747,
-    "vegas_home": 0.4329,
+    "vegas_home": 0.4322,
     "spread_home": -2.5
    }
   },
@@ -2780,7 +2774,14 @@
       "last_starter": "Mason Rudolph"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Rico Dowdle",
+       "pos": "RB",
+       "starter": false,
+       "injury": "Concussion"
+      }
+     ]
     },
     "home": {
      "abbr": "JAX",
@@ -2854,12 +2855,19 @@
        "why": "Injured reserve"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Bhayshul Tuten",
+       "pos": "RB",
+       "starter": false,
+       "injury": "Ankle"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.6658,
-    "vegas_home": 0.7213,
+    "model_home": 0.6622,
+    "vegas_home": 0.7205,
     "spread_home": 6.5
    }
   }
