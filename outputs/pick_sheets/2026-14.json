@@ -2,7 +2,7 @@
  "id": "2026-14",
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-13T16:55:01Z",
+ "generated_at": "2026-12-13T19:59:34Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -1893,7 +1893,7 @@
        "name": "Penei Sewell",
        "pos": "T",
        "snap_share": 0.75,
-       "why": "Out (Knee)"
+       "why": "Injured reserve"
       },
       {
        "name": "Malcolm Rodriguez",
@@ -2116,8 +2116,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5527,
-    "vegas_home": 0.6012,
+    "model_home": 0.5538,
+    "vegas_home": 0.5981,
     "spread_home": 3.0
    }
   },
@@ -2315,9 +2315,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.6389,
-    "vegas_home": 0.6742,
-    "spread_home": 5.5
+    "model_home": 0.6385,
+    "vegas_home": 0.6719,
+    "spread_home": 4.5
    }
   },
   {
@@ -2501,8 +2501,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.695,
-    "vegas_home": 0.7811,
+    "model_home": 0.6918,
+    "vegas_home": 0.7892,
     "spread_home": 9.5
    }
   },
@@ -2692,8 +2692,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3747,
-    "vegas_home": 0.4322,
+    "model_home": 0.3768,
+    "vegas_home": 0.4234,
     "spread_home": -2.5
    }
   },
@@ -2867,7 +2867,7 @@
    },
    "reveal": {
     "model_home": 0.6622,
-    "vegas_home": 0.7205,
+    "vegas_home": 0.7114,
     "spread_home": 6.5
    }
   }
