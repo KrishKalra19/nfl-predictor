@@ -2,7 +2,7 @@
  "id": "2026-14",
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-14T05:07:04Z",
+ "generated_at": "2026-12-15T00:30:04Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -2835,7 +2835,7 @@
       }
      ],
      "off_rank": 7,
-     "def_rank": 5,
+     "def_rank": 4,
      "ppg": 27.8,
      "papg": 17.8,
      "rest_days": 8,
@@ -2866,9 +2866,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.6619,
-    "vegas_home": 0.7106,
-    "spread_home": 6.5
+    "model_home": 0.663,
+    "vegas_home": 0.6949,
+    "spread_home": 5.5
    }
   }
  ]
