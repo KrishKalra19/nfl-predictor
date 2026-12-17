@@ -2,8 +2,8 @@
  "id": "2026-15",
  "season": 2026,
  "week": 15,
- "generated_at": "2026-12-15T15:14:15Z",
- "injury_report_posted": false,
+ "generated_at": "2026-12-17T20:11:21Z",
+ "injury_report_posted": true,
  "games": [
   {
    "game_id": "2026_15_SF_LAC",
@@ -81,8 +81,40 @@
       "changed": false,
       "last_starter": "Brock Purdy"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Deommodore Lenoir",
+       "pos": "DB",
+       "snap_share": 0.89,
+       "why": "Out (Knee)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Mike Evans",
+       "pos": "WR",
+       "starter": true,
+       "injury": "Achilles"
+      },
+      {
+       "name": "Dre Greenlaw",
+       "pos": "LB",
+       "starter": true,
+       "injury": "Neck"
+      },
+      {
+       "name": "Dominick Puni",
+       "pos": "G",
+       "starter": true,
+       "injury": "Knee"
+      },
+      {
+       "name": "Deebo Samuel Sr.",
+       "pos": "WR",
+       "starter": false,
+       "injury": "Shoulder"
+      }
+     ]
     },
     "home": {
      "abbr": "LAC",
@@ -149,13 +181,32 @@
       "last_starter": "Justin Herbert"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Derwin James",
+       "pos": "S",
+       "starter": false,
+       "injury": "Hamstring"
+      },
+      {
+       "name": "Tre Harris",
+       "pos": "WR",
+       "starter": false,
+       "injury": "Back"
+      },
+      {
+       "name": "Travis Burke",
+       "pos": "T",
+       "starter": false,
+       "injury": "Shoulder"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.2012,
-    "vegas_home": 0.1637,
-    "spread_home": -11.5
+    "model_home": 0.1866,
+    "vegas_home": 0.1842,
+    "spread_home": -10.0
    }
   },
   {
@@ -301,13 +352,20 @@
       "changed": false,
       "last_starter": "Joe Milton III"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Jonathan Greenard",
+       "pos": "LB",
+       "snap_share": 0.52,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.2318,
-    "vegas_home": 0.1619,
+    "model_home": 0.2188,
+    "vegas_home": 0.1674,
     "spread_home": -11.5
    }
   },
@@ -387,7 +445,14 @@
       "changed": false,
       "last_starter": "Caleb Williams"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Devin Bush Jr.",
+       "pos": "LB",
+       "snap_share": 0.86,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     },
     "home": {
@@ -459,9 +524,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.5935,
-    "vegas_home": 0.5749,
-    "spread_home": 2.5
+    "model_home": 0.5997,
+    "vegas_home": 0.5912,
+    "spread_home": 3.0
    }
   },
   {
@@ -540,7 +605,14 @@
       "changed": false,
       "last_starter": "Andy Dalton"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Michael Penix",
+       "pos": "QB",
+       "snap_share": 0.51,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     },
     "home": {
@@ -612,8 +684,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.6758,
-    "vegas_home": 0.6795,
+    "model_home": 0.701,
+    "vegas_home": 0.6889,
     "spread_home": 5.5
    }
   },
@@ -765,8 +837,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5681,
-    "vegas_home": 0.5609,
+    "model_home": 0.5416,
+    "vegas_home": 0.5534,
     "spread_home": 2.5
    }
   },
@@ -918,8 +990,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4344,
-    "vegas_home": 0.3493,
+    "model_home": 0.4106,
+    "vegas_home": 0.3639,
     "spread_home": -3.5
    }
   },
@@ -999,7 +1071,14 @@
       "changed": false,
       "last_starter": "Shedeur Sanders"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Carson Schwesinger",
+       "pos": "LB",
+       "snap_share": 0.68,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     },
     "home": {
@@ -1071,8 +1150,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5561,
-    "vegas_home": 0.579,
+    "model_home": 0.5764,
+    "vegas_home": 0.5756,
     "spread_home": 3.0
    }
   },
@@ -1224,8 +1303,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.51,
-    "vegas_home": 0.5055,
+    "model_home": 0.539,
+    "vegas_home": 0.49,
     "spread_home": -1.5
    }
   },
@@ -1377,9 +1456,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.4055,
-    "vegas_home": 0.6047,
-    "spread_home": 3.5
+    "model_home": 0.4223,
+    "vegas_home": 0.5896,
+    "spread_home": 3.0
    }
   },
   {
@@ -1458,7 +1537,14 @@
       "changed": false,
       "last_starter": "Kyle McCord"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Chris Johnson",
+       "pos": "CB",
+       "snap_share": 0.73,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     },
     "home": {
@@ -1525,13 +1611,20 @@
       "changed": false,
       "last_starter": "Jordan Love"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Tucker Kraft",
+       "pos": "TE",
+       "snap_share": 0.78,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.8156,
-    "vegas_home": 0.8783,
+    "model_home": 0.8362,
+    "vegas_home": 0.8619,
     "spread_home": 13.5
    }
   },
@@ -1683,8 +1776,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.7244,
-    "vegas_home": 0.7214,
+    "model_home": 0.7229,
+    "vegas_home": 0.7388,
     "spread_home": 6.5
    }
   },
@@ -1836,9 +1929,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.4532,
-    "vegas_home": 0.3726,
-    "spread_home": -3.5
+    "model_home": 0.3891,
+    "vegas_home": 0.3215,
+    "spread_home": -5.5
    }
   },
   {
@@ -1917,7 +2010,14 @@
       "changed": false,
       "last_starter": "Dak Prescott"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "T.J. Bass",
+       "pos": "G",
+       "snap_share": 0.65,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     },
     "home": {
@@ -1984,13 +2084,20 @@
       "changed": false,
       "last_starter": "Matthew Stafford"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Warren McClendon",
+       "pos": "OL",
+       "snap_share": 0.99,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.6326,
-    "vegas_home": 0.6571,
+    "model_home": 0.6035,
+    "vegas_home": 0.6274,
     "spread_home": 3.5
    }
   },
@@ -2142,9 +2249,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.256,
+    "model_home": 0.2545,
     "vegas_home": 0.2731,
-    "spread_home": -6.5
+    "spread_home": -7.0
    }
   },
   {
@@ -2223,7 +2330,14 @@
       "changed": false,
       "last_starter": "Jared Goff"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Penei Sewell",
+       "pos": "T",
+       "snap_share": 0.54,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     },
     "home": {
@@ -2295,9 +2409,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.4533,
-    "vegas_home": 0.6415,
-    "spread_home": 3.5
+    "model_home": 0.4604,
+    "vegas_home": 0.6557,
+    "spread_home": 4.5
    }
   },
   {
@@ -2448,8 +2562,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.6951,
-    "vegas_home": 0.8242,
+    "model_home": 0.712,
+    "vegas_home": 0.8189,
     "spread_home": 10.5
    }
   }
