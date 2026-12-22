@@ -129,8 +129,8 @@
       "away_team": "NE",
       "home_team": "KC",
       "p_home": 0.7275,
-      "vegas_prob": 0.8261,
-      "spread_line": 10.5,
+      "vegas_prob": NaN,
+      "spread_line": NaN,
       "h_qb_rating": 0.1108,
       "a_qb_rating": -0.154,
       "h_qb_changed": 0,
@@ -149,9 +149,9 @@
       "siamese": 0.689,
       "pick": "KC",
       "confidence": 0.7275,
-      "vegas_pick": "KC",
-      "agrees_with_vegas": true,
-      "edge_vs_vegas": -0.0986
+      "vegas_pick": "NE",
+      "agrees_with_vegas": false,
+      "edge_vs_vegas": NaN
     },
     {
       "game_id": "2026_15_NO_TB",
