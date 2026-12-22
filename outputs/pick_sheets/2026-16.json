@@ -2,7 +2,7 @@
  "id": "2026-16",
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-22T05:07:01Z",
+ "generated_at": "2026-12-22T15:19:08Z",
  "injury_report_posted": false,
  "games": [
   {
@@ -400,7 +400,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.3682,
+    "vegas_home": 0.2496,
+    "spread_home": -7.0
+   }
   },
   {
    "game_id": "2026_16_GB_CHI",
@@ -791,7 +795,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.5669,
+    "vegas_home": 0.6301,
+    "spread_home": 3.5
+   }
   },
   {
    "game_id": "2026_16_BUF_DEN",
@@ -1212,7 +1220,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4426,
+    "vegas_home": 0.3874,
+    "spread_home": -3.0
+   }
   },
   {
    "game_id": "2026_16_LA_SEA",
@@ -1627,7 +1639,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.5766,
+    "vegas_home": 0.6361,
+    "spread_home": 3.5
+   }
   },
   {
    "game_id": "2026_16_CIN_IND",
@@ -2042,7 +2058,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.3099,
+    "vegas_home": 0.2606,
+    "spread_home": -7.0
+   }
   },
   {
    "game_id": "2026_16_WAS_MIN",
@@ -2421,7 +2441,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.6575,
+    "vegas_home": 0.7307,
+    "spread_home": 7.0
+   }
   },
   {
    "game_id": "2026_16_ARI_NO",
@@ -2830,7 +2854,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.6381,
+    "vegas_home": 0.6989,
+    "spread_home": 6.0
+   }
   },
   {
    "game_id": "2026_16_CAR_PIT",
@@ -2895,7 +2923,7 @@
        "result": "W"
       }
      ],
-     "off_rank": 7,
+     "off_rank": 6,
      "def_rank": 25,
      "ppg": 29.0,
      "papg": 26.7,
@@ -3257,7 +3285,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4379,
+    "vegas_home": 0.4193,
+    "spread_home": -3.0
+   }
   },
   {
    "game_id": "2026_16_CLE_BAL",
@@ -3666,7 +3698,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.5476,
+    "vegas_home": 0.5671,
+    "spread_home": 3.0
+   }
   },
   {
    "game_id": "2026_16_LAC_MIA",
@@ -4039,7 +4075,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.3892,
+    "vegas_home": 0.3395,
+    "spread_home": -4.5
+   }
   },
   {
    "game_id": "2026_16_NE_NYJ",
@@ -4056,8 +4096,17 @@
     "away": {
      "abbr": "NE",
      "name": "Patriots",
-     "record": "7-6",
+     "record": "8-6",
      "last5": [
+      {
+       "season": 2026,
+       "week": 15,
+       "opp": "KC",
+       "home": false,
+       "pf": 23,
+       "pa": 20,
+       "result": "W"
+      },
       {
        "season": 2026,
        "week": 14,
@@ -4093,27 +4142,18 @@
        "pf": 10,
        "pa": 35,
        "result": "L"
-      },
-      {
-       "season": 2026,
-       "week": 9,
-       "opp": "GB",
-       "home": true,
-       "pf": 27,
-       "pa": 45,
-       "result": "L"
       }
      ],
      "off_rank": 15,
      "def_rank": 16,
      "ppg": 22.4,
-     "papg": 22.0,
+     "papg": 21.9,
      "rest_days": 6,
      "travel_miles": 170,
      "qb": {
       "name": "Tommy DeVito",
-      "epa_per_play": -0.165,
-      "recent_plays": 183,
+      "epa_per_play": -0.099,
+      "recent_plays": 188,
       "changed": false,
       "last_starter": "Tommy DeVito"
      },
@@ -4121,55 +4161,61 @@
       {
        "name": "Will Campbell",
        "pos": "T",
-       "snap_share": 0.97,
+       "snap_share": 1.0,
        "why": "No longer on roster"
       },
       {
        "name": "Jared Wilson",
        "pos": "OL",
-       "snap_share": 0.97,
+       "snap_share": 1.0,
        "why": "No longer on roster"
       },
       {
        "name": "Tommy DeVito",
        "pos": "QB",
-       "snap_share": 0.94,
+       "snap_share": 0.99,
        "why": "No longer on roster"
       },
       {
-       "name": "Christian Gonzalez",
-       "pos": "CB",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kevin Byard",
-       "pos": "S",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Christian Elliss",
-       "pos": "LB",
-       "snap_share": 0.93,
+       "name": "Alijah Vera-Tucker",
+       "pos": "G",
+       "snap_share": 0.98,
        "why": "No longer on roster"
       },
       {
        "name": "Craig Woodson",
        "pos": "S",
-       "snap_share": 0.92,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Morgan Moses",
-       "pos": "T",
-       "snap_share": 0.91,
+       "snap_share": 0.97,
        "why": "No longer on roster"
       },
       {
        "name": "Robert Spillane",
        "pos": "LB",
-       "snap_share": 0.89,
+       "snap_share": 0.97,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Morgan Moses",
+       "pos": "T",
+       "snap_share": 0.97,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Kevin Byard",
+       "pos": "S",
+       "snap_share": 0.97,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Christian Elliss",
+       "pos": "LB",
+       "snap_share": 0.97,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Christian Gonzalez",
+       "pos": "CB",
+       "snap_share": 0.96,
        "why": "No longer on roster"
       },
       {
@@ -4179,9 +4225,9 @@
        "why": "No longer on roster"
       },
       {
-       "name": "Marcus Jones",
-       "pos": "CB",
-       "snap_share": 0.8,
+       "name": "Rhamondre Stevenson",
+       "pos": "RB",
+       "snap_share": 0.81,
        "why": "No longer on roster"
       },
       {
@@ -4193,37 +4239,31 @@
       {
        "name": "Elijah Ponder",
        "pos": "LB",
-       "snap_share": 0.73,
+       "snap_share": 0.78,
        "why": "No longer on roster"
       },
       {
-       "name": "Alijah Vera-Tucker",
-       "pos": "G",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rhamondre Stevenson",
-       "pos": "RB",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Milton Williams",
-       "pos": "DT",
-       "snap_share": 0.66,
+       "name": "Marcus Jones",
+       "pos": "CB",
+       "snap_share": 0.72,
        "why": "No longer on roster"
       },
       {
        "name": "Hunter Henry",
        "pos": "TE",
-       "snap_share": 0.65,
+       "snap_share": 0.68,
        "why": "No longer on roster"
       },
       {
        "name": "Dre'Mont Jones",
        "pos": "LB",
-       "snap_share": 0.62,
+       "snap_share": 0.66,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Milton Williams",
+       "pos": "DT",
+       "snap_share": 0.65,
        "why": "No longer on roster"
       },
       {
@@ -4241,7 +4281,7 @@
       {
        "name": "DeMario Douglas",
        "pos": "WR",
-       "snap_share": 0.55,
+       "snap_share": 0.51,
        "why": "No longer on roster"
       }
      ],
@@ -4442,7 +4482,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4533,
+    "vegas_home": 0.5273,
+    "spread_home": 1.5
+   }
   },
   {
    "game_id": "2026_16_TB_ATL",
@@ -4833,7 +4877,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4307,
+    "vegas_home": 0.4104,
+    "spread_home": -3.0
+   }
   },
   {
    "game_id": "2026_16_TEN_LV",
@@ -5230,7 +5278,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4859,
+    "vegas_home": 0.5824,
+    "spread_home": 2.5
+   }
   },
   {
    "game_id": "2026_16_SF_KC",
@@ -5441,8 +5493,17 @@
     "home": {
      "abbr": "KC",
      "name": "Chiefs",
-     "record": "9-4",
+     "record": "9-5",
      "last5": [
+      {
+       "season": 2026,
+       "week": 15,
+       "opp": "NE",
+       "home": true,
+       "pf": 20,
+       "pa": 23,
+       "result": "L"
+      },
       {
        "season": 2026,
        "week": 14,
@@ -5478,89 +5539,86 @@
        "pf": 34,
        "pa": 7,
        "result": "W"
-      },
-      {
-       "season": 2026,
-       "week": 10,
-       "opp": "ATL",
-       "home": false,
-       "pf": 35,
-       "pa": 13,
-       "result": "W"
       }
      ],
-     "off_rank": 6,
+     "off_rank": 7,
      "def_rank": 3,
-     "ppg": 24.5,
-     "papg": 16.6,
+     "ppg": 24.1,
+     "papg": 17.1,
      "rest_days": 6,
      "travel_miles": 0,
      "qb": {
       "name": "Patrick Mahomes",
-      "epa_per_play": 0.159,
-      "recent_plays": 300,
+      "epa_per_play": 0.147,
+      "recent_plays": 295,
       "changed": false,
       "last_starter": "Patrick Mahomes"
      },
      "missing": [
       {
-       "name": "Kingsley Suamataia",
-       "pos": "OL",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Creed Humphrey",
-       "pos": "C",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Patrick Mahomes",
-       "pos": "QB",
-       "snap_share": 0.96,
+       "name": "Nick Bolton",
+       "pos": "LB",
+       "snap_share": 1.0,
        "why": "No longer on roster"
       },
       {
        "name": "Chamarri Conner",
        "pos": "DB",
-       "snap_share": 0.93,
+       "snap_share": 1.0,
        "why": "No longer on roster"
       },
       {
-       "name": "Nick Bolton",
-       "pos": "LB",
-       "snap_share": 0.92,
+       "name": "Patrick Mahomes",
+       "pos": "QB",
+       "snap_share": 1.0,
        "why": "No longer on roster"
       },
       {
-       "name": "Drue Tranquill",
-       "pos": "LB",
-       "snap_share": 0.89,
+       "name": "Kingsley Suamataia",
+       "pos": "OL",
+       "snap_share": 1.0,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Creed Humphrey",
+       "pos": "C",
+       "snap_share": 0.96,
        "why": "No longer on roster"
       },
       {
        "name": "Nohl Williams",
        "pos": "DB",
-       "snap_share": 0.88,
+       "snap_share": 0.95,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Drue Tranquill",
+       "pos": "LB",
+       "snap_share": 0.92,
        "why": "No longer on roster"
       },
       {
        "name": "Alohi Gilman",
        "pos": "S",
-       "snap_share": 0.85,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Travis Kelce",
-       "pos": "TE",
-       "snap_share": 0.82,
+       "snap_share": 0.89,
        "why": "No longer on roster"
       },
       {
        "name": "Mansoor Delane",
        "pos": "CB",
-       "snap_share": 0.82,
+       "snap_share": 0.88,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Travis Kelce",
+       "pos": "TE",
+       "snap_share": 0.85,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "George Karlaftis III",
+       "pos": "DE",
+       "snap_share": 0.83,
        "why": "No longer on roster"
       },
       {
@@ -5570,15 +5628,21 @@
        "why": "No longer on roster"
       },
       {
-       "name": "George Karlaftis III",
-       "pos": "DE",
-       "snap_share": 0.77,
+       "name": "Chris Jones",
+       "pos": "DT",
+       "snap_share": 0.8,
        "why": "No longer on roster"
       },
       {
-       "name": "Chris Jones",
-       "pos": "DT",
-       "snap_share": 0.74,
+       "name": "Rashee Rice",
+       "pos": "WR",
+       "snap_share": 0.75,
+       "why": "No longer on roster"
+      },
+      {
+       "name": "Kahlil Benson",
+       "pos": "T",
+       "snap_share": 0.75,
        "why": "No longer on roster"
       },
       {
@@ -5588,58 +5652,44 @@
        "why": "No longer on roster"
       },
       {
-       "name": "Kahlil Benson",
-       "pos": "T",
-       "snap_share": 0.73,
+       "name": "Trey Smith",
+       "pos": "G",
+       "snap_share": 0.7,
        "why": "No longer on roster"
       },
       {
        "name": "Xavier Worthy",
        "pos": "WR",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rashee Rice",
-       "pos": "WR",
-       "snap_share": 0.64,
+       "snap_share": 0.61,
        "why": "No longer on roster"
       },
       {
        "name": "Christian Roland-Wallace",
        "pos": "CB",
-       "snap_share": 0.63,
+       "snap_share": 0.61,
        "why": "No longer on roster"
       },
       {
-       "name": "Emmett Johnson",
+       "name": "Kenneth Walker III",
        "pos": "RB",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Hunter Nourzad",
-       "pos": "OL",
-       "snap_share": 0.57,
+       "snap_share": 0.56,
        "why": "No longer on roster"
       },
       {
        "name": "Noah Gray",
        "pos": "TE",
-       "snap_share": 0.56,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Felix Anudike-Uzomah",
-       "pos": "DE",
-       "snap_share": 0.53,
+       "snap_share": 0.55,
        "why": "No longer on roster"
       }
      ],
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4295,
+    "vegas_home": 0.3869,
+    "spread_home": -3.0
+   }
   },
   {
    "game_id": "2026_16_JAX_DAL",
@@ -6048,7 +6098,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.4231,
+    "vegas_home": 0.3496,
+    "spread_home": -3.5
+   }
   },
   {
    "game_id": "2026_16_NYG_DET",
@@ -6463,7 +6517,11 @@
      "questionable": []
     }
    },
-   "reveal": null
+   "reveal": {
+    "model_home": 0.7297,
+    "vegas_home": 0.7006,
+    "spread_home": 6.0
+   }
   }
  ]
 }
