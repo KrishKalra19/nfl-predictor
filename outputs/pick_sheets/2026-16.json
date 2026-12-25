@@ -2,7 +2,7 @@
  "id": "2026-16",
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-25T05:06:28Z",
+ "generated_at": "2026-12-25T23:19:24Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -310,9 +310,22 @@
        "pos": "TE",
        "snap_share": 0.55,
        "why": "Injured reserve"
+      },
+      {
+       "name": "Brandon Cisse",
+       "pos": "CB",
+       "snap_share": 0.51,
+       "why": "Out (Ankle)"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Warren Brinson",
+       "pos": "DT",
+       "starter": false,
+       "injury": "Groin"
+      }
+     ]
     },
     "home": {
      "abbr": "CHI",
@@ -366,7 +379,7 @@
       }
      ],
      "off_rank": 9,
-     "def_rank": 9,
+     "def_rank": 10,
      "ppg": 27.5,
      "papg": 21.3,
      "rest_days": 6,
@@ -386,7 +399,26 @@
        "why": "Injured reserve"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Dillon Thieneman",
+       "pos": "S",
+       "starter": true,
+       "injury": "Concussion"
+      },
+      {
+       "name": "Coby Bryant",
+       "pos": "S",
+       "starter": false,
+       "injury": "Knee"
+      },
+      {
+       "name": "Zavier Scott",
+       "pos": "RB",
+       "starter": false,
+       "injury": "Thumb"
+      }
+     ]
     }
    },
    "reveal": {
@@ -472,7 +504,14 @@
       "last_starter": "Josh Allen"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Greg Rousseau",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Knee"
+      }
+     ]
     },
     "home": {
      "abbr": "DEN",
@@ -526,7 +565,7 @@
       }
      ],
      "off_rank": 16,
-     "def_rank": 10,
+     "def_rank": 11,
      "ppg": 24.1,
      "papg": 21.4,
      "rest_days": 5,
@@ -538,8 +577,28 @@
       "changed": false,
       "last_starter": "Bo Nix"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Alex Singleton",
+       "pos": "LB",
+       "snap_share": 0.78,
+       "why": "Out (Ankle)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Mike McGlinchey",
+       "pos": "T",
+       "starter": true,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Malcolm Roach",
+       "pos": "DT",
+       "starter": true,
+       "injury": "Illness"
+      }
+     ]
     }
    },
    "reveal": {
@@ -632,7 +691,14 @@
        "why": "Injured reserve"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Myles Garrett",
+       "pos": "LB",
+       "starter": true,
+       "injury": "Knee"
+      }
+     ]
     },
     "home": {
      "abbr": "SEA",
@@ -698,13 +764,33 @@
       "changed": false,
       "last_starter": "Sam Darnold"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Josh Jobe",
+       "pos": "CB",
+       "snap_share": 0.85,
+       "why": "Out (Knee)"
+      },
+      {
+       "name": "Zach Charbonnet",
+       "pos": "RB",
+       "snap_share": 0.59,
+       "why": "Out (Concussion)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Irvin Charles",
+       "pos": "WR",
+       "starter": false,
+       "injury": "Ribs"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.5957,
-    "vegas_home": 0.6495,
+    "model_home": 0.5779,
+    "vegas_home": 0.6428,
     "spread_home": 3.5
    }
   },
@@ -785,7 +871,32 @@
       "last_starter": "Joe Burrow"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Jonathan Allen",
+       "pos": "DT",
+       "starter": true,
+       "injury": "Not injury related - resting player"
+      },
+      {
+       "name": "Chase Brown",
+       "pos": "RB",
+       "starter": true,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Oren Burks",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Groin"
+      },
+      {
+       "name": "Colbie Young",
+       "pos": "WR",
+       "starter": false,
+       "injury": "Ribs"
+      }
+     ]
     },
     "home": {
      "abbr": "IND",
@@ -859,19 +970,32 @@
        "why": "Injured reserve"
       },
       {
+       "name": "Justin Walley",
+       "pos": "CB",
+       "snap_share": 0.79,
+       "why": "Out (Concussion)"
+      },
+      {
        "name": "Grover Stewart",
        "pos": "DT",
        "snap_share": 0.57,
        "why": "Injured reserve"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Akeem Davis-Gaither",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Knee"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.2524,
-    "vegas_home": 0.2317,
-    "spread_home": -7.5
+    "model_home": 0.2483,
+    "vegas_home": 0.2209,
+    "spread_home": -8.5
    }
   },
   {
@@ -950,8 +1074,22 @@
       "changed": false,
       "last_starter": "Jayden Daniels"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Treylon Burks",
+       "pos": "WR",
+       "snap_share": 0.74,
+       "why": "Out (Quadricep)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Frankie Luvu",
+       "pos": "LB",
+       "starter": true,
+       "injury": "Ankle"
+      }
+     ]
     },
     "home": {
      "abbr": "MIN",
@@ -1018,11 +1156,18 @@
       "last_starter": "Kirk Cousins"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "James Pierre",
+       "pos": "CB",
+       "starter": true,
+       "injury": "Concussion"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.6669,
+    "model_home": 0.6786,
     "vegas_home": 0.7366,
     "spread_home": 7.0
    }
@@ -1090,7 +1235,7 @@
        "result": "L"
       }
      ],
-     "off_rank": 29,
+     "off_rank": 28,
      "def_rank": 30,
      "ppg": 18.6,
      "papg": 30.2,
@@ -1188,8 +1333,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.7147,
-    "vegas_home": 0.7114,
+    "model_home": 0.7017,
+    "vegas_home": 0.7017,
     "spread_home": 6.5
    }
   },
@@ -1348,8 +1493,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4193,
-    "vegas_home": 0.4251,
+    "model_home": 0.4198,
+    "vegas_home": 0.4217,
     "spread_home": -3.0
    }
   },
@@ -1508,8 +1653,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5382,
-    "vegas_home": 0.5912,
+    "model_home": 0.5406,
+    "vegas_home": 0.5934,
     "spread_home": 3.0
    }
   },
@@ -1643,7 +1788,7 @@
        "result": "L"
       }
      ],
-     "off_rank": 30,
+     "off_rank": 29,
      "def_rank": 28,
      "ppg": 14.9,
      "papg": 26.5,
@@ -1661,8 +1806,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3511,
-    "vegas_home": 0.3496,
+    "model_home": 0.3509,
+    "vegas_home": 0.3458,
     "spread_home": -4.5
    }
   },
@@ -1814,8 +1959,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4781,
-    "vegas_home": 0.5749,
+    "model_home": 0.4798,
+    "vegas_home": 0.579,
     "spread_home": 3.0
    }
   },
@@ -1980,8 +2125,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4199,
-    "vegas_home": 0.4199,
+    "model_home": 0.4202,
+    "vegas_home": 0.3932,
     "spread_home": -3.0
    }
   },
@@ -2133,8 +2278,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4975,
-    "vegas_home": 0.5824,
+    "model_home": 0.4972,
+    "vegas_home": 0.583,
     "spread_home": 3.0
    }
   },
@@ -2286,8 +2431,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4229,
-    "vegas_home": 0.3855,
+    "model_home": 0.4224,
+    "vegas_home": 0.405,
     "spread_home": -3.0
    }
   },
@@ -2453,8 +2598,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4374,
-    "vegas_home": 0.3548,
+    "model_home": 0.4375,
+    "vegas_home": 0.3532,
     "spread_home": -3.5
    }
   },
@@ -2613,8 +2758,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.7359,
-    "vegas_home": 0.7034,
+    "model_home": 0.7352,
+    "vegas_home": 0.7042,
     "spread_home": 6.0
    }
   }
