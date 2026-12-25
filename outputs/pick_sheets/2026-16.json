@@ -2,7 +2,7 @@
  "id": "2026-16",
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-25T00:28:08Z",
+ "generated_at": "2026-12-25T05:06:28Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -775,7 +775,7 @@
      "def_rank": 20,
      "ppg": 26.9,
      "papg": 22.6,
-     "rest_days": 7,
+     "rest_days": 6,
      "travel_miles": 99,
      "qb": {
       "name": "Joe Burrow",
@@ -842,7 +842,7 @@
      "def_rank": 14,
      "ppg": 20.1,
      "papg": 25.1,
-     "rest_days": 7,
+     "rest_days": 6,
      "travel_miles": 0,
      "qb": {
       "name": "Anthony Richardson",
@@ -941,7 +941,7 @@
      "def_rank": 17,
      "ppg": 22.0,
      "papg": 23.4,
-     "rest_days": 7,
+     "rest_days": 6,
      "travel_miles": 939,
      "qb": {
       "name": "Jayden Daniels",
@@ -1008,7 +1008,7 @@
      "def_rank": 2,
      "ppg": 19.9,
      "papg": 16.3,
-     "rest_days": 7,
+     "rest_days": 6,
      "travel_miles": 0,
      "qb": {
       "name": "Kirk Cousins",
