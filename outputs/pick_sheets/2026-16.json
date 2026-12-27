@@ -2,7 +2,7 @@
  "id": "2026-16",
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-27T15:19:07Z",
+ "generated_at": "2026-12-27T16:58:28Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -1353,8 +1353,8 @@
    },
    "reveal": {
     "model_home": 0.6807,
-    "vegas_home": 0.7478,
-    "spread_home": 7.0
+    "vegas_home": 0.749,
+    "spread_home": 7.5
    }
   },
   {
@@ -1544,7 +1544,7 @@
    },
    "reveal": {
     "model_home": 0.4041,
-    "vegas_home": 0.4104,
+    "vegas_home": 0.3903,
     "spread_home": -3.0
    }
   },
@@ -1761,7 +1761,7 @@
    },
    "reveal": {
     "model_home": 0.5364,
-    "vegas_home": 0.5912,
+    "vegas_home": 0.5863,
     "spread_home": 3.0
    }
   },
@@ -1953,7 +1953,7 @@
    },
    "reveal": {
     "model_home": 0.3528,
-    "vegas_home": 0.3326,
+    "vegas_home": 0.3281,
     "spread_home": -4.5
    }
   },
@@ -2145,7 +2145,7 @@
    },
    "reveal": {
     "model_home": 0.4944,
-    "vegas_home": 0.5514,
+    "vegas_home": 0.5534,
     "spread_home": 2.5
    }
   },
@@ -2350,8 +2350,8 @@
    },
    "reveal": {
     "model_home": 0.4191,
-    "vegas_home": 0.3812,
-    "spread_home": -3.5
+    "vegas_home": 0.3874,
+    "spread_home": -3.0
    }
   },
   {
@@ -2543,7 +2543,7 @@
    },
    "reveal": {
     "model_home": 0.4952,
-    "vegas_home": 0.5824,
+    "vegas_home": 0.5847,
     "spread_home": 3.0
    }
   },
@@ -2735,7 +2735,7 @@
    },
    "reveal": {
     "model_home": 0.4616,
-    "vegas_home": 0.4193,
+    "vegas_home": 0.4234,
     "spread_home": -2.5
    }
   },
@@ -2928,7 +2928,7 @@
    },
    "reveal": {
     "model_home": 0.4388,
-    "vegas_home": 0.3888,
+    "vegas_home": 0.3859,
     "spread_home": -3.0
    }
   },
