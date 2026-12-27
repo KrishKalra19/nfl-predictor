@@ -2,7 +2,7 @@
  "id": "2026-16",
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-26T17:14:39Z",
+ "generated_at": "2026-12-27T15:19:07Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -801,7 +801,7 @@
    "away": "CIN",
    "home": "IND",
    "venue": "Lucas Oil Stadium",
-   "roof": "",
+   "roof": "closed",
    "division_game": false,
    "neutral": false,
    "link": "https://www.espn.com/nfl/game/_/gameId/401873145",
@@ -1341,13 +1341,20 @@
       "last_starter": "Spencer Rattler"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Vernon Broughton",
+       "pos": "DT",
+       "starter": true,
+       "injury": "Illness"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.6899,
-    "vegas_home": 0.7042,
-    "spread_home": 6.5
+    "model_home": 0.6807,
+    "vegas_home": 0.7478,
+    "spread_home": 7.0
    }
   },
   {
@@ -1520,37 +1527,24 @@
        "why": "Out (Hamstring)"
       },
       {
+       "name": "Pat Freiermuth",
+       "pos": "TE",
+       "snap_share": 0.74,
+       "why": "Out (Knee)"
+      },
+      {
        "name": "Keeanu Benton",
        "pos": "DT",
        "snap_share": 0.61,
        "why": "Injured reserve"
       }
      ],
-     "questionable": [
-      {
-       "name": "Pat Freiermuth",
-       "pos": "TE",
-       "starter": true,
-       "injury": "Knee"
-      },
-      {
-       "name": "Nick Herbig",
-       "pos": "LB",
-       "starter": true,
-       "injury": "Ribs"
-      },
-      {
-       "name": "Chris Boswell",
-       "pos": "K",
-       "starter": false,
-       "injury": "Back"
-      }
-     ]
+     "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.4115,
-    "vegas_home": 0.4176,
+    "model_home": 0.4041,
+    "vegas_home": 0.4104,
     "spread_home": -3.0
    }
   },
@@ -1644,12 +1638,6 @@
        "pos": "T",
        "starter": true,
        "injury": "Knee"
-      },
-      {
-       "name": "Quincy Williams",
-       "pos": "LB",
-       "starter": true,
-       "injury": "Concussion"
       }
      ]
     },
@@ -1722,7 +1710,7 @@
        "name": "Mike Green",
        "pos": "LB",
        "snap_share": 0.63,
-       "why": "Out (Foot)"
+       "why": "Injured reserve"
       },
       {
        "name": "Nate Wiggins",
@@ -1772,8 +1760,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5378,
-    "vegas_home": 0.5874,
+    "model_home": 0.5364,
+    "vegas_home": 0.5912,
     "spread_home": 3.0
    }
   },
@@ -1964,8 +1952,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3517,
-    "vegas_home": 0.3455,
+    "model_home": 0.3528,
+    "vegas_home": 0.3326,
     "spread_home": -4.5
    }
   },
@@ -2033,7 +2021,7 @@
       }
      ],
      "off_rank": 16,
-     "def_rank": 15,
+     "def_rank": 14,
      "ppg": 22.4,
      "papg": 21.9,
      "rest_days": 6,
@@ -2058,6 +2046,12 @@
        "pos": "QB",
        "starter": true,
        "injury": "Chest"
+      },
+      {
+       "name": "Christian Gonzalez",
+       "pos": "CB",
+       "starter": true,
+       "injury": "Illness"
       }
      ]
     },
@@ -2125,14 +2119,15 @@
       "changed": false,
       "last_starter": "Geno Smith"
      },
-     "missing": [],
-     "questionable": [
+     "missing": [
       {
        "name": "Dylan Parham",
-       "pos": "G",
-       "starter": true,
-       "injury": "Knee"
-      },
+       "pos": "OL",
+       "snap_share": 0.77,
+       "why": "Doubtful (Knee)"
+      }
+     ],
+     "questionable": [
       {
        "name": "David Bailey",
        "pos": "DE",
@@ -2149,8 +2144,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.506,
-    "vegas_home": 0.5572,
+    "model_home": 0.4944,
+    "vegas_home": 0.5514,
     "spread_home": 2.5
    }
   },
@@ -2354,9 +2349,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.3976,
-    "vegas_home": 0.3908,
-    "spread_home": -3.0
+    "model_home": 0.4191,
+    "vegas_home": 0.3812,
+    "spread_home": -3.5
    }
   },
   {
@@ -2547,8 +2542,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4916,
-    "vegas_home": 0.5863,
+    "model_home": 0.4952,
+    "vegas_home": 0.5824,
     "spread_home": 3.0
    }
   },
@@ -2739,8 +2734,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4578,
-    "vegas_home": 0.4137,
+    "model_home": 0.4616,
+    "vegas_home": 0.4193,
     "spread_home": -2.5
    }
   },
@@ -2932,9 +2927,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.4407,
-    "vegas_home": 0.3478,
-    "spread_home": -3.5
+    "model_home": 0.4388,
+    "vegas_home": 0.3888,
+    "spread_home": -3.0
    }
   },
   {
@@ -3015,6 +3010,24 @@
      },
      "missing": [
       {
+       "name": "Paulson Adebo",
+       "pos": "CB",
+       "snap_share": 0.98,
+       "why": "Out (Shoulder)"
+      },
+      {
+       "name": "Jon Runyan Jr.",
+       "pos": "G",
+       "snap_share": 0.96,
+       "why": "Out (Knee)"
+      },
+      {
+       "name": "Deonte Banks",
+       "pos": "CB",
+       "snap_share": 0.84,
+       "why": "Out (Concussion)"
+      },
+      {
        "name": "Bryan Hudson",
        "pos": "C",
        "snap_share": 0.75,
@@ -3087,13 +3100,51 @@
       "changed": false,
       "last_starter": "Jared Goff"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Blake Miller",
+       "pos": "T",
+       "snap_share": 0.52,
+       "why": "Out (Knee)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Amon-Ra St. Brown",
+       "pos": "WR",
+       "starter": true,
+       "injury": "Ribs"
+      },
+      {
+       "name": "Trevor Nowaske",
+       "pos": "LB",
+       "starter": true,
+       "injury": "Illness"
+      },
+      {
+       "name": "Isiah Pacheco",
+       "pos": "RB",
+       "starter": false,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Devin Cochran",
+       "pos": "T",
+       "starter": false,
+       "injury": "Knee"
+      },
+      {
+       "name": "Tyler Lacy",
+       "pos": "DE",
+       "starter": false,
+       "injury": "Shoulder"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.7354,
-    "vegas_home": 0.7025,
+    "model_home": 0.7656,
+    "vegas_home": 0.714,
     "spread_home": 6.0
    }
   }
