@@ -2,7 +2,7 @@
  "season": 2026,
  "as_of_week": 16,
  "sims": 10000,
- "games_left": 34,
+ "games_left": 33,
  "teams": [
   {
    "team": "BUF",
@@ -11,7 +11,7 @@
    "proj_wins": 14.6,
    "playoff": 1.0,
    "division_title": 1.0,
-   "top_seed": 0.9885
+   "top_seed": 0.984
   },
   {
    "team": "CAR",
@@ -28,8 +28,8 @@
    "wins_now": 12.0,
    "proj_wins": 13.1,
    "playoff": 1.0,
-   "division_title": 0.6052,
-   "top_seed": 0.0514
+   "division_title": 0.6035,
+   "top_seed": 0.0509
   },
   {
    "team": "DEN",
@@ -37,8 +37,8 @@
    "wins_now": 11.0,
    "proj_wins": 12.2,
    "playoff": 1.0,
-   "division_title": 0.7631,
-   "top_seed": 0.0062
+   "division_title": 0.7622,
+   "top_seed": 0.0059
   },
   {
    "team": "DET",
@@ -46,17 +46,17 @@
    "wins_now": 11.0,
    "proj_wins": 12.7,
    "playoff": 1.0,
-   "division_title": 0.3904,
-   "top_seed": 0.0295
+   "division_title": 0.3922,
+   "top_seed": 0.0312
   },
   {
    "team": "JAX",
    "division": "AFC South",
-   "wins_now": 10.0,
-   "proj_wins": 12.1,
+   "wins_now": 11.0,
+   "proj_wins": 12.5,
    "playoff": 1.0,
    "division_title": 1.0,
-   "top_seed": 0.0053
+   "top_seed": 0.0101
   },
   {
    "team": "SF",
@@ -65,15 +65,15 @@
    "proj_wins": 14.7,
    "playoff": 1.0,
    "division_title": 1.0,
-   "top_seed": 0.9191
+   "top_seed": 0.9179
   },
   {
    "team": "KC",
    "division": "AFC West",
    "wins_now": 10.0,
    "proj_wins": 11.5,
-   "playoff": 0.9995,
-   "division_title": 0.2369,
+   "playoff": 0.9996,
+   "division_title": 0.2378,
    "top_seed": 0.0
   },
   {
@@ -81,8 +81,8 @@
    "division": "AFC North",
    "wins_now": 10.0,
    "proj_wins": 11.3,
-   "playoff": 0.9976,
-   "division_title": 0.9395,
+   "playoff": 0.9981,
+   "division_title": 0.9467,
    "top_seed": 0.0
   },
   {
@@ -90,8 +90,8 @@
    "division": "NFC North",
    "wins_now": 10.0,
    "proj_wins": 11.0,
-   "playoff": 0.9486,
-   "division_title": 0.0044,
+   "playoff": 0.9449,
+   "division_title": 0.0043,
    "top_seed": 0.0
   },
   {
@@ -99,7 +99,7 @@
    "division": "NFC West",
    "wins_now": 10.0,
    "proj_wins": 11.2,
-   "playoff": 0.9433,
+   "playoff": 0.9416,
    "division_title": 0.0,
    "top_seed": 0.0
   },
@@ -108,8 +108,8 @@
    "division": "NFC East",
    "wins_now": 8.5,
    "proj_wins": 9.8,
-   "playoff": 0.9128,
-   "division_title": 0.9128,
+   "playoff": 0.9104,
+   "division_title": 0.9104,
    "top_seed": 0.0
   },
   {
@@ -117,8 +117,8 @@
    "division": "AFC North",
    "wins_now": 8.5,
    "proj_wins": 9.6,
-   "playoff": 0.845,
-   "division_title": 0.0365,
+   "playoff": 0.8394,
+   "division_title": 0.0305,
    "top_seed": 0.0
   },
   {
@@ -126,7 +126,7 @@
    "division": "AFC East",
    "wins_now": 8.0,
    "proj_wins": 9.2,
-   "playoff": 0.6847,
+   "playoff": 0.6878,
    "division_title": 0.0,
    "top_seed": 0.0
   },
@@ -135,8 +135,8 @@
    "division": "AFC North",
    "wins_now": 8.0,
    "proj_wins": 8.9,
-   "playoff": 0.469,
-   "division_title": 0.024,
+   "playoff": 0.4694,
+   "division_title": 0.0228,
    "top_seed": 0.0
   },
   {
@@ -144,8 +144,8 @@
    "division": "NFC East",
    "wins_now": 7.5,
    "proj_wins": 8.3,
-   "playoff": 0.0872,
-   "division_title": 0.0872,
+   "playoff": 0.0896,
+   "division_title": 0.0896,
    "top_seed": 0.0
   },
   {
@@ -153,7 +153,7 @@
    "division": "NFC West",
    "wins_now": 8.0,
    "proj_wins": 9.0,
-   "playoff": 0.0657,
+   "playoff": 0.0663,
    "division_title": 0.0,
    "top_seed": 0.0
   },
@@ -162,7 +162,7 @@
    "division": "NFC North",
    "wins_now": 8.0,
    "proj_wins": 9.1,
-   "playoff": 0.0424,
+   "playoff": 0.0472,
    "division_title": 0.0,
    "top_seed": 0.0
   },
@@ -171,16 +171,7 @@
    "division": "AFC South",
    "wins_now": 6.0,
    "proj_wins": 7.2,
-   "playoff": 0.0029,
-   "division_title": 0.0,
-   "top_seed": 0.0
-  },
-  {
-   "team": "NYJ",
-   "division": "AFC East",
-   "wins_now": 6.0,
-   "proj_wins": 6.7,
-   "playoff": 0.0007,
+   "playoff": 0.0038,
    "division_title": 0.0,
    "top_seed": 0.0
   },
@@ -189,7 +180,16 @@
    "division": "AFC West",
    "wins_now": 6.0,
    "proj_wins": 6.8,
-   "playoff": 0.0006,
+   "playoff": 0.001,
+   "division_title": 0.0,
+   "top_seed": 0.0
+  },
+  {
+   "team": "NYJ",
+   "division": "AFC East",
+   "wins_now": 6.0,
+   "proj_wins": 6.7,
+   "playoff": 0.0009,
    "division_title": 0.0,
    "top_seed": 0.0
   },
@@ -224,7 +224,7 @@
    "team": "DAL",
    "division": "NFC East",
    "wins_now": 5.0,
-   "proj_wins": 6.4,
+   "proj_wins": 6.0,
    "playoff": 0.0,
    "division_title": 0.0,
    "top_seed": 0.0
