@@ -2,7 +2,7 @@
  "id": "2026-16",
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-27T20:00:30Z",
+ "generated_at": "2026-12-28T00:28:44Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -2156,7 +2156,7 @@
    "away": "TB",
    "home": "ATL",
    "venue": "Mercedes-Benz Stadium",
-   "roof": "",
+   "roof": "closed",
    "division_game": true,
    "neutral": false,
    "link": "https://www.espn.com/nfl/game/_/gameId/401873146",
@@ -2927,8 +2927,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4388,
-    "vegas_home": 0.3826,
+    "model_home": 0.4441,
+    "vegas_home": 0.3893,
     "spread_home": -3.0
    }
   },
@@ -2996,7 +2996,7 @@
       }
      ],
      "off_rank": 13,
-     "def_rank": 22,
+     "def_rank": 26,
      "ppg": 22.4,
      "papg": 23.4,
      "rest_days": 8,
@@ -3088,7 +3088,7 @@
       }
      ],
      "off_rank": 4,
-     "def_rank": 21,
+     "def_rank": 24,
      "ppg": 28.6,
      "papg": 22.8,
      "rest_days": 8,
@@ -3143,8 +3143,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.7656,
-    "vegas_home": 0.714,
+    "model_home": 0.766,
+    "vegas_home": 0.7155,
     "spread_home": 6.0
    }
   }
