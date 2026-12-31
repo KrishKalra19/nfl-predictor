@@ -2,8 +2,8 @@
  "id": "2026-17",
  "season": 2026,
  "week": 17,
- "generated_at": "2026-12-29T15:21:12Z",
- "injury_report_posted": false,
+ "generated_at": "2026-12-31T15:18:42Z",
+ "injury_report_posted": true,
  "games": [
   {
    "game_id": "2026_17_BAL_CIN",
@@ -83,124 +83,22 @@
      },
      "missing": [
       {
-       "name": "Roger Rosengarten",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Roquan Smith",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cam Jurgens",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jacoby Brissett",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "John Simpson",
-       "pos": "G",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Malaki Starks",
-       "pos": "S",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Kyle Hamilton",
        "pos": "S",
        "snap_share": 0.87,
-       "why": "No longer on roster"
+       "why": "Out (Groin)"
       },
       {
        "name": "Ronnie Stanley",
        "pos": "T",
        "snap_share": 0.86,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zay Flowers",
-       "pos": "WR",
-       "snap_share": 0.82,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trenton Simpson",
-       "pos": "LB",
-       "snap_share": 0.77,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "T.J. Tampa",
-       "pos": "CB",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ja'Kobi Lane",
-       "pos": "WR",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
+       "why": "Out (Ankle)"
       },
       {
        "name": "Marlon Humphrey",
        "pos": "CB",
        "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zion Young",
-       "pos": "LB",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Travis Jones",
-       "pos": "DL",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mark Andrews",
-       "pos": "TE",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Matthew Hibner",
-       "pos": "TE",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Derrick Henry",
-       "pos": "RB",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nnamdi Madubuike",
-       "pos": "DL",
-       "snap_share": 0.52,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Olaivavega Ioane",
-       "pos": "G",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
+       "why": "Out (Stinger)"
       }
      ],
      "questionable": []
@@ -271,145 +169,25 @@
      },
      "missing": [
       {
-       "name": "Orlando Brown Jr.",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dylan Fairchild",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Barrett Carter",
-       "pos": "LB",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Amarius Mims",
-       "pos": "T",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ted Karras",
-       "pos": "C",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Dalton Risner",
        "pos": "G",
        "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Bryan Cook",
-       "pos": "S",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "DJ Turner",
-       "pos": "CB",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jordan Battle",
-       "pos": "S",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Joe Burrow",
-       "pos": "QB",
-       "snap_share": 0.93,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ja'Marr Chase",
-       "pos": "WR",
-       "snap_share": 0.87,
-       "why": "No longer on roster"
+       "why": "Out (Illness)"
       },
       {
        "name": "Daxton Hill",
        "pos": "CB",
        "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Myles Murphy",
-       "pos": "DE",
-       "snap_share": 0.8,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Boye Mafe",
-       "pos": "DE",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Newton",
-       "pos": "CB",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dexter Lawrence",
-       "pos": "DT",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tee Higgins",
-       "pos": "WR",
-       "snap_share": 0.57,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Demetrius Knight",
-       "pos": "LB",
-       "snap_share": 0.57,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jonathan Allen",
-       "pos": "DT",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chase Brown",
-       "pos": "HB",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Drew Sample",
-       "pos": "TE",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "B.J. Hill",
-       "pos": "DT",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
+       "why": "Out (Concussion)"
       }
      ],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.6958,
-    "vegas_home": 0.7906,
-    "spread_home": 8.5
+    "model_home": 0.7385,
+    "vegas_home": 0.8288,
+    "spread_home": 11.5
    }
   },
   {
@@ -488,140 +266,7 @@
       "changed": false,
       "last_starter": "Jayden Daniels"
      },
-     "missing": [
-      {
-       "name": "Josh Conerly",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nick Cross",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Lucas Patrick",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chris Paul",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Sonny Styles",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Frankie Luvu",
-       "pos": "LB",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brandon Coleman",
-       "pos": "T",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jeremy Reaves",
-       "pos": "S",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Samuel Cosmi",
-       "pos": "G",
-       "snap_share": 0.93,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trey Amos",
-       "pos": "CB",
-       "snap_share": 0.78,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jayden Daniels",
-       "pos": "QB",
-       "snap_share": 0.78,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Odafe Oweh",
-       "pos": "LB",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Amik Robertson",
-       "pos": "CB",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rasul Douglas",
-       "pos": "CB",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "K'Lavon Chaisson",
-       "pos": "LB",
-       "snap_share": 0.67,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chig Okonkwo",
-       "pos": "TE",
-       "snap_share": 0.66,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Stefon Diggs",
-       "pos": "WR",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Treylon Burks",
-       "pos": "WR",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Shy Tuttle",
-       "pos": "DT",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tim Settle",
-       "pos": "DT",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "John Bates",
-       "pos": "TE",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jacory Croskey-Merritt",
-       "pos": "RB",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     },
     "home": {
@@ -690,151 +335,19 @@
      },
      "missing": [
       {
-       "name": "Montaric Brown",
-       "pos": "CB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ezra Cleveland",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Emmanuel Pregnon",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Foyesade Oluokun",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Antonio Johnson",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jessie Bates III",
-       "pos": "S",
-       "snap_share": 0.89,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ventrell Miller",
-       "pos": "LB",
-       "snap_share": 0.85,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jakobi Meyers",
-       "pos": "WR",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Travon Walker",
-       "pos": "DE",
-       "snap_share": 0.8,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jonah Monheim",
-       "pos": "OL",
-       "snap_share": 0.79,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trevor Lawrence",
-       "pos": "QB",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Hines-Allen",
-       "pos": "DE",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Travis Hunter",
-       "pos": "WR",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jourdan Lewis",
-       "pos": "CB",
-       "snap_share": 0.67,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Daniel Faalele",
-       "pos": "OL",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Cameron",
-       "pos": "WR",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Cole Van Lanen",
        "pos": "OL",
        "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nate Boerkircher",
-       "pos": "TE",
-       "snap_share": 0.56,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Arik Armstead",
-       "pos": "DT",
-       "snap_share": 0.56,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brian Thomas",
-       "pos": "WR",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ruke Orhorhoro",
-       "pos": "DT",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brenton Strange",
-       "pos": "TE",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jordan Davis",
-       "pos": "DT",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.6875,
-    "vegas_home": 0.7237,
-    "spread_home": 7.0
+    "model_home": 0.6799,
+    "vegas_home": 0.7269,
+    "spread_home": 6.5
    }
   },
   {
@@ -913,140 +426,7 @@
       "changed": false,
       "last_starter": "Patrick Mahomes"
      },
-     "missing": [
-      {
-       "name": "Nick Bolton",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chamarri Conner",
-       "pos": "DB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kingsley Suamataia",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Patrick Mahomes",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Creed Humphrey",
-       "pos": "C",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mansoor Delane",
-       "pos": "CB",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nohl Williams",
-       "pos": "DB",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Alohi Gilman",
-       "pos": "S",
-       "snap_share": 0.93,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Drue Tranquill",
-       "pos": "LB",
-       "snap_share": 0.91,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ashton Gillotte",
-       "pos": "DE",
-       "snap_share": 0.86,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "George Karlaftis III",
-       "pos": "DE",
-       "snap_share": 0.86,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Travis Kelce",
-       "pos": "TE",
-       "snap_share": 0.85,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chris Jones",
-       "pos": "DT",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rashee Rice",
-       "pos": "WR",
-       "snap_share": 0.76,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trey Smith",
-       "pos": "G",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kahlil Benson",
-       "pos": "T",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kenneth Walker III",
-       "pos": "RB",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Christian Roland-Wallace",
-       "pos": "CB",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Noah Gray",
-       "pos": "TE",
-       "snap_share": 0.57,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Xavier Worthy",
-       "pos": "WR",
-       "snap_share": 0.56,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Joshua Ezeudu",
-       "pos": "OL",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jaylon Moore",
-       "pos": "OL",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     },
     "home": {
@@ -1113,135 +493,14 @@
       "changed": false,
       "last_starter": "Justin Herbert"
      },
-     "missing": [
-      {
-       "name": "Joe Alt",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kayode Awosika",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jake Slaughter",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Justin Herbert",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trey Pipkins",
-       "pos": "T",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Elijah Molden",
-       "pos": "DB",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cam Hart",
-       "pos": "CB",
-       "snap_share": 0.83,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tuli Tuipulotu",
-       "pos": "LB",
-       "snap_share": 0.83,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tarheeb Still",
-       "pos": "CB",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ladd McConkey",
-       "pos": "WR",
-       "snap_share": 0.8,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quentin Johnston",
-       "pos": "WR",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Omarion Hampton",
-       "pos": "RB",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Khalil Mack",
-       "pos": "LB",
-       "snap_share": 0.67,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Del'Shawn Phillips",
-       "pos": "LB",
-       "snap_share": 0.66,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Donte Jackson",
-       "pos": "CB",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Charlie Kolar",
-       "pos": "TE",
-       "snap_share": 0.56,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Marlowe Wax",
-       "pos": "LB",
-       "snap_share": 0.56,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Akheem Mesidor",
-       "pos": "LB",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Logan Taylor",
-       "pos": "G",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cole Strange",
-       "pos": "G",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.2811,
-    "vegas_home": 0.2569,
-    "spread_home": -7.0
+    "model_home": 0.2765,
+    "vegas_home": 0.2311,
+    "spread_home": -7.5
    }
   },
   {
@@ -1320,140 +579,7 @@
       "changed": false,
       "last_starter": "Josh Allen"
      },
-     "missing": [
-      {
-       "name": "Josh Allen",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Alec Anderson",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cole Bishop",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dion Dawkins",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "O'Cyrus Torrence",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Spencer Brown",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Amani Hooker",
-       "pos": "S",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Connor McGovern",
-       "pos": "C",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Christian Benford",
-       "pos": "CB",
-       "snap_share": 0.93,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Davison Igbinosun",
-       "pos": "CB",
-       "snap_share": 0.85,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Terrel Bernard",
-       "pos": "LB",
-       "snap_share": 0.79,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Deone Walker",
-       "pos": "DL",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ed Oliver",
-       "pos": "DL",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dorian Williams",
-       "pos": "LB",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Khalil Shakir",
-       "pos": "WR",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "D.J. Moore",
-       "pos": "WR",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Bradley Chubb",
-       "pos": "LB",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "James Cook",
-       "pos": "RB",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dalton Kincaid",
-       "pos": "TE",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dawson Knox",
-       "pos": "TE",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Keon Coleman",
-       "pos": "WR",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "T.J. Parker",
-       "pos": "LB",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     },
     "home": {
@@ -1522,133 +648,19 @@
      },
      "missing": [
       {
-       "name": "Aaron Brewer",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Patrick Paul",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kadyn Proctor",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jordyn Brooks",
-       "pos": "LB",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Michael Taaffe",
-       "pos": "S",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jason Marshall",
-       "pos": "CB",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jacob Rodriguez",
-       "pos": "LB",
-       "snap_share": 0.85,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chris Bell",
-       "pos": "WR",
-       "snap_share": 0.83,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chop Robinson",
-       "pos": "DE",
-       "snap_share": 0.8,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Joshua Uche",
-       "pos": "DE",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Keith Cooper Jr.",
-       "pos": "DL",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Caleb Douglas",
-       "pos": "WR",
-       "snap_share": 0.71,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kenneth Grant",
-       "pos": "DL",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jonah Savaiinaea",
-       "pos": "G",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Greg Dulcich",
-       "pos": "TE",
-       "snap_share": 0.63,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dante Trader",
-       "pos": "S",
-       "snap_share": 0.52,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Will Kacmarek",
-       "pos": "TE",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Julius Brents",
-       "pos": "CB",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kyle McCord",
-       "pos": "QB",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Malik Willis",
        "pos": "QB",
        "snap_share": 0.5,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.1505,
-    "vegas_home": 0.0961,
-    "spread_home": -17.5
+    "model_home": 0.132,
+    "vegas_home": 0.1002,
+    "spread_home": -15.5
    }
   },
   {
@@ -1729,130 +741,10 @@
      },
      "missing": [
       {
-       "name": "Jalen Farmer",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Matt Goncalves",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Anthony Richardson",
-       "pos": "QB",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Camryn Bynum",
-       "pos": "S",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tanor Bortolini",
-       "pos": "C",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Bernhard Raimann",
-       "pos": "T",
-       "snap_share": 0.92,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyler Warren",
-       "pos": "TE",
-       "snap_share": 0.89,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Laquon Treadwell",
-       "pos": "WR",
-       "snap_share": 0.86,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Bryce Boettcher",
-       "pos": "LB",
-       "snap_share": 0.83,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jonathan Taylor",
-       "pos": "RB",
-       "snap_share": 0.82,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Laiatu Latu",
-       "pos": "DE",
-       "snap_share": 0.78,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "A.J. Haulcy",
-       "pos": "S",
-       "snap_share": 0.78,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cam Taylor-Britt",
-       "pos": "CB",
-       "snap_share": 0.77,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Adetomiwa Adebawore",
-       "pos": "DT",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jalen Travis",
-       "pos": "T",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Charvarius Ward",
-       "pos": "CB",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "JT Tuimoloau",
-       "pos": "DE",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Anthony Gould",
-       "pos": "WR",
-       "snap_share": 0.66,
-       "why": "No longer on roster"
-      },
-      {
        "name": "CJ Allen",
        "pos": "LB",
        "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Justin Walley",
-       "pos": "CB",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Deion Burks",
-       "pos": "WR",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
@@ -1923,151 +815,19 @@
      },
      "missing": [
       {
-       "name": "Austin Barber",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Elgton Jenkins",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Spencer Fano",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Shedeur Sanders",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zion Johnson",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Denzel Ward",
-       "pos": "CB",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Grant Delpit",
-       "pos": "S",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tytus Howard",
-       "pos": "T",
-       "snap_share": 0.88,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quincy Williams",
-       "pos": "LB",
-       "snap_share": 0.85,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Harold Fannin",
-       "pos": "TE",
-       "snap_share": 0.83,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Easton Mascarenas-Arnold",
-       "pos": "LB",
-       "snap_share": 0.82,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "KC Concepcion",
-       "pos": "WR",
-       "snap_share": 0.78,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ronnie Hickman",
-       "pos": "S",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Myles Harden",
-       "pos": "CB",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mason Graham",
-       "pos": "DT",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Maliek Collins",
        "pos": "DT",
        "snap_share": 0.66,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Emmanuel McNeil-Warren",
-       "pos": "S",
-       "snap_share": 0.66,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jared Verse",
-       "pos": "DE",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyson Campbell",
-       "pos": "CB",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Isaiah McGuire",
-       "pos": "DE",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Denzel Boston",
-       "pos": "WR",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jerry Jeudy",
-       "pos": "WR",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dylan Sampson",
-       "pos": "RB",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.581,
-    "vegas_home": 0.6674,
-    "spread_home": 4.5
+    "model_home": 0.6135,
+    "vegas_home": 0.7069,
+    "spread_home": 6.0
    }
   },
   {
@@ -2148,142 +908,10 @@
      },
      "missing": [
       {
-       "name": "Steve Avila",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kamren Curl",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kevin Dotson",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Matthew Stafford",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trent McDuffie",
-       "pos": "CB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quentin Lake",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Alaric Jackson",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Konata Mumpfield",
-       "pos": "WR",
-       "snap_share": 0.9,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kamren Kinchens",
-       "pos": "S",
-       "snap_share": 0.79,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Byron Young",
-       "pos": "LB",
-       "snap_share": 0.79,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Colby Parkinson",
-       "pos": "TE",
-       "snap_share": 0.77,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Coleman Shelton",
-       "pos": "OL",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyler Higbee",
-       "pos": "TE",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Emmanuel Forbes",
-       "pos": "CB",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kobie Turner",
-       "pos": "DE",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Aaron Donald",
-       "pos": "DE",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nathan Landman",
-       "pos": "LB",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Blake Corum",
-       "pos": "RB",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kyren Williams",
-       "pos": "RB",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Braden Fiske",
-       "pos": "DE",
-       "snap_share": 0.57,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Myles Garrett",
-       "pos": "LB",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "David Quessenberry",
-       "pos": "OL",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Warren McClendon",
        "pos": "OL",
        "snap_share": 0.5,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
@@ -2354,132 +982,30 @@
      },
      "missing": [
       {
-       "name": "Ben Bredeson",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Graham Barton",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zyon McCollum",
-       "pos": "CB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Baker Mayfield",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cody Mauch",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Luke Goedeke",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tykee Smith",
-       "pos": "S",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Alex Anzalone",
-       "pos": "LB",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cade Otton",
-       "pos": "TE",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jacob Parrish",
-       "pos": "CB",
-       "snap_share": 0.86,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Josiah Trotter",
        "pos": "LB",
        "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Keionte Scott",
-       "pos": "DB",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Emeka Egbuka",
-       "pos": "WR",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ifeatu Melifonwu",
-       "pos": "S",
-       "snap_share": 0.76,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       },
       {
        "name": "Tristan Wirfs",
        "pos": "T",
        "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ted Hurst",
-       "pos": "WR",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Calijah Kancey",
-       "pos": "DL",
-       "snap_share": 0.67,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "YaYa Diaby",
-       "pos": "LB",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rueben Bain",
-       "pos": "LB",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       },
       {
        "name": "Vita Vea",
        "pos": "NT",
        "snap_share": 0.54,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.4066,
-    "vegas_home": 0.3712,
+    "model_home": 0.3897,
+    "vegas_home": 0.3639,
     "spread_home": -3.5
    }
   },
@@ -2559,134 +1085,7 @@
       "changed": false,
       "last_starter": "Kirk Cousins"
      },
-     "missing": [
-      {
-       "name": "Blake Brandel",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kirk Cousins",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Joe Huber",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Metellus",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Christian Darrisaw",
-       "pos": "T",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Eric Wilson",
-       "pos": "LB",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brian O'Neill",
-       "pos": "T",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Will Fries",
-       "pos": "G",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Justin Jefferson",
-       "pos": "WR",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Byron Murphy",
-       "pos": "CB",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Harrison Smith",
-       "pos": "S",
-       "snap_share": 0.91,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dallas Turner",
-       "pos": "LB",
-       "snap_share": 0.88,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jalen Redmond",
-       "pos": "DL",
-       "snap_share": 0.86,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Levi Drake Rodriguez",
-       "pos": "DL",
-       "snap_share": 0.8,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "T.J. Hockenson",
-       "pos": "TE",
-       "snap_share": 0.76,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jordan Addison",
-       "pos": "WR",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Blake Cashman",
-       "pos": "LB",
-       "snap_share": 0.66,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyrion Ingram-Dawkins",
-       "pos": "DL",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "James Pierre",
-       "pos": "CB",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ivan Pace",
-       "pos": "LB",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Aaron Jones",
-       "pos": "RB",
-       "snap_share": 0.52,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     },
     "home": {
@@ -2753,140 +1152,13 @@
       "changed": true,
       "last_starter": null
      },
-     "missing": [
-      {
-       "name": "Dane Belton",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Armand Membou",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Joe Tippmann",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Olu Fashanu",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Azareye'h Thomas",
-       "pos": "CB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Myers",
-       "pos": "C",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brandon Stephens",
-       "pos": "CB",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Minkah Fitzpatrick",
-       "pos": "S",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jamien Sherwood",
-       "pos": "LB",
-       "snap_share": 0.9,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Garrett Wilson",
-       "pos": "WR",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Geno Smith",
-       "pos": "QB",
-       "snap_share": 0.77,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Demario Davis",
-       "pos": "LB",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mason Taylor",
-       "pos": "TE",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "David Bailey",
-       "pos": "DE",
-       "snap_share": 0.71,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Adonai Mitchell",
-       "pos": "WR",
-       "snap_share": 0.67,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kingsley Enagbare",
-       "pos": "DE",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "D'Angelo Ponds",
-       "pos": "CB",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Will McDonald",
-       "pos": "DE",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kenyon Sadiq",
-       "pos": "TE",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Braelon Allen",
-       "pos": "RB",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dylan Parham",
-       "pos": "OL",
-       "snap_share": 0.52,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.4546,
-    "vegas_home": 0.3493,
+    "model_home": 0.4392,
+    "vegas_home": 0.363,
     "spread_home": -4.5
    }
   },
@@ -2961,139 +1233,12 @@
      "travel_miles": 424,
      "qb": {
       "name": "Spencer Rattler",
-      "epa_per_play": -0.051,
+      "epa_per_play": -0.052,
       "recent_plays": 204,
       "changed": false,
       "last_starter": "Spencer Rattler"
      },
-     "missing": [
-      {
-       "name": "Taliese Fuaga",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Erik McCoy",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Spencer Rattler",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jordan Howden",
-       "pos": "DB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kelvin Banks",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cesar Ruiz",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "David Edwards",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Julian Blackmon",
-       "pos": "S",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kool-Aid McKinstry",
-       "pos": "CB",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Devaughn Vele",
-       "pos": "WR",
-       "snap_share": 0.88,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chris Olave",
-       "pos": "WR",
-       "snap_share": 0.87,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kaden Elliss",
-       "pos": "LB",
-       "snap_share": 0.8,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jonas Sanker",
-       "pos": "S",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chase Young",
-       "pos": "DE",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quincy Riley",
-       "pos": "CB",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Carl Granderson",
-       "pos": "DE",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jordyn Tyson",
-       "pos": "WR",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Danny Stutsman",
-       "pos": "LB",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Colby Wooden",
-       "pos": "DL",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Vernon Broughton",
-       "pos": "DL",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Khristian Boyd",
-       "pos": "DL",
-       "snap_share": 0.52,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     },
     "home": {
@@ -3160,159 +1305,14 @@
       "changed": false,
       "last_starter": "Daniel Jones"
      },
-     "missing": [
-      {
-       "name": "Matthew Bergeron",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kendal Daniels",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chris Lindstrom",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Corey Levin",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jawaan Taylor",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Xavier Watts",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jake Matthews",
-       "pos": "T",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "AJ Terrell",
-       "pos": "CB",
-       "snap_share": 0.92,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "DeMarcco Hellams",
-       "pos": "S",
-       "snap_share": 0.82,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kyle Pitts",
-       "pos": "TE",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Andy Dalton",
-       "pos": "QB",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jahan Dotson",
-       "pos": "WR",
-       "snap_share": 0.71,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cameron Thomas",
-       "pos": "DE",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zachariah Branch",
-       "pos": "WR",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Maason Smith",
-       "pos": "DL",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "C.J. Henderson",
-       "pos": "CB",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Gervon Dexter",
-       "pos": "DT",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brandon Dorlus",
-       "pos": "DL",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chris Blair",
-       "pos": "WR",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Bijan Robinson",
-       "pos": "RB",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Avieon Terrell",
-       "pos": "CB",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Drake London",
-       "pos": "WR",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mike Hughes",
-       "pos": "CB",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Harold Perkins",
-       "pos": "LB",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.4852,
-    "vegas_home": 0.4104,
-    "spread_home": -3.0
+    "model_home": 0.4858,
+    "vegas_home": 0.4513,
+    "spread_home": -2.5
    }
   },
   {
@@ -3393,130 +1393,10 @@
      },
      "missing": [
       {
-       "name": "Jermaine Eluemunor",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Andrew Thomas",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Micah McFadden",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Arvell Reese",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ar'Darius Washington",
-       "pos": "S",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "J.J. McCarthy",
-       "pos": "QB",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jevon Holland",
-       "pos": "S",
-       "snap_share": 0.92,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Isaiah Likely",
-       "pos": "TE",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Malachi Fields",
-       "pos": "WR",
-       "snap_share": 0.83,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kayvon Thibodeaux",
-       "pos": "LB",
-       "snap_share": 0.79,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Malik Nabers",
-       "pos": "WR",
-       "snap_share": 0.76,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Paulson Adebo",
-       "pos": "CB",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jon Runyan Jr.",
-       "pos": "G",
-       "snap_share": 0.71,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Abdul Carter",
-       "pos": "LB",
-       "snap_share": 0.67,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Shelby Harris",
-       "pos": "DL",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "D.J. Reader",
-       "pos": "DL",
-       "snap_share": 0.63,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Deonte Banks",
-       "pos": "CB",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Sills",
-       "pos": "OL",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Andru Phillips",
-       "pos": "CB",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "John Michael Schmitz",
-       "pos": "C",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Bryan Hudson",
        "pos": "C",
        "snap_share": 0.5,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
@@ -3585,141 +1465,14 @@
       "changed": false,
       "last_starter": "Dak Prescott"
      },
-     "missing": [
-      {
-       "name": "Cooper Beebe",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyler Smith",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Terence Steele",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyler Guyton",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dak Prescott",
-       "pos": "QB",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Caleb Downs",
-       "pos": "DB",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Joey Porter Jr.",
-       "pos": "CB",
-       "snap_share": 0.93,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jalen Thompson",
-       "pos": "S",
-       "snap_share": 0.87,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Shemar James",
-       "pos": "LB",
-       "snap_share": 0.87,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "CeeDee Lamb",
-       "pos": "WR",
-       "snap_share": 0.85,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brevyn Spann-Ford",
-       "pos": "TE",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cobie Durant",
-       "pos": "CB",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Javonte Williams",
-       "pos": "RB",
-       "snap_share": 0.79,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "George Pickens",
-       "pos": "WR",
-       "snap_share": 0.78,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ryan Flournoy",
-       "pos": "WR",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kenny Clark",
-       "pos": "DT",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyler Booker",
-       "pos": "G",
-       "snap_share": 0.71,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quinnen Williams",
-       "pos": "DT",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Donovan Ezeiruaku",
-       "pos": "LB",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rashan Gary",
-       "pos": "LB",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dee Winters",
-       "pos": "LB",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.5904,
-    "vegas_home": 0.5912,
-    "spread_home": 3.0
+    "model_home": 0.5853,
+    "vegas_home": 0.5857,
+    "spread_home": 2.5
    }
   },
   {
@@ -3800,148 +1553,10 @@
      },
      "missing": [
       {
-       "name": "Spencer Anderson",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Troy Fautanu",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brock Hoffman",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jalen Ramsey",
-       "pos": "CB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Patrick Queen",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Max Iheanachor",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zach Frazier",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jaquan Brisker",
-       "pos": "S",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Daylen Everette",
-       "pos": "CB",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "D.K. Metcalf",
-       "pos": "WR",
-       "snap_share": 0.93,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Payton Wilson",
-       "pos": "LB",
-       "snap_share": 0.9,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jamel Dean",
-       "pos": "CB",
-       "snap_share": 0.87,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Germie Bernard",
-       "pos": "WR",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Robert Spears-Jennings",
-       "pos": "S",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mason Rudolph",
-       "pos": "QB",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cameron Heyward",
-       "pos": "DT",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Alex Highsmith",
-       "pos": "LB",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "T.J. Watt",
-       "pos": "LB",
-       "snap_share": 0.71,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Darnell Washington",
-       "pos": "TE",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jaylen Warren",
-       "pos": "RB",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Pat Freiermuth",
-       "pos": "TE",
-       "snap_share": 0.56,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Yahya Black",
-       "pos": "DL",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nick Herbig",
-       "pos": "LB",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Keeanu Benton",
        "pos": "DT",
        "snap_share": 0.5,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
@@ -4010,159 +1625,14 @@
       "changed": false,
       "last_starter": "Cam Ward"
      },
-     "missing": [
-      {
-       "name": "Cedric Gray",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cam Ward",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Austin Schlottmann",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Atonio Mafi",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Anthony Hill",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Joshua Williams",
-       "pos": "CB",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kevin Winston",
-       "pos": "S",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tony Pollard",
-       "pos": "RB",
-       "snap_share": 0.92,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "JC Latham",
-       "pos": "T",
-       "snap_share": 0.91,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Elic Ayomanor",
-       "pos": "WR",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Gunnar Helm",
-       "pos": "TE",
-       "snap_share": 0.83,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tony Adams",
-       "pos": "S",
-       "snap_share": 0.83,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cordale Flott",
-       "pos": "CB",
-       "snap_share": 0.8,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jacob Martin",
-       "pos": "DE",
-       "snap_share": 0.71,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jermaine Johnson II",
-       "pos": "DE",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Xavier Restrepo",
-       "pos": "WR",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Marcus Harris",
-       "pos": "CB",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Solomon Thomas",
-       "pos": "DT",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Carnell Tate",
-       "pos": "WR",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Calvin Ridley",
-       "pos": "WR",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Keldric Faulk",
-       "pos": "DE",
-       "snap_share": 0.52,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "James Hudson",
-       "pos": "T",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dan Moore",
-       "pos": "T",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Peter Skoronski",
-       "pos": "G",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.5289,
-    "vegas_home": 0.4642,
-    "spread_home": -1.5
+    "model_home": 0.5283,
+    "vegas_home": 0.4486,
+    "spread_home": -2.5
    }
   },
   {
@@ -4241,128 +1711,7 @@
       "changed": false,
       "last_starter": "Sam Darnold"
      },
-     "missing": [
-      {
-       "name": "Charles Cross",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Grey Zabel",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jalen Sundell",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Julian Love",
-       "pos": "S",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quenton Nelson",
-       "pos": "G",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ernest Jones",
-       "pos": "LB",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Sam Darnold",
-       "pos": "QB",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Devon Witherspoon",
-       "pos": "CB",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nick Emmanwori",
-       "pos": "S",
-       "snap_share": 0.91,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "AJ Barner",
-       "pos": "TE",
-       "snap_share": 0.87,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jaxon Smith-Njigba",
-       "pos": "WR",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Byron Murphy",
-       "pos": "NT",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Drake Thomas",
-       "pos": "LB",
-       "snap_share": 0.71,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Leonard Williams",
-       "pos": "DT",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ty Okada",
-       "pos": "S",
-       "snap_share": 0.67,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Jobe",
-       "pos": "CB",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Eric Saubert",
-       "pos": "TE",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rashid Shaheed",
-       "pos": "WR",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Uchenna Nwosu",
-       "pos": "LB",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Jones",
-       "pos": "G",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     },
     "home": {
@@ -4429,153 +1778,14 @@
       "changed": false,
       "last_starter": "Bryce Young"
      },
-     "missing": [
-      {
-       "name": "Luke Fortner",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rasheed Walker",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Will Lee",
-       "pos": "CB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zakee Wheatley",
-       "pos": "S",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Robert Hunt",
-       "pos": "G",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Monroe Freeling",
-       "pos": "T",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Bryce Young",
-       "pos": "QB",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Michael Jackson",
-       "pos": "CB",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tre'von Moehrig",
-       "pos": "S",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jalen Coker",
-       "pos": "WR",
-       "snap_share": 0.86,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jaelan Phillips",
-       "pos": "LB",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tetairoa McMillan",
-       "pos": "WR",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tommy Tremble",
-       "pos": "TE",
-       "snap_share": 0.82,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chuba Hubbard",
-       "pos": "RB",
-       "snap_share": 0.78,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Damien Lewis",
-       "pos": "G",
-       "snap_share": 0.78,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Bobby Okereke",
-       "pos": "LB",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Derrick Brown",
-       "pos": "DT",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyrel Dodson",
-       "pos": "LB",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chau Smith-Wade",
-       "pos": "CB",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tershawn Wharton",
-       "pos": "DT",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Devin Lloyd",
-       "pos": "LB",
-       "snap_share": 0.57,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Princely Umanmielen",
-       "pos": "LB",
-       "snap_share": 0.52,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mitchell Evans",
-       "pos": "TE",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.4004,
-    "vegas_home": 0.3923,
-    "spread_home": -3.0
+    "model_home": 0.3963,
+    "vegas_home": 0.3652,
+    "spread_home": -3.5
    }
   },
   {
@@ -4649,137 +1859,23 @@
      "travel_miles": 243,
      "qb": {
       "name": "Fernando Mendoza",
-      "epa_per_play": -0.023,
-      "recent_plays": 216,
+      "epa_per_play": -0.026,
+      "recent_plays": 215,
       "changed": false,
       "last_starter": "Fernando Mendoza"
      },
      "missing": [
       {
-       "name": "Nakobe Dean",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kolton Miller",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Treydan Stukes",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quay Walker",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Delmar Glaze",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Eric Stokes",
-       "pos": "CB",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Fernando Mendoza",
-       "pos": "QB",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Spencer Burford",
-       "pos": "G",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Tyler Linderbaum",
        "pos": "C",
        "snap_share": 0.9,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trey Zuhn",
-       "pos": "G",
-       "snap_share": 0.76,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jermod McCoy",
-       "pos": "CB",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kwity Paye",
-       "pos": "DE",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ashton Jeanty",
-       "pos": "RB",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Maxx Crosby",
-       "pos": "DE",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jeremy Chinn",
-       "pos": "S",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tre Tucker",
-       "pos": "WR",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Taron Johnson",
-       "pos": "CB",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jalen Nailor",
-       "pos": "WR",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Malcolm Koonce",
-       "pos": "DE",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       },
       {
        "name": "Michael Mayer",
        "pos": "TE",
        "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brock Bowers",
-       "pos": "TE",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
@@ -4850,139 +1946,25 @@
      },
      "missing": [
       {
-       "name": "Isaiah Adams",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mack Wilson",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Fryar",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Budda Baker",
-       "pos": "S",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Isaac Seumalo",
-       "pos": "OL",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trey McBride",
-       "pos": "TE",
-       "snap_share": 0.89,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Simi Fehoko",
-       "pos": "WR",
-       "snap_share": 0.83,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jack Gibbens",
-       "pos": "LB",
-       "snap_share": 0.8,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Denzel Burke",
-       "pos": "CB",
-       "snap_share": 0.79,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Harrison Wallace",
-       "pos": "WR",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyler Allgeier",
-       "pos": "RB",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kei'Trel Clark",
-       "pos": "CB",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kalen King",
-       "pos": "CB",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Jayden Williams",
        "pos": "OL",
        "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Baron Browning",
-       "pos": "LB",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Sweat",
-       "pos": "LB",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Walter Nolen",
-       "pos": "DL",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Reggie Virgil",
-       "pos": "WR",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dante Stills",
-       "pos": "DL",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       },
       {
        "name": "Hjalte Froholdt",
        "pos": "OL",
        "snap_share": 0.51,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zaven Collins",
-       "pos": "LB",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.3994,
-    "vegas_home": 0.2975,
-    "spread_home": -5.5
+    "model_home": 0.3629,
+    "vegas_home": 0.3011,
+    "spread_home": -6.0
    }
   },
   {
@@ -5061,134 +2043,7 @@
       "changed": false,
       "last_starter": "Jared Goff"
      },
-     "missing": [
-      {
-       "name": "Jared Goff",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Juice Scruggs",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Devin White",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tate Ratledge",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Christian Mahogany",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Roger McCreary",
-       "pos": "CB",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Larry Borom",
-       "pos": "OL",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Sam LaPorta",
-       "pos": "TE",
-       "snap_share": 0.89,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brian Branch",
-       "pos": "DB",
-       "snap_share": 0.89,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kerby Joseph",
-       "pos": "S",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jameson Williams",
-       "pos": "WR",
-       "snap_share": 0.82,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "D.J. Wonnum",
-       "pos": "DE",
-       "snap_share": 0.82,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Alim McNeill",
-       "pos": "DL",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Amon-Ra St. Brown",
-       "pos": "WR",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Derrick Barnes",
-       "pos": "LB",
-       "snap_share": 0.66,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rock Ya-Sin",
-       "pos": "CB",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brock Wright",
-       "pos": "TE",
-       "snap_share": 0.56,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Derrick Moore",
-       "pos": "DE",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jahmyr Gibbs",
-       "pos": "RB",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyleik Williams",
-       "pos": "DL",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trevor Nowaske",
-       "pos": "LB",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     },
     "home": {
@@ -5255,135 +2110,14 @@
       "changed": false,
       "last_starter": "Caleb Williams"
      },
-     "missing": [
-      {
-       "name": "Jaylon Johnson",
-       "pos": "DB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Caleb Williams",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "T.J. Edwards",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Joe Thuney",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Darnell Wright",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jeffery Simmons",
-       "pos": "DL",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Malik Muhammad",
-       "pos": "DB",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Theo Benedet",
-       "pos": "OL",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jonah Jackson",
-       "pos": "OL",
-       "snap_share": 0.92,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Montez Sweat",
-       "pos": "DL",
-       "snap_share": 0.85,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Sam Roush",
-       "pos": "TE",
-       "snap_share": 0.85,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dillon Thieneman",
-       "pos": "DB",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Grady Jarrett",
-       "pos": "DL",
-       "snap_share": 0.82,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rome Odunze",
-       "pos": "WR",
-       "snap_share": 0.8,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Garrett Bradbury",
-       "pos": "OL",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "D'Marco Jackson",
-       "pos": "LB",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Luther Burden",
-       "pos": "WR",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cameron Lewis",
-       "pos": "DB",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Austin Booker",
-       "pos": "DL",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kyle Monangai",
-       "pos": "RB",
-       "snap_share": 0.5,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.4985,
-    "vegas_home": 0.6403,
-    "spread_home": 3.5
+    "model_home": 0.4828,
+    "vegas_home": 0.6785,
+    "spread_home": 5.5
    }
   },
   {
@@ -5457,113 +2191,17 @@
      "travel_miles": 2502,
      "qb": {
       "name": "Joe Milton III",
-      "epa_per_play": -0.119,
-      "recent_plays": 209,
+      "epa_per_play": -0.12,
+      "recent_plays": 208,
       "changed": true,
       "last_starter": "Tanner McKee"
      },
      "missing": [
       {
-       "name": "Markel Bell",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quinyon Mitchell",
-       "pos": "CB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Andrew Mukuba",
-       "pos": "S",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tyler Steen",
-       "pos": "G",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Cooper DeJean",
-       "pos": "DB",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jihaad Campbell",
-       "pos": "LB",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Landon Dickerson",
-       "pos": "G",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jordan Mailata",
-       "pos": "T",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Makai Lemon",
-       "pos": "WR",
-       "snap_share": 0.91,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "DeVonta Smith",
-       "pos": "WR",
-       "snap_share": 0.89,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Drew Kendall",
-       "pos": "C",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Moro Ojomo",
-       "pos": "DT",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Arnold Ebiketie",
-       "pos": "LB",
-       "snap_share": 0.67,
-       "why": "No longer on roster"
-      },
-      {
        "name": "Joe Milton III",
        "pos": "QB",
        "snap_share": 0.66,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jalen Carter",
-       "pos": "DT",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Smael Mondon",
-       "pos": "LB",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nolan Smith",
-       "pos": "LB",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
+       "why": "Injured reserve"
       }
      ],
      "questionable": []
@@ -5632,129 +2270,14 @@
       "changed": false,
       "last_starter": "Brock Purdy"
      },
-     "missing": [
-      {
-       "name": "Connor Colby",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Vederian Lowe",
-       "pos": "OL",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jake Brendel",
-       "pos": "OL",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brock Purdy",
-       "pos": "QB",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Trent Williams",
-       "pos": "T",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Fred Warner",
-       "pos": "LB",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Renardo Green",
-       "pos": "CB",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Marques Sigle",
-       "pos": "S",
-       "snap_share": 0.92,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ji'Ayir Brown",
-       "pos": "S",
-       "snap_share": 0.89,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "George Kittle",
-       "pos": "TE",
-       "snap_share": 0.88,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dre Greenlaw",
-       "pos": "LB",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Upton Stout",
-       "pos": "CB",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Christian McCaffrey",
-       "pos": "RB",
-       "snap_share": 0.77,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "DeForest Buckner",
-       "pos": "DL",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nick Bosa",
-       "pos": "DL",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Keenan Allen",
-       "pos": "WR",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Osa Odighizuwa",
-       "pos": "DL",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Austen Pleasants",
-       "pos": "OL",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Keion White",
-       "pos": "DL",
-       "snap_share": 0.51,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.8657,
-    "vegas_home": 0.9039,
-    "spread_home": 17.5
+    "model_home": 0.8859,
+    "vegas_home": 0.911,
+    "spread_home": 16.5
    }
   },
   {
@@ -5833,140 +2356,7 @@
       "changed": false,
       "last_starter": "Bo Nix"
      },
-     "missing": [
-      {
-       "name": "Garett Bolles",
-       "pos": "T",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quinn Meinerz",
-       "pos": "G",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Bo Nix",
-       "pos": "QB",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Luke Wattenberg",
-       "pos": "C",
-       "snap_share": 0.93,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Patrick Surtain II",
-       "pos": "CB",
-       "snap_share": 0.91,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Talanoa Hufanga",
-       "pos": "S",
-       "snap_share": 0.91,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Riley Moss",
-       "pos": "CB",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mike McGlinchey",
-       "pos": "T",
-       "snap_share": 0.79,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Brandon Jones",
-       "pos": "S",
-       "snap_share": 0.78,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Justin Strnad",
-       "pos": "LB",
-       "snap_share": 0.75,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Pat Bryant",
-       "pos": "WR",
-       "snap_share": 0.7,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zach Allen",
-       "pos": "DL",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ja'Quan McMillian",
-       "pos": "CB",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Quandarrius Robinson",
-       "pos": "LB",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Courtland Sutton",
-       "pos": "WR",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ben Powers",
-       "pos": "G",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jaylen Waddle",
-       "pos": "WR",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nik Bonitto",
-       "pos": "LB",
-       "snap_share": 0.57,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Adam Trautman",
-       "pos": "TE",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Alex Singleton",
-       "pos": "LB",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dondrea Tillman",
-       "pos": "LB",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Malcolm Roach",
-       "pos": "DT",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     },
     "home": {
@@ -6033,147 +2423,14 @@
       "changed": false,
       "last_starter": "Tommy DeVito"
      },
-     "missing": [
-      {
-       "name": "Alijah Vera-Tucker",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Robert Spillane",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Matt Pryor",
-       "pos": "OL",
-       "snap_share": 0.97,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Craig Woodson",
-       "pos": "S",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kevin Byard",
-       "pos": "S",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Christian Gonzalez",
-       "pos": "CB",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Will Campbell",
-       "pos": "T",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jared Wilson",
-       "pos": "OL",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tommy DeVito",
-       "pos": "QB",
-       "snap_share": 0.95,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Morgan Moses",
-       "pos": "T",
-       "snap_share": 0.94,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Christian Elliss",
-       "pos": "LB",
-       "snap_share": 0.88,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Mack Hollins",
-       "pos": "WR",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Elijah Ponder",
-       "pos": "LB",
-       "snap_share": 0.81,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Rhamondre Stevenson",
-       "pos": "RB",
-       "snap_share": 0.76,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Carlton Davis",
-       "pos": "CB",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Hunter Henry",
-       "pos": "TE",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dre'Mont Jones",
-       "pos": "LB",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Milton Williams",
-       "pos": "DT",
-       "snap_share": 0.65,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Marcus Jones",
-       "pos": "CB",
-       "snap_share": 0.62,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Romeo Doubs",
-       "pos": "WR",
-       "snap_share": 0.6,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Eli Raridon",
-       "pos": "TE",
-       "snap_share": 0.59,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Gabe Jacas",
-       "pos": "LB",
-       "snap_share": 0.57,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.4013,
-    "vegas_home": 0.421,
-    "spread_home": -3.0
+    "model_home": 0.386,
+    "vegas_home": 0.4251,
+    "spread_home": -2.5
    }
   },
   {
@@ -6252,140 +2509,7 @@
       "changed": false,
       "last_starter": "C.J. Stroud"
      },
-     "missing": [
-      {
-       "name": "Evan Brown",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kamari Lassiter",
-       "pos": "CB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Keylan Rutledge",
-       "pos": "C",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "C.J. Stroud",
-       "pos": "QB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jalen Pitre",
-       "pos": "S",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Calen Bullock",
-       "pos": "S",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Derek Stingley Jr.",
-       "pos": "CB",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Nico Collins",
-       "pos": "WR",
-       "snap_share": 0.87,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Will Anderson",
-       "pos": "DE",
-       "snap_share": 0.87,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Reed Blankenship",
-       "pos": "S",
-       "snap_share": 0.86,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Wade Woodaz",
-       "pos": "LB",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Braden Smith",
-       "pos": "T",
-       "snap_share": 0.73,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Xavier Hutchinson",
-       "pos": "WR",
-       "snap_share": 0.72,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Henry To'oTo'o",
-       "pos": "LB",
-       "snap_share": 0.69,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Marvin Harrison Jr.",
-       "pos": "WR",
-       "snap_share": 0.63,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Dalton Schultz",
-       "pos": "TE",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Sheldon Rankins",
-       "pos": "DT",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Danielle Hunter",
-       "pos": "DE",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Febechi Nwaiwu",
-       "pos": "G",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Aireontae Ersery",
-       "pos": "T",
-       "snap_share": 0.55,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Tommy Togiai",
-       "pos": "DT",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Woody Marks",
-       "pos": "RB",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     },
     "home": {
@@ -6452,146 +2576,13 @@
       "changed": false,
       "last_starter": "Jordan Love"
      },
-     "missing": [
-      {
-       "name": "Anthony Belton",
-       "pos": "G",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Zaire Franklin",
-       "pos": "LB",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jordan Morgan",
-       "pos": "T",
-       "snap_share": 1.0,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Keisean Nixon",
-       "pos": "CB",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Evan Williams",
-       "pos": "S",
-       "snap_share": 0.99,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Xavier McKinney",
-       "pos": "S",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Laken Tomlinson",
-       "pos": "G",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jordan Love",
-       "pos": "QB",
-       "snap_share": 0.98,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Sean Rhyan",
-       "pos": "C",
-       "snap_share": 0.96,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Christian Watson",
-       "pos": "WR",
-       "snap_share": 0.84,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Matthew Golden",
-       "pos": "WR",
-       "snap_share": 0.82,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Carrington Valentine",
-       "pos": "CB",
-       "snap_share": 0.74,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Kevin Zeitler",
-       "pos": "G",
-       "snap_share": 0.68,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Josh Jacobs",
-       "pos": "RB",
-       "snap_share": 0.64,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Savion Williams",
-       "pos": "WR",
-       "snap_share": 0.61,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Javon Bullard",
-       "pos": "S",
-       "snap_share": 0.58,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Lukas Van Ness",
-       "pos": "DE",
-       "snap_share": 0.57,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Micah Parsons",
-       "pos": "DE",
-       "snap_share": 0.56,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Ty'Ron Hopper",
-       "pos": "LB",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Chris McClellan",
-       "pos": "DT",
-       "snap_share": 0.54,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Jonnu Smith",
-       "pos": "TE",
-       "snap_share": 0.53,
-       "why": "No longer on roster"
-      },
-      {
-       "name": "Devonte Wyatt",
-       "pos": "DT",
-       "snap_share": 0.52,
-       "why": "No longer on roster"
-      }
-     ],
+     "missing": [],
      "questionable": []
     }
    },
    "reveal": {
-    "model_home": 0.607,
-    "vegas_home": 0.6174,
+    "model_home": 0.5727,
+    "vegas_home": 0.6092,
     "spread_home": 3.5
    }
   }
