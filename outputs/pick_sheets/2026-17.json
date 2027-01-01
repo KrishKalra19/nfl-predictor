@@ -2,7 +2,7 @@
  "id": "2026-17",
  "season": 2026,
  "week": 17,
- "generated_at": "2026-12-31T15:18:42Z",
+ "generated_at": "2027-01-01T00:33:44Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -186,8 +186,8 @@
    },
    "reveal": {
     "model_home": 0.7385,
-    "vegas_home": 0.8288,
-    "spread_home": 11.5
+    "vegas_home": 0.8224,
+    "spread_home": 10.5
    }
   },
   {
@@ -346,7 +346,7 @@
    },
    "reveal": {
     "model_home": 0.6799,
-    "vegas_home": 0.7269,
+    "vegas_home": 0.7285,
     "spread_home": 6.5
    }
   },
@@ -499,7 +499,7 @@
    },
    "reveal": {
     "model_home": 0.2765,
-    "vegas_home": 0.2311,
+    "vegas_home": 0.2267,
     "spread_home": -7.5
    }
   },
@@ -659,8 +659,8 @@
    },
    "reveal": {
     "model_home": 0.132,
-    "vegas_home": 0.1002,
-    "spread_home": -15.5
+    "vegas_home": 0.0971,
+    "spread_home": -16.5
    }
   },
   {
@@ -826,8 +826,8 @@
    },
    "reveal": {
     "model_home": 0.6135,
-    "vegas_home": 0.7069,
-    "spread_home": 6.0
+    "vegas_home": 0.7229,
+    "spread_home": 6.5
    }
   },
   {
@@ -1005,7 +1005,7 @@
    },
    "reveal": {
     "model_home": 0.3897,
-    "vegas_home": 0.3639,
+    "vegas_home": 0.3643,
     "spread_home": -3.5
    }
   },
@@ -1158,8 +1158,8 @@
    },
    "reveal": {
     "model_home": 0.4392,
-    "vegas_home": 0.363,
-    "spread_home": -4.5
+    "vegas_home": 0.3639,
+    "spread_home": -3.5
    }
   },
   {
@@ -1311,7 +1311,7 @@
    },
    "reveal": {
     "model_home": 0.4858,
-    "vegas_home": 0.4513,
+    "vegas_home": 0.4533,
     "spread_home": -2.5
    }
   },
@@ -1471,8 +1471,8 @@
    },
    "reveal": {
     "model_home": 0.5853,
-    "vegas_home": 0.5857,
-    "spread_home": 2.5
+    "vegas_home": 0.595,
+    "spread_home": 3.0
    }
   },
   {
@@ -1631,7 +1631,7 @@
    },
    "reveal": {
     "model_home": 0.5283,
-    "vegas_home": 0.4486,
+    "vegas_home": 0.4304,
     "spread_home": -2.5
    }
   },
@@ -1784,7 +1784,7 @@
    },
    "reveal": {
     "model_home": 0.3963,
-    "vegas_home": 0.3652,
+    "vegas_home": 0.3712,
     "spread_home": -3.5
    }
   },
@@ -1963,8 +1963,8 @@
    },
    "reveal": {
     "model_home": 0.3629,
-    "vegas_home": 0.3011,
-    "spread_home": -6.0
+    "vegas_home": 0.3225,
+    "spread_home": -4.5
    }
   },
   {
@@ -2116,7 +2116,7 @@
    },
    "reveal": {
     "model_home": 0.4828,
-    "vegas_home": 0.6785,
+    "vegas_home": 0.6762,
     "spread_home": 5.5
    }
   },
@@ -2276,8 +2276,8 @@
    },
    "reveal": {
     "model_home": 0.8859,
-    "vegas_home": 0.911,
-    "spread_home": 16.5
+    "vegas_home": 0.8955,
+    "spread_home": 15.5
    }
   },
   {
@@ -2429,7 +2429,7 @@
    },
    "reveal": {
     "model_home": 0.386,
-    "vegas_home": 0.4251,
+    "vegas_home": 0.4365,
     "spread_home": -2.5
    }
   },
@@ -2582,7 +2582,7 @@
    },
    "reveal": {
     "model_home": 0.5727,
-    "vegas_home": 0.6092,
+    "vegas_home": 0.6126,
     "spread_home": 3.5
    }
   }
