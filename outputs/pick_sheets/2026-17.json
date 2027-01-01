@@ -2,7 +2,7 @@
  "id": "2026-17",
  "season": 2026,
  "week": 17,
- "generated_at": "2027-01-01T05:07:19Z",
+ "generated_at": "2027-01-01T23:34:33Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -254,7 +254,7 @@
       }
      ],
      "off_rank": 17,
-     "def_rank": 16,
+     "def_rank": 15,
      "ppg": 21.7,
      "papg": 22.5,
      "rest_days": 7,
@@ -266,8 +266,40 @@
       "changed": false,
       "last_starter": "Jayden Daniels"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Treylon Burks",
+       "pos": "WR",
+       "snap_share": 0.6,
+       "why": "Out (Quadricep)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Stefon Diggs",
+       "pos": "WR",
+       "starter": true,
+       "injury": "Illness"
+      },
+      {
+       "name": "Lucas Patrick",
+       "pos": "C",
+       "starter": true,
+       "injury": "Elbow"
+      },
+      {
+       "name": "Brandon Coleman",
+       "pos": "T",
+       "starter": true,
+       "injury": "Knee"
+      },
+      {
+       "name": "Charles Omenihu",
+       "pos": "DE",
+       "starter": false,
+       "injury": "Calf"
+      }
+     ]
     },
     "home": {
      "abbr": "JAX",
@@ -339,14 +371,45 @@
        "pos": "OL",
        "snap_share": 0.58,
        "why": "Injured reserve"
+      },
+      {
+       "name": "Brian Thomas",
+       "pos": "WR",
+       "snap_share": 0.54,
+       "why": "Out (Hamstring)"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Jessie Bates",
+       "pos": "S",
+       "starter": true,
+       "injury": "Concussion"
+      },
+      {
+       "name": "Ventrell Miller",
+       "pos": "LB",
+       "starter": true,
+       "injury": "Knee"
+      },
+      {
+       "name": "Travis Hunter",
+       "pos": "CB",
+       "starter": true,
+       "injury": "Thumb"
+      },
+      {
+       "name": "LeQuint Allen Jr.",
+       "pos": "RB",
+       "starter": false,
+       "injury": "Shoulder"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.6799,
-    "vegas_home": 0.7285,
+    "model_home": 0.6828,
+    "vegas_home": 0.73,
     "spread_home": 6.5
    }
   },
@@ -426,8 +489,28 @@
       "changed": false,
       "last_starter": "Patrick Mahomes"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Xavier Worthy",
+       "pos": "WR",
+       "snap_share": 0.56,
+       "why": "Out (Shoulder)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "L'Jarius Sneed",
+       "pos": "CB",
+       "starter": false,
+       "injury": "Knee"
+      },
+      {
+       "name": "R Mason Thomas",
+       "pos": "DE",
+       "starter": false,
+       "injury": "Ankle"
+      }
+     ]
     },
     "home": {
      "abbr": "LAC",
@@ -494,13 +577,26 @@
       "last_starter": "Justin Herbert"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Deane Leonard",
+       "pos": "CB",
+       "starter": false,
+       "injury": "Groin"
+      },
+      {
+       "name": "Tre Harris",
+       "pos": "WR",
+       "starter": false,
+       "injury": "Back"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.2765,
-    "vegas_home": 0.2267,
-    "spread_home": -7.5
+    "model_home": 0.2936,
+    "vegas_home": 0.2339,
+    "spread_home": -7.0
    }
   },
   {
@@ -658,8 +754,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.132,
-    "vegas_home": 0.0971,
+    "model_home": 0.1329,
+    "vegas_home": 0.0907,
     "spread_home": -16.5
    }
   },
@@ -727,7 +823,7 @@
       }
      ],
      "off_rank": 30,
-     "def_rank": 17,
+     "def_rank": 16,
      "ppg": 20.3,
      "papg": 26.1,
      "rest_days": 8,
@@ -740,6 +836,12 @@
       "last_starter": "Anthony Richardson"
      },
      "missing": [
+      {
+       "name": "Bernhard Raimann",
+       "pos": "T",
+       "snap_share": 0.92,
+       "why": "Injured reserve"
+      },
       {
        "name": "CJ Allen",
        "pos": "LB",
@@ -800,7 +902,7 @@
        "result": "L"
       }
      ],
-     "off_rank": 22,
+     "off_rank": 23,
      "def_rank": 11,
      "ppg": 19.2,
      "papg": 20.2,
@@ -825,8 +927,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.6135,
-    "vegas_home": 0.7229,
+    "model_home": 0.6241,
+    "vegas_home": 0.7155,
     "spread_home": 6.5
    }
   },
@@ -1004,8 +1106,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3897,
-    "vegas_home": 0.3643,
+    "model_home": 0.3901,
+    "vegas_home": 0.3682,
     "spread_home": -3.5
    }
   },
@@ -1140,7 +1242,7 @@
       }
      ],
      "off_rank": 14,
-     "def_rank": 18,
+     "def_rank": 17,
      "ppg": 22.3,
      "papg": 21.9,
      "rest_days": 7,
@@ -1157,8 +1259,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4392,
-    "vegas_home": 0.3639,
+    "model_home": 0.4579,
+    "vegas_home": 0.3708,
     "spread_home": -3.5
    }
   },
@@ -1226,7 +1328,7 @@
       }
      ],
      "off_rank": 20,
-     "def_rank": 23,
+     "def_rank": 22,
      "ppg": 23.5,
      "papg": 26.5,
      "rest_days": 7,
@@ -1310,8 +1412,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4858,
-    "vegas_home": 0.4533,
+    "model_home": 0.4797,
+    "vegas_home": 0.4553,
     "spread_home": -2.5
    }
   },
@@ -1379,7 +1481,7 @@
       }
      ],
      "off_rank": 16,
-     "def_rank": 24,
+     "def_rank": 23,
      "ppg": 21.6,
      "papg": 23.0,
      "rest_days": 6,
@@ -1452,7 +1554,7 @@
        "result": "W"
       }
      ],
-     "off_rank": 3,
+     "off_rank": 4,
      "def_rank": 32,
      "ppg": 28.8,
      "papg": 29.8,
@@ -1470,8 +1572,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5853,
-    "vegas_home": 0.595,
+    "model_home": 0.5768,
+    "vegas_home": 0.588,
     "spread_home": 3.0
    }
   },
@@ -1612,7 +1714,7 @@
        "result": "L"
       }
      ],
-     "off_rank": 21,
+     "off_rank": 22,
      "def_rank": 30,
      "ppg": 19.9,
      "papg": 27.2,
@@ -1630,8 +1732,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5283,
-    "vegas_home": 0.4304,
+    "model_home": 0.5257,
+    "vegas_home": 0.4311,
     "spread_home": -2.5
    }
   },
@@ -1766,7 +1868,7 @@
       }
      ],
      "off_rank": 6,
-     "def_rank": 19,
+     "def_rank": 18,
      "ppg": 28.1,
      "papg": 25.3,
      "rest_days": 7,
@@ -1783,8 +1885,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3963,
-    "vegas_home": 0.3712,
+    "model_home": 0.3956,
+    "vegas_home": 0.3614,
     "spread_home": -3.5
    }
   },
@@ -1962,8 +2064,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.3629,
-    "vegas_home": 0.3225,
+    "model_home": 0.3654,
+    "vegas_home": 0.3289,
     "spread_home": -4.5
    }
   },
@@ -2031,7 +2133,7 @@
       }
      ],
      "off_rank": 5,
-     "def_rank": 21,
+     "def_rank": 20,
      "ppg": 27.9,
      "papg": 21.9,
      "rest_days": 6,
@@ -2115,8 +2217,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.4828,
-    "vegas_home": 0.6762,
+    "model_home": 0.4825,
+    "vegas_home": 0.6627,
     "spread_home": 5.5
    }
   },
@@ -2275,8 +2377,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.8859,
-    "vegas_home": 0.8955,
+    "model_home": 0.888,
+    "vegas_home": 0.8988,
     "spread_home": 15.5
    }
   },
@@ -2411,7 +2513,7 @@
       }
      ],
      "off_rank": 18,
-     "def_rank": 20,
+     "def_rank": 19,
      "ppg": 20.9,
      "papg": 22.7,
      "rest_days": 7,
@@ -2428,8 +2530,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.386,
-    "vegas_home": 0.4365,
+    "model_home": 0.3914,
+    "vegas_home": 0.4269,
     "spread_home": -2.5
    }
   },
@@ -2581,8 +2683,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.5727,
-    "vegas_home": 0.6126,
+    "model_home": 0.5632,
+    "vegas_home": 0.6112,
     "spread_home": 3.5
    }
   }
