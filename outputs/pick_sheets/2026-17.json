@@ -2,7 +2,7 @@
  "id": "2026-17",
  "season": 2026,
  "week": 17,
- "generated_at": "2027-01-01T23:34:33Z",
+ "generated_at": "2027-01-02T17:21:45Z",
  "injury_report_posted": true,
  "games": [
   {
@@ -408,8 +408,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.6828,
-    "vegas_home": 0.73,
+    "model_home": 0.6766,
+    "vegas_home": 0.7222,
     "spread_home": 6.5
    }
   },
@@ -594,8 +594,8 @@
     }
    },
    "reveal": {
-    "model_home": 0.2936,
-    "vegas_home": 0.2339,
+    "model_home": 0.2935,
+    "vegas_home": 0.241,
     "spread_home": -7.0
    }
   },
@@ -675,8 +675,52 @@
       "changed": false,
       "last_starter": "Josh Allen"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "D.J. Moore",
+       "pos": "WR",
+       "snap_share": 0.68,
+       "why": "Out (Knee)"
+      },
+      {
+       "name": "Dawson Knox",
+       "pos": "TE",
+       "snap_share": 0.59,
+       "why": "Out (Ankle)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Dalton Kincaid",
+       "pos": "TE",
+       "starter": true,
+       "injury": "Hip"
+      },
+      {
+       "name": "DeWayne Carter",
+       "pos": "DT",
+       "starter": false,
+       "injury": "Calf"
+      },
+      {
+       "name": "Javon Solomon",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Groin"
+      },
+      {
+       "name": "Landon Jackson",
+       "pos": "DE",
+       "starter": false,
+       "injury": "Concussion"
+      },
+      {
+       "name": "Zane Durant",
+       "pos": "DE",
+       "starter": false,
+       "injury": "Neck"
+      }
+     ]
     },
     "home": {
      "abbr": "MIA",
@@ -744,6 +788,12 @@
      },
      "missing": [
       {
+       "name": "Michael Taaffe",
+       "pos": "S",
+       "snap_share": 0.97,
+       "why": "Doubtful (Elbow)"
+      },
+      {
        "name": "Malik Willis",
        "pos": "QB",
        "snap_share": 0.5,
@@ -754,9 +804,9 @@
     }
    },
    "reveal": {
-    "model_home": 0.1329,
-    "vegas_home": 0.0907,
-    "spread_home": -16.5
+    "model_home": 0.1383,
+    "vegas_home": 0.0952,
+    "spread_home": -15.5
    }
   },
   {
@@ -921,13 +971,32 @@
        "pos": "DT",
        "snap_share": 0.66,
        "why": "Injured reserve"
+      },
+      {
+       "name": "Tyson Campbell",
+       "pos": "CB",
+       "snap_share": 0.64,
+       "why": "Out (Knee)"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Grant Delpit",
+       "pos": "S",
+       "starter": true,
+       "injury": "Rib"
+      },
+      {
+       "name": "Blake Whiteheart",
+       "pos": "TE",
+       "starter": false,
+       "injury": "Illness"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.6241,
+    "model_home": 0.6132,
     "vegas_home": 0.7155,
     "spread_home": 6.5
    }
@@ -1010,6 +1079,12 @@
      },
      "missing": [
       {
+       "name": "Myles Garrett",
+       "pos": "LB",
+       "snap_share": 0.55,
+       "why": "Out (Knee)"
+      },
+      {
        "name": "Warren McClendon",
        "pos": "OL",
        "snap_share": 0.5,
@@ -1084,6 +1159,18 @@
      },
      "missing": [
       {
+       "name": "Graham Barton",
+       "pos": "C",
+       "snap_share": 1.0,
+       "why": "Out (Concussion)"
+      },
+      {
+       "name": "Jacob Parrish",
+       "pos": "CB",
+       "snap_share": 0.86,
+       "why": "Out (Concussion)"
+      },
+      {
        "name": "Josiah Trotter",
        "pos": "LB",
        "snap_share": 0.84,
@@ -1102,12 +1189,31 @@
        "why": "Injured reserve"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Cody Mauch",
+       "pos": "G",
+       "starter": true,
+       "injury": "Ankle"
+      },
+      {
+       "name": "A'Shawn Robinson",
+       "pos": "DT",
+       "starter": false,
+       "injury": "Knee"
+      },
+      {
+       "name": "Elijah Simmons",
+       "pos": "DT",
+       "starter": false,
+       "injury": "Toe"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.3901,
-    "vegas_home": 0.3682,
+    "model_home": 0.3715,
+    "vegas_home": 0.3708,
     "spread_home": -3.5
    }
   },
@@ -1188,7 +1294,44 @@
       "last_starter": "Kirk Cousins"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Christian Darrisaw",
+       "pos": "T",
+       "starter": true,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Joe Huber",
+       "pos": "G",
+       "starter": true,
+       "injury": "Knee"
+      },
+      {
+       "name": "Josh Oliver",
+       "pos": "TE",
+       "starter": false,
+       "injury": "Biceps"
+      },
+      {
+       "name": "Ryan Van Demark",
+       "pos": "T",
+       "starter": false,
+       "injury": "Knee"
+      },
+      {
+       "name": "Bo Richter",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Foot"
+      },
+      {
+       "name": "Zemaiah Vaughn",
+       "pos": "CB",
+       "starter": false,
+       "injury": "Ankle"
+      }
+     ]
     },
     "home": {
      "abbr": "NYJ",
@@ -1255,12 +1398,31 @@
       "last_starter": null
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Geno Smith",
+       "pos": "QB",
+       "starter": true,
+       "injury": "Knee"
+      },
+      {
+       "name": "Dylan Parham",
+       "pos": "G",
+       "starter": true,
+       "injury": "Knee"
+      },
+      {
+       "name": "Tyler Baron",
+       "pos": "DE",
+       "starter": false,
+       "injury": "Knee"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.4579,
-    "vegas_home": 0.3708,
+    "model_home": 0.4628,
+    "vegas_home": 0.3639,
     "spread_home": -3.5
    }
   },
@@ -1341,7 +1503,14 @@
       "last_starter": "Spencer Rattler"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Audric Estime",
+       "pos": "RB",
+       "starter": false,
+       "injury": "Illness"
+      }
+     ]
     },
     "home": {
      "abbr": "ATL",
@@ -1408,11 +1577,24 @@
       "last_starter": "Daniel Jones"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Corey Levin",
+       "pos": "C",
+       "starter": true,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Gervon Dexter Sr.",
+       "pos": "DT",
+       "starter": true,
+       "injury": "Knee"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.4797,
+    "model_home": 0.4759,
     "vegas_home": 0.4553,
     "spread_home": -2.5
    }
@@ -1495,13 +1677,32 @@
      },
      "missing": [
       {
+       "name": "J.J. McCarthy",
+       "pos": "QB",
+       "snap_share": 0.95,
+       "why": "Injured reserve"
+      },
+      {
        "name": "Bryan Hudson",
        "pos": "C",
        "snap_share": 0.5,
        "why": "Injured reserve"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Deonte Banks",
+       "pos": "CB",
+       "starter": true,
+       "injury": "Concussion"
+      },
+      {
+       "name": "Greg Newsome II",
+       "pos": "CB",
+       "starter": false,
+       "injury": "Ankle"
+      }
+     ]
     },
     "home": {
      "abbr": "DAL",
@@ -1567,12 +1768,32 @@
       "changed": false,
       "last_starter": "Dak Prescott"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "CeeDee Lamb",
+       "pos": "WR",
+       "snap_share": 0.85,
+       "why": "Doubtful (Concussion)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Tyler Guyton",
+       "pos": "T",
+       "starter": true,
+       "injury": "Shoulder"
+      },
+      {
+       "name": "Ameer Speed",
+       "pos": "CB",
+       "starter": false,
+       "injury": "Knee"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.5768,
+    "model_home": 0.5769,
     "vegas_home": 0.588,
     "spread_home": 3.0
    }
@@ -1655,13 +1876,32 @@
      },
      "missing": [
       {
+       "name": "Mason Rudolph",
+       "pos": "QB",
+       "snap_share": 0.75,
+       "why": "Out (Hamstring)"
+      },
+      {
        "name": "Keeanu Benton",
        "pos": "DT",
        "snap_share": 0.5,
        "why": "Injured reserve"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Jamel Dean",
+       "pos": "CB",
+       "starter": true,
+       "injury": "Quadricep"
+      },
+      {
+       "name": "Mason McCormick",
+       "pos": "G",
+       "starter": false,
+       "injury": "Ankle"
+      }
+     ]
     },
     "home": {
      "abbr": "TEN",
@@ -1727,13 +1967,57 @@
       "changed": false,
       "last_starter": "Cam Ward"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Cordale Flott",
+       "pos": "CB",
+       "snap_share": 0.8,
+       "why": "Out (Concussion)"
+      },
+      {
+       "name": "Carnell Tate",
+       "pos": "WR",
+       "snap_share": 0.53,
+       "why": "Out (Ankle)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Solomon Thomas",
+       "pos": "DT",
+       "starter": true,
+       "injury": "Knee"
+      },
+      {
+       "name": "Kevin Winston Jr.",
+       "pos": "S",
+       "starter": true,
+       "injury": "Hamstring"
+      },
+      {
+       "name": "Tommy Townsend",
+       "pos": "P",
+       "starter": false,
+       "injury": "Knee"
+      },
+      {
+       "name": "Truman Jones",
+       "pos": "DE",
+       "starter": false,
+       "injury": "Hamstring"
+      },
+      {
+       "name": "James Williams",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Groin"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.5257,
-    "vegas_home": 0.4311,
+    "model_home": 0.5096,
+    "vegas_home": 0.4275,
     "spread_home": -2.5
    }
   },
@@ -1813,8 +2097,28 @@
       "changed": false,
       "last_starter": "Sam Darnold"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Josh Jobe",
+       "pos": "CB",
+       "snap_share": 0.6,
+       "why": "Out (Knee)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Irvin Charles",
+       "pos": "WR",
+       "starter": false,
+       "injury": "Ribs"
+      },
+      {
+       "name": "Jalen Milroe",
+       "pos": "QB",
+       "starter": false,
+       "injury": "Oblique"
+      }
+     ]
     },
     "home": {
      "abbr": "CAR",
@@ -1880,12 +2184,26 @@
       "changed": false,
       "last_starter": "Bryce Young"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Damien Lewis",
+       "pos": "G",
+       "snap_share": 0.78,
+       "why": "Out (Knee)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Jaycee Horn",
+       "pos": "CB",
+       "starter": false,
+       "injury": "Quadricep"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.3956,
+    "model_home": 0.3965,
     "vegas_home": 0.3614,
     "spread_home": -3.5
    }
@@ -1974,13 +2292,50 @@
        "why": "Injured reserve"
       },
       {
+       "name": "Taron Johnson",
+       "pos": "CB",
+       "snap_share": 0.64,
+       "why": "Injured reserve"
+      },
+      {
        "name": "Michael Mayer",
        "pos": "TE",
        "snap_share": 0.58,
        "why": "Injured reserve"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Maxx Crosby",
+       "pos": "DE",
+       "starter": true,
+       "injury": "Shoulder"
+      },
+      {
+       "name": "Jeremy Chinn",
+       "pos": "S",
+       "starter": true,
+       "injury": "Back"
+      },
+      {
+       "name": "Jalen Nailor",
+       "pos": "WR",
+       "starter": true,
+       "injury": "Not injury related - personal matter"
+      },
+      {
+       "name": "Adam Butler",
+       "pos": "DT",
+       "starter": false,
+       "injury": "Back"
+      },
+      {
+       "name": "Tim Keenan III",
+       "pos": "DT",
+       "starter": false,
+       "injury": "Knee"
+      }
+     ]
     },
     "home": {
      "abbr": "ARI",
@@ -2048,6 +2403,12 @@
      },
      "missing": [
       {
+       "name": "Denzel Burke",
+       "pos": "CB",
+       "snap_share": 0.79,
+       "why": "Out (Concussion)"
+      },
+      {
        "name": "Jayden Williams",
        "pos": "OL",
        "snap_share": 0.59,
@@ -2060,12 +2421,25 @@
        "why": "Injured reserve"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Josh Sweat",
+       "pos": "LB",
+       "starter": true,
+       "injury": "Foot"
+      },
+      {
+       "name": "Andrew Wingard",
+       "pos": "S",
+       "starter": false,
+       "injury": "Back"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.3654,
-    "vegas_home": 0.3289,
+    "model_home": 0.3757,
+    "vegas_home": 0.3258,
     "spread_home": -4.5
    }
   },
@@ -2145,8 +2519,52 @@
       "changed": false,
       "last_starter": "Jared Goff"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Brian Branch",
+       "pos": "DB",
+       "snap_share": 0.89,
+       "why": "Out (Concussion)"
+      },
+      {
+       "name": "Kerby Joseph",
+       "pos": "S",
+       "snap_share": 0.84,
+       "why": "Out (Not injury related - personal matter)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "DJ Wonnum",
+       "pos": "DE",
+       "starter": true,
+       "injury": "Back"
+      },
+      {
+       "name": "Larry Borom",
+       "pos": "T",
+       "starter": true,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Jahmyr Gibbs",
+       "pos": "RB",
+       "starter": true,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Malcolm Rodriguez",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Sione Vaki",
+       "pos": "RB",
+       "starter": false,
+       "injury": "Ribs"
+      }
+     ]
     },
     "home": {
      "abbr": "CHI",
@@ -2212,14 +2630,46 @@
       "changed": false,
       "last_starter": "Caleb Williams"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Sam Roush",
+       "pos": "TE",
+       "snap_share": 0.85,
+       "why": "Out (kidney)"
+      },
+      {
+       "name": "Kyle Monangai",
+       "pos": "RB",
+       "snap_share": 0.5,
+       "why": "Out (Knee)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Darnell Wright",
+       "pos": "T",
+       "starter": true,
+       "injury": "Back"
+      },
+      {
+       "name": "Coby Bryant",
+       "pos": "S",
+       "starter": false,
+       "injury": "Knee"
+      },
+      {
+       "name": "Zavier Scott",
+       "pos": "RB",
+       "starter": false,
+       "injury": "Thumb"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.4825,
-    "vegas_home": 0.6627,
-    "spread_home": 5.5
+    "model_home": 0.482,
+    "vegas_home": 0.6798,
+    "spread_home": 6.0
    }
   },
   {
@@ -2300,13 +2750,50 @@
      },
      "missing": [
       {
+       "name": "Quinyon Mitchell",
+       "pos": "CB",
+       "snap_share": 1.0,
+       "why": "Out (Shoulder)"
+      },
+      {
+       "name": "Jordan Mailata",
+       "pos": "T",
+       "snap_share": 0.94,
+       "why": "Out (Knee)"
+      },
+      {
+       "name": "DeVonta Smith",
+       "pos": "WR",
+       "snap_share": 0.89,
+       "why": "Out (Calf)"
+      },
+      {
        "name": "Joe Milton III",
        "pos": "QB",
        "snap_share": 0.66,
        "why": "Injured reserve"
+      },
+      {
+       "name": "Jalen Carter",
+       "pos": "DT",
+       "snap_share": 0.6,
+       "why": "Doubtful (Hand)"
       }
      ],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Jonathan Jones",
+       "pos": "CB",
+       "starter": false,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Darius Cooper",
+       "pos": "WR",
+       "starter": false,
+       "injury": "Knee"
+      }
+     ]
     },
     "home": {
      "abbr": "SF",
@@ -2372,13 +2859,51 @@
       "changed": false,
       "last_starter": "Brock Purdy"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Christian McCaffrey",
+       "pos": "RB",
+       "snap_share": 0.77,
+       "why": "Out (kidney)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Dre Greenlaw",
+       "pos": "LB",
+       "starter": true,
+       "injury": "Neck"
+      },
+      {
+       "name": "Ji'Ayir Brown",
+       "pos": "S",
+       "starter": true,
+       "injury": "Groin"
+      },
+      {
+       "name": "Upton Stout",
+       "pos": "CB",
+       "starter": true,
+       "injury": "Shoulder"
+      },
+      {
+       "name": "Isaac Guerendo",
+       "pos": "RB",
+       "starter": false,
+       "injury": "Pectoral"
+      },
+      {
+       "name": "De'Zhaun Stribling",
+       "pos": "WR",
+       "starter": false,
+       "injury": "Ankle"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.888,
-    "vegas_home": 0.8988,
+    "model_home": 0.8919,
+    "vegas_home": 0.9009,
     "spread_home": 15.5
    }
   },
@@ -2458,8 +2983,28 @@
       "changed": false,
       "last_starter": "Bo Nix"
      },
-     "missing": [],
-     "questionable": []
+     "missing": [
+      {
+       "name": "Alex Singleton",
+       "pos": "LB",
+       "snap_share": 0.53,
+       "why": "Out (Ankle)"
+      }
+     ],
+     "questionable": [
+      {
+       "name": "Jonathon Cooper",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Sai'vion Jones",
+       "pos": "DE",
+       "starter": false,
+       "injury": "Hamstring"
+      }
+     ]
     },
     "home": {
      "abbr": "NE",
@@ -2526,11 +3071,54 @@
       "last_starter": "Tommy DeVito"
      },
      "missing": [],
-     "questionable": []
+     "questionable": [
+      {
+       "name": "Christian Elliss",
+       "pos": "LB",
+       "starter": true,
+       "injury": "Concussion"
+      },
+      {
+       "name": "Rhamondre Stevenson",
+       "pos": "RB",
+       "starter": true,
+       "injury": "Knee"
+      },
+      {
+       "name": "Tommy DeVito",
+       "pos": "QB",
+       "starter": true,
+       "injury": "Chest"
+      },
+      {
+       "name": "Cory Durden",
+       "pos": "DT",
+       "starter": false,
+       "injury": "Illness"
+      },
+      {
+       "name": "Charles Woods",
+       "pos": "CB",
+       "starter": false,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Namdi Obiazor",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Ankle"
+      },
+      {
+       "name": "Erick Hunter",
+       "pos": "LB",
+       "starter": false,
+       "injury": "Shoulder"
+      }
+     ]
     }
    },
    "reveal": {
-    "model_home": 0.3914,
+    "model_home": 0.3813,
     "vegas_home": 0.4269,
     "spread_home": -2.5
    }
@@ -2611,7 +3199,14 @@
       "changed": false,
       "last_starter": "C.J. Stroud"
      },
-     "missing": [],
+     "missing": [
+      {
+       "name": "Tommy Togiai",
+       "pos": "DT",
+       "snap_share": 0.54,
+       "why": "Injured reserve"
+      }
+     ],
      "questionable": []
     },
     "home": {
@@ -2683,7 +3278,7 @@
     }
    },
    "reveal": {
-    "model_home": 0.5632,
+    "model_home": 0.5703,
     "vegas_home": 0.6112,
     "spread_home": 3.5
    }
